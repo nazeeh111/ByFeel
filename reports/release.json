@@ -1,0 +1,23 @@
+{
+  "version": "0.3.0",
+  "scope": "Uncompressed reviewed files. The smaller single-file release is exactly BY FEEL.html.",
+  "sha256": {
+    "Start here.txt": "0373a819385ddb13eb0c451fd8921a22471af3735d3b5b5c0daa814f2c73d35d",
+    "BY FEEL.html": "fd0056e466b68945ef809699754730cfd0a701790f97c7832d63ecbe7fd364b6",
+    "Your moment.html": "918777429701bba7e4d0743f3c2dbe60812079e69106c663e624640fd8745e5c",
+    "One pour.html": "86bc711f24db40949a50e31a8149a3fc4a47ee10ad1cfe34a2d1fcb9f13300bc",
+    "Two kitchens.html": "1f5012b6943f5919874313c5382cba159d5bffacf44539b486923441eb03ff83",
+    "Folding the corn.html": "db2ddcd0d1f2c40e4696f6184755db460a46689b49f5c9a21756e15509f7689f",
+    "Just right.html": "ac0689870f2ebf115ad3ce2fff9beb8f137c8009ac615f5765c33d141032099f",
+    "One spoon.html": "d474b1ff6a78a0582a2c61b026b0abfec2badbf8f50080c61a418b53b49c11ec",
+    "Two rhythms.html": "3df38e44e0b90f5900035919e44bb2d15f3ec707070bcdaf9ca2e0cdecd5f889",
+    "Mira’s dip.html": "dddb422bc7d1de0b7f18137e9537af973e008f7b1239c0124affd3356d4d503d",
+    "Toast.html": "6c62c08b1f28c5914059cf43103ead3cc93cb2a7015e39ca9fa083f8e0de82c4",
+    "Corn kitchen card.html": "5bdca1e17b3801115b8dd5ca236f8ea0e085746bb4bad688d1b6ae6b4c722e23",
+    "Notices/CaptainCook4D-LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "Notices/glass-photo-LICENSE.txt": "128470be28efa7243582b4d804a52477f44e178d1ea254a19cf8da235cd58fc2",
+    "Notices/instrumentsans-OFL.txt": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966",
+    "Notices/instrumentserif-OFL.txt": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521",
+    "Notices/jpeg-js-LICENSE.txt": "c0a8512eabe960492fefd4f287523eb3b5ca1518ca37ef0ec83344cd7f089cb8"
+  }
+}

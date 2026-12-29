@@ -1,0 +1,19 @@
+# The question behind a line
+
+A line in a single glass cannot identify a pouring rule. At least six different intentions can fit it exactly. The test for the learner is whether the surviving rules still agree in their kitchen.
+
+## Physical check
+
+Use the public CORSMAL training annotations at commit 3e689d89701b3bfedd336b44b997d03eff57e564. The first row was used to see which measurements exist. Use one example per distinct container. There is no extra evidence from repeated rows with the same dimensions. Report all container IDs, missing dimensions, stated capacity, and absolute relative error for a circular straight wall with the reported top width, and for a circular linear taper between both reported widths. Retain failures from curved or noncircular objects in the table. Report medians overall and for simple open cups or glasses identified by dataset descriptions. Do not fit any parameter to these data. External dimensions include wall and base thickness. This exercise tests a shortcut someone might take. The shipped instructions must call for inside dimensions. If errors remain substantial, support measuring capacity with water rather than implying that a photo gives volume.
+
+## Question choice
+
+Use a simulated maker whose answers follow one of the predefined rules for a water-like liquid, with changing round glasses and starting amounts. Generate a grid or fixed random sample of sources, an independent target, and a fixed answer error schedule. Include noncylindrical targets, out-of-range actions and noise. Generate two different questions per session at most. Compare adaptive selection with random feasible glass changes on exactly the same cases. Include a one-question ablation and one simple baseline that copies the relative fill height. Report covered positions, refusals and errors conditional on acceptance as well as success per opportunity. Score success if the line is within 5% of inside height, and report whether infeasible actions were suppressed. No person is being simulated as evidence about how easy it is to answer or how an expert would actually act. Keep all modeling choices visible in the code. This is a design evaluation, not a locked external test.
+
+## Check a missing explanation
+
+After viewing the six-rule simulation, stress the two-question policy with four *different* intentions. Preserve the same distance above the bottom, the same fraction of the volume rather than height, the same unfilled volume, or a constant tradeoff halfway between preserving the original layer depth and preserving its height fraction. Use nonempty starting lines. Answers are rounded, with no extra jitter. Use a fresh fixed seed. Decline any proposed glass that cannot hold the true pour and record it separately. A match to even one of the six original explanations is a spurious match to intent. An action can still be close to the intended stop by accident. Record both, including the cases where the intended result is infeasible in the new glass. No maker confirmations are simulated. The purpose is to decide when BY FEEL must ask a person before transferring an apparent rule.
+
+## The confirmation picture
+
+In the first missing-rule exercise 115 of 440 cases fit one explanation even though that was the wrong explanation by construction. A text confirmation alone makes it hard to see what the explanation implies. Show an additional prediction in a glass chosen to vary a combination of features the earlier questions did not cover. For a sensitivity check, retain the planned model-mismatch examples, compare with the average over feasible random pictures, and also try a fresh seed with a new set of mixed intentions. Count what would be caught if a person could reject a predicted level that differed by over 4% of height or 3 mm, whichever was larger. Repeat at 8%. This is an ideal rejection rule. Human anchoring or indifference to an illustrated difference could erase the benefit.

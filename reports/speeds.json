@@ -1,0 +1,1435 @@
+{
+  "scope": "Totals by shape. Conditional evidence in reused subjects. No learners received coaching.",
+  "digests": {
+    "app/detail.mjs": "a15627b73390a68e16a15e29d8c28f7a42363798b6f1839fa3f32a318d919fb2",
+    "app/move.mjs": "931d58ef1f5ac1dbe7cb7089b3992b19ebcc9ba5b69adf9bc50e2dbebfd62990",
+    "research/speed-inputs.py": "a6db916e6cdedd3cb59314c6c0d11f3893cef7915a3b0ff8c6cca5a3afc2f97e",
+    "research/ONE-DETAIL.md": "6eb333b635f4978ae858995511109272a6e842c31ceb111e40d8e8c1bf64968a",
+    "research/speed-eval.mjs": "f0eecae619d5bae00fa873a9cda5c92de1184d26a066b525d082e29a229439a6",
+    "work/speeds.json": "ad90f03891dea10e4e26ea0ceb7a82d956ad8555e99c87366069cb2469d05eca"
+  },
+  "duration": {
+    "medium": {
+      "valid": 1600,
+      "medianSeconds": 1.01
+    },
+    "slow": {
+      "valid": 1600,
+      "medianSeconds": 1.58
+    },
+    "fast": {
+      "valid": 1600,
+      "medianSeconds": 0.61
+    }
+  },
+  "counts": {
+    "raw": 4800,
+    "rejected": 0,
+    "reasons": {},
+    "duplicates": 0,
+    "considered": 80,
+    "noThree": 0,
+    "nullChecked": 160,
+    "nullOffered": 0,
+    "offered": 27,
+    "details": [
+      14,
+      8,
+      5
+    ]
+  },
+  "rates": {
+    "changed": {
+      "all": {
+        "pairs": 80,
+        "both70": 41,
+        "bothFull70": 51,
+        "n": 3200,
+        "detail": 2507.5,
+        "center": 2555,
+        "ends": 2521,
+        "full": 2625,
+        "gaveSide": 2305,
+        "rightSide": 1891
+      },
+      "offered": {
+        "pairs": 27,
+        "both70": 19,
+        "bothFull70": 23,
+        "n": 1080,
+        "detail": 937,
+        "center": 948,
+        "ends": 921,
+        "full": 966,
+        "gaveSide": 754,
+        "rightSide": 684
+      }
+    },
+    "medium": {
+      "all": {
+        "pairs": 80,
+        "both70": 62,
+        "bothFull70": 65,
+        "n": 1120,
+        "detail": 1010,
+        "center": 992,
+        "ends": 929,
+        "full": 991,
+        "gaveSide": 863,
+        "rightSide": 803
+      },
+      "offered": {
+        "pairs": 27,
+        "both70": 24,
+        "bothFull70": 26,
+        "n": 378,
+        "detail": 360,
+        "center": 356,
+        "ends": 341,
+        "full": 361,
+        "gaveSide": 304,
+        "rightSide": 295
+      }
+    },
+    "slow": {
+      "all": {
+        "pairs": 80,
+        "both70": 42,
+        "bothFull70": 54,
+        "n": 1600,
+        "detail": 1277.5,
+        "center": 1304,
+        "ends": 1262,
+        "full": 1319,
+        "gaveSide": 1191,
+        "rightSide": 992
+      },
+      "offered": {
+        "pairs": 27,
+        "both70": 21,
+        "bothFull70": 23,
+        "n": 540,
+        "detail": 472,
+        "center": 474,
+        "ends": 464,
+        "full": 474,
+        "gaveSide": 406,
+        "rightSide": 367
+      }
+    },
+    "fast": {
+      "all": {
+        "pairs": 80,
+        "both70": 44,
+        "bothFull70": 53,
+        "n": 1600,
+        "detail": 1230,
+        "center": 1251,
+        "ends": 1259,
+        "full": 1306,
+        "gaveSide": 1114,
+        "rightSide": 899
+      },
+      "offered": {
+        "pairs": 27,
+        "both70": 19,
+        "bothFull70": 23,
+        "n": 540,
+        "detail": 465,
+        "center": 474,
+        "ends": 457,
+        "full": 492,
+        "gaveSide": 348,
+        "rightSide": 317
+      }
+    }
+  },
+  "tasks": [
+    {
+      "gesture": "arrow",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 5,
+            "bothFull70": 5,
+            "n": 70,
+            "detail": 68,
+            "center": 67,
+            "ends": 67,
+            "full": 67,
+            "gaveSide": 55,
+            "rightSide": 53
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 42,
+            "detail": 40,
+            "center": 39,
+            "ends": 39,
+            "full": 39,
+            "gaveSide": 32,
+            "rightSide": 30
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 5,
+            "n": 100,
+            "detail": 87,
+            "center": 85,
+            "ends": 87,
+            "full": 90,
+            "gaveSide": 82,
+            "rightSide": 73
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 60,
+            "detail": 53,
+            "center": 54,
+            "ends": 51,
+            "full": 53,
+            "gaveSide": 48,
+            "rightSide": 44
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 87,
+            "center": 86,
+            "ends": 84,
+            "full": 86,
+            "gaveSide": 72,
+            "rightSide": 67
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 60,
+            "detail": 52,
+            "center": 53,
+            "ends": 51,
+            "full": 52,
+            "gaveSide": 42,
+            "rightSide": 39
+          }
+        }
+      }
+    },
+    {
+      "gesture": "caret",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 1,
+            "bothFull70": 4,
+            "n": 70,
+            "detail": 49,
+            "center": 53,
+            "ends": 47,
+            "full": 62,
+            "gaveSide": 52,
+            "rightSide": 38
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 14,
+            "detail": 14,
+            "center": 14,
+            "ends": 11,
+            "full": 14,
+            "gaveSide": 13,
+            "rightSide": 13
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 0,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 67,
+            "center": 72,
+            "ends": 72,
+            "full": 84,
+            "gaveSide": 72,
+            "rightSide": 50
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 0,
+            "bothFull70": 1,
+            "n": 20,
+            "detail": 13,
+            "center": 13,
+            "ends": 17,
+            "full": 18,
+            "gaveSide": 16,
+            "rightSide": 11
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 100,
+            "detail": 53,
+            "center": 63,
+            "ends": 68,
+            "full": 73,
+            "gaveSide": 67,
+            "rightSide": 38
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 20,
+            "detail": 15,
+            "center": 14,
+            "ends": 13,
+            "full": 20,
+            "gaveSide": 10,
+            "rightSide": 9
+          }
+        }
+      }
+    },
+    {
+      "gesture": "check",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 4,
+            "n": 70,
+            "detail": 60,
+            "center": 60,
+            "ends": 59,
+            "full": 59,
+            "gaveSide": 55,
+            "rightSide": 50
+          },
+          "offered": {
+            "pairs": 0,
+            "both70": 0,
+            "bothFull70": 0
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 100,
+            "detail": 78,
+            "center": 81,
+            "ends": 85,
+            "full": 80,
+            "gaveSide": 79,
+            "rightSide": 64
+          },
+          "offered": {
+            "pairs": 0,
+            "both70": 0,
+            "bothFull70": 0
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 70,
+            "center": 72,
+            "ends": 82,
+            "full": 72,
+            "gaveSide": 64,
+            "rightSide": 50
+          },
+          "offered": {
+            "pairs": 0,
+            "both70": 0,
+            "bothFull70": 0
+          }
+        }
+      }
+    },
+    {
+      "gesture": "circle",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 5,
+            "bothFull70": 4,
+            "n": 70,
+            "detail": 69,
+            "center": 66,
+            "ends": 66,
+            "full": 61,
+            "gaveSide": 56,
+            "rightSide": 55
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 42,
+            "detail": 42,
+            "center": 41,
+            "ends": 39,
+            "full": 39,
+            "gaveSide": 34,
+            "rightSide": 34
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 5,
+            "n": 100,
+            "detail": 84,
+            "center": 90,
+            "ends": 92,
+            "full": 91,
+            "gaveSide": 62,
+            "rightSide": 53
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 2,
+            "bothFull70": 3,
+            "n": 60,
+            "detail": 52,
+            "center": 57,
+            "ends": 53,
+            "full": 55,
+            "gaveSide": 31,
+            "rightSide": 29
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 86,
+            "center": 87,
+            "ends": 88,
+            "full": 83,
+            "gaveSide": 56,
+            "rightSide": 51
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 60,
+            "detail": 60,
+            "center": 60,
+            "ends": 58,
+            "full": 58,
+            "gaveSide": 32,
+            "rightSide": 32
+          }
+        }
+      }
+    },
+    {
+      "gesture": "delete_mark",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 5,
+            "n": 70,
+            "detail": 59,
+            "center": 57,
+            "ends": 47,
+            "full": 60,
+            "gaveSide": 56,
+            "rightSide": 51
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 14,
+            "detail": 13,
+            "center": 13,
+            "ends": 10,
+            "full": 14,
+            "gaveSide": 11,
+            "rightSide": 11
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 1,
+            "bothFull70": 2,
+            "n": 100,
+            "detail": 70,
+            "center": 63,
+            "ends": 65,
+            "full": 72,
+            "gaveSide": 79,
+            "rightSide": 60
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 20,
+            "detail": 20,
+            "center": 20,
+            "ends": 18,
+            "full": 19,
+            "gaveSide": 16,
+            "rightSide": 16
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 77,
+            "center": 74,
+            "ends": 77,
+            "full": 73,
+            "gaveSide": 79,
+            "rightSide": 65
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 20,
+            "detail": 19,
+            "center": 19,
+            "ends": 15,
+            "full": 15,
+            "gaveSide": 18,
+            "rightSide": 18
+          }
+        }
+      }
+    },
+    {
+      "gesture": "left_curly_brace",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 5,
+            "n": 70,
+            "detail": 66,
+            "center": 68,
+            "ends": 62,
+            "full": 66,
+            "gaveSide": 54,
+            "rightSide": 53
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 28,
+            "detail": 28,
+            "center": 28,
+            "ends": 26,
+            "full": 28,
+            "gaveSide": 18,
+            "rightSide": 18
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 5,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 93.5,
+            "center": 92,
+            "ends": 70,
+            "full": 88,
+            "gaveSide": 79,
+            "rightSide": 74
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 40,
+            "detail": 38,
+            "center": 36,
+            "ends": 31,
+            "full": 37,
+            "gaveSide": 32,
+            "rightSide": 31
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 69,
+            "center": 83,
+            "ends": 79,
+            "full": 93,
+            "gaveSide": 81,
+            "rightSide": 62
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 1,
+            "bothFull70": 2,
+            "n": 40,
+            "detail": 30,
+            "center": 40,
+            "ends": 37,
+            "full": 40,
+            "gaveSide": 30,
+            "rightSide": 28
+          }
+        }
+      }
+    },
+    {
+      "gesture": "left_sq_bracket",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 5,
+            "bothFull70": 3,
+            "n": 70,
+            "detail": 64,
+            "center": 61,
+            "ends": 61,
+            "full": 60,
+            "gaveSide": 48,
+            "rightSide": 46
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 28,
+            "detail": 27,
+            "center": 28,
+            "ends": 28,
+            "full": 26,
+            "gaveSide": 23,
+            "rightSide": 23
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 85,
+            "center": 90,
+            "ends": 80,
+            "full": 82,
+            "gaveSide": 68,
+            "rightSide": 64
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 40,
+            "detail": 39,
+            "center": 36,
+            "ends": 37,
+            "full": 39,
+            "gaveSide": 34,
+            "rightSide": 34
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 88,
+            "center": 79,
+            "ends": 81,
+            "full": 85,
+            "gaveSide": 49,
+            "rightSide": 44
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 40,
+            "detail": 38,
+            "center": 34,
+            "ends": 32,
+            "full": 35,
+            "gaveSide": 18,
+            "rightSide": 17
+          }
+        }
+      }
+    },
+    {
+      "gesture": "pigtail",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 5,
+            "bothFull70": 5,
+            "n": 70,
+            "detail": 67,
+            "center": 66,
+            "ends": 58,
+            "full": 68,
+            "gaveSide": 54,
+            "rightSide": 53
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 42,
+            "detail": 42,
+            "center": 42,
+            "ends": 36,
+            "full": 42,
+            "gaveSide": 33,
+            "rightSide": 33
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 80,
+            "center": 80,
+            "ends": 68,
+            "full": 81,
+            "gaveSide": 69,
+            "rightSide": 57
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 60,
+            "detail": 49,
+            "center": 49,
+            "ends": 47,
+            "full": 49,
+            "gaveSide": 38,
+            "rightSide": 32
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 81,
+            "center": 82,
+            "ends": 71,
+            "full": 82,
+            "gaveSide": 66,
+            "rightSide": 55
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 1,
+            "bothFull70": 2,
+            "n": 60,
+            "detail": 45,
+            "center": 46,
+            "ends": 47,
+            "full": 49,
+            "gaveSide": 32,
+            "rightSide": 24
+          }
+        }
+      }
+    },
+    {
+      "gesture": "question_mark",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 4,
+            "n": 70,
+            "detail": 64,
+            "center": 64,
+            "ends": 61,
+            "full": 64,
+            "gaveSide": 67,
+            "rightSide": 61
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 28,
+            "detail": 28,
+            "center": 28,
+            "ends": 28,
+            "full": 28,
+            "gaveSide": 27,
+            "rightSide": 27
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 88,
+            "center": 89,
+            "ends": 85,
+            "full": 85,
+            "gaveSide": 85,
+            "rightSide": 76
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 40,
+            "detail": 36,
+            "center": 37,
+            "ends": 36,
+            "full": 35,
+            "gaveSide": 31,
+            "rightSide": 28
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 5,
+            "n": 100,
+            "detail": 86,
+            "center": 85,
+            "ends": 70,
+            "full": 93,
+            "gaveSide": 78,
+            "rightSide": 71
+          },
+          "offered": {
+            "pairs": 2,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 40,
+            "detail": 36,
+            "center": 33,
+            "ends": 34,
+            "full": 39,
+            "gaveSide": 30,
+            "rightSide": 28
+          }
+        }
+      }
+    },
+    {
+      "gesture": "rectangle",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 3,
+            "n": 70,
+            "detail": 62,
+            "center": 61,
+            "ends": 60,
+            "full": 59,
+            "gaveSide": 49,
+            "rightSide": 45
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 0,
+            "bothFull70": 0,
+            "n": 14,
+            "detail": 10,
+            "center": 9,
+            "ends": 9,
+            "full": 10,
+            "gaveSide": 10,
+            "rightSide": 8
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 1,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 71,
+            "center": 76,
+            "ends": 85,
+            "full": 82,
+            "gaveSide": 78,
+            "rightSide": 61
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 0,
+            "bothFull70": 0,
+            "n": 20,
+            "detail": 12,
+            "center": 11,
+            "ends": 12,
+            "full": 13,
+            "gaveSide": 16,
+            "rightSide": 11
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 74,
+            "center": 79,
+            "ends": 90,
+            "full": 88,
+            "gaveSide": 71,
+            "rightSide": 58
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 0,
+            "bothFull70": 1,
+            "n": 20,
+            "detail": 13,
+            "center": 17,
+            "ends": 18,
+            "full": 19,
+            "gaveSide": 11,
+            "rightSide": 9
+          }
+        }
+      }
+    },
+    {
+      "gesture": "right_curly_brace",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 5,
+            "bothFull70": 4,
+            "n": 70,
+            "detail": 65,
+            "center": 64,
+            "ends": 61,
+            "full": 63,
+            "gaveSide": 60,
+            "rightSide": 56
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 14,
+            "detail": 14,
+            "center": 14,
+            "ends": 14,
+            "full": 14,
+            "gaveSide": 12,
+            "rightSide": 12
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 84,
+            "center": 86,
+            "ends": 85,
+            "full": 93,
+            "gaveSide": 82,
+            "rightSide": 71
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 20,
+            "detail": 20,
+            "center": 20,
+            "ends": 18,
+            "full": 20,
+            "gaveSide": 13,
+            "rightSide": 13
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 88,
+            "center": 81,
+            "ends": 87,
+            "full": 86,
+            "gaveSide": 81,
+            "rightSide": 70
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 20,
+            "detail": 19,
+            "center": 19,
+            "ends": 20,
+            "full": 18,
+            "gaveSide": 14,
+            "rightSide": 14
+          }
+        }
+      }
+    },
+    {
+      "gesture": "right_sq_bracket",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 5,
+            "n": 70,
+            "detail": 67,
+            "center": 67,
+            "ends": 63,
+            "full": 67,
+            "gaveSide": 56,
+            "rightSide": 53
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 14,
+            "detail": 14,
+            "center": 13,
+            "ends": 13,
+            "full": 13,
+            "gaveSide": 12,
+            "rightSide": 12
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 82,
+            "center": 82,
+            "ends": 86,
+            "full": 86,
+            "gaveSide": 82,
+            "rightSide": 68
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 1,
+            "n": 20,
+            "detail": 17,
+            "center": 18,
+            "ends": 17,
+            "full": 17,
+            "gaveSide": 18,
+            "rightSide": 16
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 80,
+            "center": 82,
+            "ends": 88,
+            "full": 85,
+            "gaveSide": 80,
+            "rightSide": 66
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 1,
+            "bothFull70": 0,
+            "n": 20,
+            "detail": 19,
+            "center": 19,
+            "ends": 18,
+            "full": 15,
+            "gaveSide": 12,
+            "rightSide": 11
+          }
+        }
+      }
+    },
+    {
+      "gesture": "star",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 5,
+            "n": 70,
+            "detail": 65,
+            "center": 64,
+            "ends": 63,
+            "full": 68,
+            "gaveSide": 57,
+            "rightSide": 57
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 42,
+            "detail": 41,
+            "center": 41,
+            "ends": 40,
+            "full": 42,
+            "gaveSide": 35,
+            "rightSide": 35
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 100,
+            "detail": 85,
+            "center": 89,
+            "ends": 87,
+            "full": 75,
+            "gaveSide": 86,
+            "rightSide": 75
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 60,
+            "detail": 55,
+            "center": 55,
+            "ends": 55,
+            "full": 47,
+            "gaveSide": 54,
+            "rightSide": 51
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 5,
+            "bothFull70": 5,
+            "n": 100,
+            "detail": 93,
+            "center": 93,
+            "ends": 73,
+            "full": 97,
+            "gaveSide": 77,
+            "rightSide": 74
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 60,
+            "detail": 56,
+            "center": 57,
+            "ends": 38,
+            "full": 58,
+            "gaveSide": 47,
+            "rightSide": 46
+          }
+        }
+      }
+    },
+    {
+      "gesture": "triangle",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 4,
+            "n": 70,
+            "detail": 62,
+            "center": 60,
+            "ends": 62,
+            "full": 62,
+            "gaveSide": 53,
+            "rightSide": 52
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 2,
+            "bothFull70": 3,
+            "n": 42,
+            "detail": 39,
+            "center": 38,
+            "ends": 40,
+            "full": 40,
+            "gaveSide": 32,
+            "rightSide": 32
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 84,
+            "center": 90,
+            "ends": 93,
+            "full": 92,
+            "gaveSide": 72,
+            "rightSide": 63
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 3,
+            "bothFull70": 3,
+            "n": 60,
+            "detail": 55,
+            "center": 55,
+            "ends": 58,
+            "full": 58,
+            "gaveSide": 46,
+            "rightSide": 45
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 78,
+            "center": 74,
+            "ends": 83,
+            "full": 87,
+            "gaveSide": 64,
+            "rightSide": 52
+          },
+          "offered": {
+            "pairs": 3,
+            "both70": 1,
+            "bothFull70": 3,
+            "n": 60,
+            "detail": 50,
+            "center": 50,
+            "ends": 57,
+            "full": 59,
+            "gaveSide": 37,
+            "rightSide": 33
+          }
+        }
+      }
+    },
+    {
+      "gesture": "v",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 5,
+            "bothFull70": 3,
+            "n": 70,
+            "detail": 66,
+            "center": 62,
+            "ends": 44,
+            "full": 54,
+            "gaveSide": 35,
+            "rightSide": 34
+          },
+          "offered": {
+            "pairs": 0,
+            "both70": 0,
+            "bothFull70": 0
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 4,
+            "bothFull70": 4,
+            "n": 100,
+            "detail": 81,
+            "center": 81,
+            "ends": 64,
+            "full": 77,
+            "gaveSide": 45,
+            "rightSide": 42
+          },
+          "offered": {
+            "pairs": 0,
+            "both70": 0,
+            "bothFull70": 0
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 2,
+            "bothFull70": 2,
+            "n": 100,
+            "detail": 64,
+            "center": 69,
+            "ends": 67,
+            "full": 61,
+            "gaveSide": 54,
+            "rightSide": 32
+          },
+          "offered": {
+            "pairs": 0,
+            "both70": 0,
+            "bothFull70": 0
+          }
+        }
+      }
+    },
+    {
+      "gesture": "x",
+      "results": {
+        "medium": {
+          "all": {
+            "pairs": 5,
+            "both70": 3,
+            "bothFull70": 2,
+            "n": 70,
+            "detail": 57,
+            "center": 52,
+            "ends": 48,
+            "full": 51,
+            "gaveSide": 56,
+            "rightSide": 46
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 0,
+            "bothFull70": 1,
+            "n": 14,
+            "detail": 8,
+            "center": 8,
+            "ends": 8,
+            "full": 12,
+            "gaveSide": 12,
+            "rightSide": 7
+          }
+        },
+        "slow": {
+          "all": {
+            "pairs": 5,
+            "both70": 0,
+            "bothFull70": 0,
+            "n": 100,
+            "detail": 58,
+            "center": 58,
+            "ends": 58,
+            "full": 61,
+            "gaveSide": 71,
+            "rightSide": 41
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 0,
+            "bothFull70": 0,
+            "n": 20,
+            "detail": 13,
+            "center": 13,
+            "ends": 14,
+            "full": 14,
+            "gaveSide": 13,
+            "rightSide": 6
+          }
+        },
+        "fast": {
+          "all": {
+            "pairs": 5,
+            "both70": 0,
+            "bothFull70": 0,
+            "n": 100,
+            "detail": 56,
+            "center": 62,
+            "ends": 71,
+            "full": 62,
+            "gaveSide": 75,
+            "rightSide": 44
+          },
+          "offered": {
+            "pairs": 1,
+            "both70": 0,
+            "bothFull70": 0,
+            "n": 20,
+            "detail": 13,
+            "center": 13,
+            "ends": 19,
+            "full": 15,
+            "gaveSide": 15,
+            "rightSide": 9
+          }
+        }
+      }
+    }
+  ]
+}

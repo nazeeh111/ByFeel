@@ -1,0 +1,31 @@
+# Research inputs, private trial folders and local build tools
+/work/
+/.taste-skill/
+/.stackplus-review/
+/TASK_STATE.md
+/study/private/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+# Generated programs and archives
+/dist/
+/BY FEEL.html
+*.zip
+*.wasm
+# Keep source recordings and personal notebooks outside version control
+*.mp4
+*.mov
+*.m4v
+*.aac
+*.wav
+*.webm
+*.byfeel
+*.byfeelclip
+!examples/mix.byfeelclip
+BY FEEL question*.json
+*.csv
+*.rda
+*.mat

@@ -1,0 +1,17 @@
+# Does a cook's pace travel?
+
+The [food flipping study](https://www.nature.com/articles/s41597-021-01101-8.pdf) records four professional chefs and five people who cook at home following shared movement rules. The [authors' processing code](https://github.com/deborapereira/foodFlippingDataset/tree/fcf3724b6b4a60b725df35844661fbcb59f028e4/viconDataProcessing) includes the experimenter's button boundaries for 100 Hz motion data. These are useful for a specific question. If a cook takes a distinctive amount of time relative to co-workers, does that difference travel with them when the food or tool changes?
+
+The intervals extend from an investigator's start signal to a manual end after the food lands. They include reaction time, unsuccessful moves, possible sticking and observer timing. They cannot isolate skill, food condition, movement quality, the end of heat exposure or the participant's intent. Every interval from one person may reflect the same session. This is an observational comparison, with no transfer instruction to a beginner.
+
+## Plan before reading interval values
+
+Use only the two small public tables containing utensil assignment and the corrected start/end sample indices. Verify their hashes and exact subject groups from Table 1. No names, videos, demographics, biometric identification or attempts to link people. Keep invalid times out and count them. Pool valid movements by person, food and tool, preserving trial number and recording order. Use medians in seconds to reduce the influence of long attempts. Keep all conditions with at least ten intervals for each person so comparisons have the same support.
+
+1. For all six pairs of professional cooks and all eligible conditions, compare the sign of the time difference on the first five intervals per person against the rest. Count ties at half credit. A consistency check on one session gives no cross-kitchen evidence.
+2. For every cook in turn, hold out one food entirely. Predict the median interval in each held-out food and utensil combination. Compare copying the cook's median on the other foods with the same utensil, the median of the other eight people on the held-out task, and adjusting that task median by the cook's median relative pace across other foods on the same utensil. Compute the latter from ratios of medians. No outcome for this cook on this food may enter. Repeat in a harder variant where the cook's examples must also use the other utensil.
+3. For the main descriptive error use mean absolute log ratio across predictions, weighting people and tasks equally. A value of 0 is exact. Taking the exponential of this error gives the typical multiplicative miss. Also report mean absolute error in seconds, per-person results without IDs and chefs separately, with no significance test. Report if a comparison cannot be made. The panel is too small for population claims.
+
+For publication the report omits per-person rows. With only four professionals, removing IDs alone would leave distinctive performance profiles. The analysis computes the planned comparisons using all eligible people and reports aggregate results.
+
+Decide what to show a learner. A consistent personal difference is a candidate for a question. It does not make seconds the right instruction. If the difference changes with the conditions, ask for another example and retain specific conditions. Keep this work outside the default cooking rule unless practical transfer is tested.

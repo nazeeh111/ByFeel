@@ -1,0 +1,215 @@
+{
+  "scope": "Exploratory comparison on reused exercises. Scored speed excluded from both sets of demonstrations.",
+  "source": "df16b212e173b31cf852af54a33a54bd29457e7646cf6d1441cc2b75047e619f",
+  "script": "5fa01eb8cc8d0df8bd62960a9417563d9c19e28381095aad749cd6e97e0f9b12",
+  "results": {
+    "fast": {
+      "repeat": {
+        "all": {
+          "pairs": 80,
+          "n": 1600,
+          "detail": 1230,
+          "full": 1306,
+          "both": 44,
+          "sideGiven": 1114,
+          "sideRight": 899,
+          "agreeGiven": 937,
+          "agreeRight": 821
+        },
+        "offered": {
+          "pairs": 27,
+          "n": 540,
+          "detail": 465,
+          "full": 492,
+          "both": 19,
+          "sideGiven": 348,
+          "sideRight": 317,
+          "agreeGiven": 321,
+          "agreeRight": 304
+        },
+        "strongest27": {
+          "pairs": 27,
+          "n": 540,
+          "detail": 465,
+          "full": 492,
+          "both": 19,
+          "sideGiven": 348,
+          "sideRight": 317,
+          "agreeGiven": 321,
+          "agreeRight": 304
+        },
+        "common": {
+          "pairs": 9,
+          "n": 180,
+          "detail": 165,
+          "full": 171,
+          "both": 7,
+          "sideGiven": 105,
+          "sideRight": 98,
+          "agreeGiven": 99,
+          "agreeRight": 95
+        }
+      },
+      "varied": {
+        "all": {
+          "pairs": 80,
+          "n": 1600,
+          "detail": 1222.5,
+          "full": 1268,
+          "both": 38,
+          "sideGiven": 1034,
+          "sideRight": 831,
+          "agreeGiven": 816,
+          "agreeRight": 728
+        },
+        "offered": {
+          "pairs": 10,
+          "n": 200,
+          "detail": 183,
+          "full": 188,
+          "both": 7,
+          "sideGiven": 121,
+          "sideRight": 112,
+          "agreeGiven": 112,
+          "agreeRight": 108
+        },
+        "strongest27": {
+          "pairs": 27,
+          "n": 540,
+          "detail": 458,
+          "full": 479,
+          "both": 17,
+          "sideGiven": 404,
+          "sideRight": 343,
+          "agreeGiven": 351,
+          "agreeRight": 323
+        },
+        "common": {
+          "pairs": 9,
+          "n": 180,
+          "detail": 163,
+          "full": 169,
+          "both": 6,
+          "sideGiven": 110,
+          "sideRight": 101,
+          "agreeGiven": 101,
+          "agreeRight": 97
+        }
+      },
+      "detail": {
+        "better": 29,
+        "worse": 29,
+        "tie": 22
+      },
+      "wholePath": {
+        "better": 21,
+        "worse": 31,
+        "tie": 28
+      }
+    },
+    "slow": {
+      "repeat": {
+        "all": {
+          "pairs": 80,
+          "n": 1600,
+          "detail": 1277.5,
+          "full": 1319,
+          "both": 42,
+          "sideGiven": 1191,
+          "sideRight": 992,
+          "agreeGiven": 1048,
+          "agreeRight": 927
+        },
+        "offered": {
+          "pairs": 27,
+          "n": 540,
+          "detail": 472,
+          "full": 474,
+          "both": 21,
+          "sideGiven": 406,
+          "sideRight": 367,
+          "agreeGiven": 383,
+          "agreeRight": 351
+        },
+        "strongest27": {
+          "pairs": 27,
+          "n": 540,
+          "detail": 472,
+          "full": 474,
+          "both": 21,
+          "sideGiven": 406,
+          "sideRight": 367,
+          "agreeGiven": 383,
+          "agreeRight": 351
+        },
+        "common": {
+          "pairs": 9,
+          "n": 180,
+          "detail": 167,
+          "full": 160,
+          "both": 8,
+          "sideGiven": 133,
+          "sideRight": 129,
+          "agreeGiven": 120,
+          "agreeRight": 117
+        }
+      },
+      "varied": {
+        "all": {
+          "pairs": 80,
+          "n": 1600,
+          "detail": 1216.5,
+          "full": 1259,
+          "both": 38,
+          "sideGiven": 1181,
+          "sideRight": 946,
+          "agreeGiven": 975,
+          "agreeRight": 846
+        },
+        "offered": {
+          "pairs": 12,
+          "n": 240,
+          "detail": 219,
+          "full": 215,
+          "both": 11,
+          "sideGiven": 180,
+          "sideRight": 174,
+          "agreeGiven": 163,
+          "agreeRight": 160
+        },
+        "strongest27": {
+          "pairs": 27,
+          "n": 540,
+          "detail": 479,
+          "full": 471,
+          "both": 22,
+          "sideGiven": 428,
+          "sideRight": 394,
+          "agreeGiven": 387,
+          "agreeRight": 364
+        },
+        "common": {
+          "pairs": 9,
+          "n": 180,
+          "detail": 165,
+          "full": 157,
+          "both": 8,
+          "sideGiven": 134,
+          "sideRight": 129,
+          "agreeGiven": 118,
+          "agreeRight": 115
+        }
+      },
+      "detail": {
+        "better": 19,
+        "worse": 33,
+        "tie": 28
+      },
+      "wholePath": {
+        "better": 17,
+        "worse": 33,
+        "tie": 30
+      }
+    }
+  }
+}

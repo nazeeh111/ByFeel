@@ -1,0 +1,118 @@
+namespace moment
+
+// A camera sampled one action. Its useful interval is [a,b). An answer to
+// frame i is "early", "now", or "late". The empty interval is possible.
+// The planner reads no images and has no ambient services.
+pub const SIDE: u64 = 13
+pub const STATES: u64 = SIDE + SIDE * SIDE
+pub const NO_PLAN: u64 = 99
+
+@derive(Copy)
+pub struct Plan {
+    pub ask: u64
+    pub unique: u64
+    pub mass: u64
+    pub cost: u64
+}
+
+priv fn impossible() -> Plan {
+    Plan { ask: NO_PLAN, unique: 0, mass: 0, cost: 0 }
+}
+
+priv fn certain() -> Plan {
+    Plan { ask: 0, unique: 1, mass: 1, cost: 0 }
+}
+
+// Before seeing any "now", the state is a single span of untested
+// pictures. Once a good picture is found the two endpoints are independent.
+pub fn split(left: u64, right: u64) -> u64 {
+    SIDE + left * SIDE + right
+}
+
+priv fn better(x: Plan, best: Plan) -> bool {
+    if x.ask == NO_PLAN { return false }
+    if best.ask == NO_PLAN { return true }
+    if x.unique != best.unique { return x.unique > best.unique }
+    if x.mass != best.mass { return x.mass < best.mass }
+    x.cost < best.cost
+}
+
+priv fn join(ask: u64, count: u64, x: Plan, y: Plan, z: Plan) -> Plan {
+    if x.ask == NO_PLAN || y.ask == NO_PLAN || z.ask == NO_PLAN {
+        return impossible()
+    }
+    Plan {
+        ask: ask
+        unique: x.unique + y.unique + z.unique
+        mass: x.mass + y.mass + z.mass
+        cost: count + x.cost + y.cost + z.cost
+    }
+}
+
+priv fn plan(steps: u64, state: u64, allowance: u64, built: Vec<Plan>) -> Plan {
+    let best = impossible()
+    if state < SIDE {
+        if state == 0 { return certain() }
+        // Stopping with an untested span could miss a one-frame window.
+        if steps == 0 { return best }
+        let base = (steps - 1) * STATES
+        let count = (state + 1) * (state + 2) / 2
+        for i in 0..state {
+            let right = state - 1 - i
+            let option = join(i + 1, count, built[base + i], built[base + right], built[base + split(i, right)])
+            if better(option, best) { best = option }
+        }
+        return best
+    }
+    let left = (state - SIDE) / SIDE
+    let right = (state - SIDE) % SIDE
+    if left + right >= SIDE - 1 { return best }
+    if left + right == 0 { return certain() }
+    let count = (left + 1) * (right + 1)
+    if steps == 0 {
+        if left > allowance || right > allowance { return best }
+        return Plan { ask: 0, unique: 0, mass: count * count, cost: 0 }
+    }
+    let base = (steps - 1) * STATES
+    let none = Plan { ask: 0, unique: 0, mass: 0, cost: 0 }
+    for i in 0..left {
+        let x = built[base + split(i, right)]
+        let y = built[base + split(left - 1 - i, right)]
+        let option = join(i + 1, count, x, y, none)
+        if better(option, best) { best = option }
+    }
+    for i in 0..right {
+        let x = built[base + split(left, i)]
+        let y = built[base + split(left, right - 1 - i)]
+        let option = join(SIDE + i + 1, count, x, y, none)
+        if better(option, best) { best = option }
+    }
+    best
+}
+
+pub fn compile(allowance: u64) -> Vec<Plan> {
+    let rows = Vec.with_capacity<Plan>(8 * STATES)
+    for steps in 0..8 {
+        for state in 0..STATES {
+            let row = plan(steps, state, allowance, rows)
+            rows.push(row)
+        }
+    }
+    rows
+}
+
+pub fn main() fails { std.sys.IoError } {
+    provide { std.sys.Host } {
+        let out = std.bytes.Bytes.new()
+        for error in 0..2 {
+            let rows = compile(error)
+            for k in 0..8 {
+                for s in 0..STATES {
+                    let r = rows[k * STATES + s]
+                    out.push_str("$error $k $s ${r.ask} ${r.unique} ${r.mass} ${r.cost}\n")
+                }
+            }
+        }
+        std.sys.Stdio.write_out(out.view_of())?
+    }
+}

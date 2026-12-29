@@ -1,0 +1,86 @@
+{
+  "scope": "macOS WebKit, private 390 px view. Packaged pages matched the exact tested bytes.",
+  "pages": [
+    {
+      "file": "BY FEEL.html",
+      "steps": [
+        "home",
+        "guidepick",
+        "guideenter",
+        "guidefirst",
+        "replyanother",
+        "replyboth",
+        "replydone"
+      ]
+    },
+    {
+      "file": "Your moment.html",
+      "steps": [
+        "guideenter",
+        "guidefirst",
+        "replyanother",
+        "replyboth",
+        "replydone"
+      ]
+    },
+    {
+      "file": "One pour.html",
+      "steps": [
+        "guidepour",
+        "guideheight",
+        "guidefail"
+      ]
+    },
+    {
+      "file": "Two kitchens.html",
+      "steps": [
+        "guideswitch"
+      ]
+    },
+    {
+      "file": "Folding the corn.html",
+      "steps": [
+        "guidecorn"
+      ]
+    },
+    {
+      "file": "Just right.html",
+      "steps": [
+        "readytest",
+        "readnow"
+      ]
+    },
+    {
+      "file": "One spoon.html",
+      "steps": [
+        "guidecompare"
+      ]
+    },
+    {
+      "file": "Two rhythms.html",
+      "steps": [
+        "guiderhythm",
+        "tryrhythm"
+      ]
+    },
+    {
+      "file": "Mira’s dip.html",
+      "steps": [
+        "guideyogurt"
+      ]
+    },
+    {
+      "file": "Toast.html",
+      "steps": [
+        "guideshade"
+      ]
+    },
+    {
+      "file": "Corn kitchen card.html",
+      "steps": [
+        "card"
+      ]
+    }
+  ],
+  "manifest": "da122834efd79ac18eb772919f9956801a582241589e8cb8af391868bd3fb4f4"
+}

@@ -1,0 +1,210 @@
+{
+  "design": "8c2da54f58beae2cfe510732e3f8e56ab3ac0f03ae2d6bd272ebdbe523b82efb",
+  "source": "3333583177e3e339636d2eb0c5e114307692cf10605d49480fd651cd3276c031",
+  "data": "f5f7e7c18ac44eae786e1882b69804e5973881d2c367069fc4e6e96c57978eb7",
+  "scope": "Single-change guarantees. Public panel ratings reused as binary data, no intervention or skill test.",
+  "tests": [
+    {
+      "n": 4,
+      "clean": 10,
+      "direct": 10,
+      "ordered": 3,
+      "atPicture": 3,
+      "noWitness": [],
+      "refusals": 20,
+      "pairs": 625,
+      "unsettled": 593
+    },
+    {
+      "n": 5,
+      "clean": 15,
+      "direct": 15,
+      "ordered": 6,
+      "atPicture": 6,
+      "noWitness": [],
+      "refusals": 30,
+      "pairs": 1296,
+      "unsettled": 1222
+    },
+    {
+      "n": 6,
+      "clean": 21,
+      "direct": 21,
+      "ordered": 10,
+      "atPicture": 10,
+      "noWitness": [],
+      "refusals": 35,
+      "pairs": 1764,
+      "unsettled": 1630
+    },
+    {
+      "n": 7,
+      "clean": 28,
+      "direct": 28,
+      "ordered": 15,
+      "atPicture": 15,
+      "noWitness": [],
+      "refusals": 40,
+      "pairs": 2304,
+      "unsettled": 2092
+    },
+    {
+      "n": 8,
+      "clean": 36,
+      "direct": 36,
+      "ordered": 21,
+      "atPicture": 21,
+      "noWitness": [],
+      "refusals": 45,
+      "pairs": 2916,
+      "unsettled": 2608
+    },
+    {
+      "n": 9,
+      "clean": 45,
+      "direct": 45,
+      "ordered": 28,
+      "atPicture": 28,
+      "noWitness": [],
+      "refusals": 50,
+      "pairs": 3600,
+      "unsettled": 3178
+    },
+    {
+      "n": 10,
+      "clean": 55,
+      "direct": 55,
+      "ordered": 36,
+      "atPicture": 36,
+      "noWitness": [],
+      "refusals": 55,
+      "pairs": 4356,
+      "unsettled": 3802
+    },
+    {
+      "n": 11,
+      "clean": 66,
+      "direct": 66,
+      "ordered": 45,
+      "atPicture": 45,
+      "noWitness": [],
+      "refusals": 60,
+      "pairs": 5184,
+      "unsettled": 4480
+    },
+    {
+      "n": 12,
+      "clean": 78,
+      "direct": 78,
+      "ordered": 55,
+      "atPicture": 52,
+      "noWitness": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "refusals": 65,
+      "pairs": 6084,
+      "unsettled": 5212
+    }
+  ],
+  "fixtures": [
+    [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    [
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  ],
+  "panels": [
+    {
+      "margin": 0,
+      "pairs": 3655,
+      "differ": 3499,
+      "nonmonotone": 3283,
+      "opposedBothWays": 1344,
+      "methods": {
+        "adaptive": {
+          "direct": 3400,
+          "reversals": 2809,
+          "order": 410,
+          "oppositeElsewhere": 74,
+          "unsupportedOnFull": 71,
+          "orderOnMonotone": 142,
+          "cleanConflicts": 258
+        },
+        "even": {
+          "direct": 3270,
+          "reversals": 2511,
+          "order": 292,
+          "oppositeElsewhere": 21,
+          "unsupportedOnFull": 54,
+          "orderOnMonotone": 75,
+          "cleanConflicts": 249
+        },
+        "bestOrderFixed": {
+          "direct": 3262,
+          "reversals": 2474,
+          "order": 282,
+          "oppositeElsewhere": 26,
+          "unsupportedOnFull": 66,
+          "orderOnMonotone": 90,
+          "cleanConflicts": 159
+        }
+      }
+    },
+    {
+      "margin": 1,
+      "pairs": 3655,
+      "differ": 3051,
+      "nonmonotone": 2445,
+      "opposedBothWays": 713,
+      "methods": {
+        "adaptive": {
+          "direct": 2894,
+          "reversals": 1985,
+          "order": 518,
+          "oppositeElsewhere": 62,
+          "unsupportedOnFull": 0,
+          "orderOnMonotone": 311,
+          "cleanConflicts": 631
+        },
+        "even": {
+          "direct": 2720,
+          "reversals": 1566,
+          "order": 385,
+          "oppositeElsewhere": 22,
+          "unsupportedOnFull": 105,
+          "orderOnMonotone": 110,
+          "cleanConflicts": 611
+        },
+        "bestOrderFixed": {
+          "direct": 2601,
+          "reversals": 1762,
+          "order": 305,
+          "oppositeElsewhere": 16,
+          "unsupportedOnFull": 0,
+          "orderOnMonotone": 139,
+          "cleanConflicts": 355
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "inputs": {
+    "D___2_utensil_struct.mat": "56c7aa7a2215923db1e911a0f58b7c0fb9993e6f0530be64b13a069bc3777e96",
+    "D___4_frames_where_to_split_vicon_data.mat": "54a3fef24a9deacde300cdbd8cee138fda62224531b8864555430df6053ab21b"
+  },
+  "counts": {
+    "boundaries": 2821,
+    "valid": 2821
+  },
+  "coverage": {
+    "chic spatula": {
+      "total": 221,
+      "eligible": 9
+    },
+    "eggp spatula": {
+      "total": 227,
+      "eligible": 7
+    },
+    "eggp tweezer": {
+      "total": 257,
+      "eligible": 8
+    },
+    "hamb spatula": {
+      "total": 437,
+      "eligible": 9
+    },
+    "zuch spatula": {
+      "total": 965,
+      "eligible": 9
+    },
+    "zuch tweezer": {
+      "total": 714,
+      "eligible": 9
+    }
+  },
+  "included": [
+    [
+      "chic",
+      "spatula"
+    ],
+    [
+      "hamb",
+      "spatula"
+    ],
+    [
+      "zuch",
+      "spatula"
+    ],
+    [
+      "zuch",
+      "tweezer"
+    ]
+  ],
+  "chef_pairs": {
+    "comparisons": 24,
+    "same_order": 14,
+    "opposite": 10,
+    "tied": 0,
+    "mean_credit": 0.5833333333333334
+  },
+  "new_food": {
+    "everyone": {
+      "copy": {
+        "n": 27,
+        "absolute_log": 0.16344834472357353,
+        "factor": 1.1775645261952559,
+        "absolute_seconds": 0.4388888888888889
+      },
+      "others": {
+        "n": 27,
+        "absolute_log": 0.11728680086913441,
+        "factor": 1.124441874356478,
+        "absolute_seconds": 0.3091666666666666
+      },
+      "relative": {
+        "n": 27,
+        "absolute_log": 0.09776385980236903,
+        "factor": 1.102702362007844,
+        "absolute_seconds": 0.26246069164796815
+      }
+    },
+    "chefs": {
+      "copy": {
+        "n": 12,
+        "absolute_log": 0.15286918249840478,
+        "factor": 1.165172544011242,
+        "absolute_seconds": 0.4124999999999999
+      },
+      "others": {
+        "n": 12,
+        "absolute_log": 0.07385655167049832,
+        "factor": 1.0766523504372003,
+        "absolute_seconds": 0.19645833333333326
+      },
+      "relative": {
+        "n": 12,
+        "absolute_log": 0.09371523350739064,
+        "factor": 1.0982469574493583,
+        "absolute_seconds": 0.253392935224048
+      }
+    }
+  },
+  "new_food_and_tool": {
+    "everyone": {
+      "copy": {
+        "n": 27,
+        "absolute_log": 0.13519484827644934,
+        "factor": 1.1447598170991458,
+        "absolute_seconds": 0.36675925925925923
+      },
+      "others": {
+        "n": 27,
+        "absolute_log": 0.11446021164103544,
+        "factor": 1.1212680267616593,
+        "absolute_seconds": 0.3116666666666667
+      },
+      "relative": {
+        "n": 27,
+        "absolute_log": 0.10392025462913666,
+        "factor": 1.1095119729438558,
+        "absolute_seconds": 0.2880149808158418
+      }
+    },
+    "chefs": {
+      "copy": {
+        "n": 12,
+        "absolute_log": 0.1515987628997853,
+        "factor": 1.163693225851912,
+        "absolute_seconds": 0.403125
+      },
+      "others": {
+        "n": 12,
+        "absolute_log": 0.06741385290256871,
+        "factor": 1.0697381007959572,
+        "absolute_seconds": 0.1835416666666667
+      },
+      "relative": {
+        "n": 12,
+        "absolute_log": 0.09275858169598068,
+        "factor": 1.097196819896224,
+        "absolute_seconds": 0.24987981486892766
+      }
+    }
+  }
+}

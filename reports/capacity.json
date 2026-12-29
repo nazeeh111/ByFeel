@@ -1,0 +1,137 @@
+{
+  "url": "https://raw.githubusercontent.com/CORSMAL/CORSMALChallengeEvalToolkit/3e689d89701b3bfedd336b44b997d03eff57e564/annotations/ccm_train_annotation.csv",
+  "sha": "34c9e9f20ab418b94e6cc04c069396d2e80f66f93085ee6fbcdf6c0f1f7e9e16",
+  "n": 684,
+  "notes": "Reported dimensions only. Outside dimensions need not equal the inner cavity. Fixed examples, no fitting. Boxes intentionally outside the model.",
+  "rows": [
+    {
+      "id": 1,
+      "t": 98,
+      "b": 61,
+      "h": 119,
+      "depth": -1,
+      "ml": 520,
+      "category": "cup or glass",
+      "cyl": 897.6127113910221,
+      "taper": 601.3681163397507,
+      "topError": 0.7261782911365811,
+      "taperError": 0.1564771468072128
+    },
+    {
+      "id": 2,
+      "t": 69,
+      "b": 42,
+      "h": 72,
+      "depth": -1,
+      "ml": 185,
+      "category": "cup or glass",
+      "cyl": 269.2282072273381,
+      "taper": 177.61936544865972,
+      "topError": 0.45528760663425993,
+      "taperError": 0.03989532189913669
+    },
+    {
+      "id": 3,
+      "t": 69,
+      "b": 39,
+      "h": 85,
+      "depth": -1,
+      "ml": 202,
+      "category": "cup or glass",
+      "cyl": 317.83885575449636,
+      "taper": 199.67570207135026,
+      "topError": 0.5734596819529523,
+      "taperError": 0.011506425389355202
+    },
+    {
+      "id": 4,
+      "t": 88,
+      "b": 56,
+      "h": 91,
+      "depth": -1,
+      "ml": 296,
+      "category": "cup or glass",
+      "cyl": 553.4732273388354,
+      "taper": 376.6057497319348,
+      "topError": 0.8698419842528222,
+      "taperError": 0.27231672206734725
+    },
+    {
+      "id": 5,
+      "t": 81,
+      "b": 67,
+      "h": 136,
+      "depth": -1,
+      "ml": 363,
+      "category": "cup or glass",
+      "cyl": 700.8076396068894,
+      "taper": 586.6589177362556,
+      "topError": 0.930599558145701,
+      "taperError": 0.6161402692458833
+    },
+    {
+      "id": 6,
+      "t": 49,
+      "b": 59,
+      "h": 175,
+      "depth": -1,
+      "ml": 128,
+      "category": "cup or glass",
+      "cyl": 330.00467330552283,
+      "taper": 401.9340551033391,
+      "topError": 1.578161510199397,
+      "taperError": 2.140109805494837
+    },
+    {
+      "id": 7,
+      "t": 193,
+      "b": 193,
+      "h": 241,
+      "depth": 69,
+      "ml": 3209.397,
+      "category": "rectangular box",
+      "cyl": 7050.526381402365,
+      "taper": 7050.526381402365,
+      "topError": 1.1968383410972105,
+      "taperError": 1.1968383410972105
+    },
+    {
+      "id": 8,
+      "t": 135,
+      "b": 135,
+      "h": 164,
+      "depth": 56,
+      "ml": 1239.84,
+      "category": "rectangular box",
+      "cyl": 2347.476570578633,
+      "taper": 2347.476570578633,
+      "topError": 0.8933705724759915,
+      "taperError": 0.8933705724759915
+    },
+    {
+      "id": 9,
+      "t": 80,
+      "b": 80,
+      "h": 131,
+      "depth": 45,
+      "ml": 471.6,
+      "category": "rectangular box",
+      "cyl": 658.4778201924207,
+      "taper": 658.4778201924207,
+      "topError": 0.3962634015954638,
+      "taperError": 0.3962634015954638
+    }
+  ],
+  "results": {
+    "all": {
+      "n": 9,
+      "top": 0.8698419842528222,
+      "taper": 0.3962634015954638
+    },
+    "cupsAndGlasses": {
+      "n": 6,
+      "top": 0.7980101376947016,
+      "taper": 0.21439693443728003
+    }
+  }
+}

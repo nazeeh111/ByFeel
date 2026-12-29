@@ -1,0 +1,1750 @@
+{
+  "summary": {
+    "split": "test",
+    "count": 30,
+    "tracked": 22,
+    "accepted": 21,
+    "unique": 30,
+    "estimates": 167,
+    "attempts": 270,
+    "meanPitchOnlyError": 4.3743283928571435,
+    "meanAbsoluteError": 4.069747880763416,
+    "meanAbsoluteClockError": 6.426565832388511,
+    "better": 17,
+    "over10": 10
+  },
+  "results": [
+    {
+      "id": "001",
+      "lag": 0.08,
+      "reason": "No clear rise in pitch. Use a visible water line or listen again."
+    },
+    {
+      "id": "002",
+      "lag": 0.13,
+      "begin": 3.104,
+      "end": 14.544,
+      "startHz": 517.47186,
+      "endHz": 2044.70845,
+      "a": 15.80307,
+      "b": 84.14351,
+      "track": 0.76687,
+      "checks": [
+        {
+          "time": 4.248,
+          "clock": 10,
+          "estimate": 13,
+          "pitch": 15,
+          "truth": 12.29061
+        },
+        {
+          "time": 5.392,
+          "clock": 20,
+          "estimate": 24,
+          "pitch": 28,
+          "truth": 25.94222
+        },
+        {
+          "time": 6.536,
+          "clock": 30,
+          "estimate": 36,
+          "pitch": 41,
+          "truth": 38.80039
+        },
+        {
+          "time": 7.68,
+          "clock": 40,
+          "estimate": 45,
+          "pitch": 50,
+          "truth": 51.49414
+        },
+        {
+          "time": 8.824,
+          "clock": 50,
+          "estimate": null,
+          "pitch": null,
+          "truth": 66.21024
+        },
+        {
+          "time": 9.968,
+          "clock": 60,
+          "estimate": 73,
+          "pitch": 85,
+          "truth": 81.00234
+        },
+        {
+          "time": 11.112,
+          "clock": 70,
+          "estimate": 81,
+          "pitch": 91,
+          "truth": 87.39845
+        },
+        {
+          "time": 12.256,
+          "clock": 80,
+          "estimate": 88,
+          "pitch": 95,
+          "truth": 93.40873
+        },
+        {
+          "time": 13.4,
+          "clock": 90,
+          "estimate": 91,
+          "pitch": 91,
+          "truth": 98.44148
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 3.1366099999999992,
+      "error": 4.899642500000001,
+      "clockError": 11.097295
+    },
+    {
+      "id": "003",
+      "lag": 0.08,
+      "reason": "No clear rise in pitch. Use a visible water line or listen again."
+    },
+    {
+      "id": "004",
+      "lag": 0.08,
+      "begin": 3.664,
+      "end": 13.184,
+      "startHz": 527.0833,
+      "endHz": 1625.51386,
+      "a": 17.35969,
+      "b": 83.8056,
+      "track": 0.68493,
+      "checks": [
+        {
+          "time": 4.616,
+          "clock": 10,
+          "estimate": 10,
+          "pitch": 10,
+          "truth": 9.08931
+        },
+        {
+          "time": 5.568,
+          "clock": 20,
+          "estimate": 23,
+          "pitch": 25,
+          "truth": 20.17231
+        },
+        {
+          "time": 6.52,
+          "clock": 30,
+          "estimate": 38,
+          "pitch": 46,
+          "truth": 32.47629
+        },
+        {
+          "time": 7.472,
+          "clock": 40,
+          "estimate": 45,
+          "pitch": 50,
+          "truth": 42.61721
+        },
+        {
+          "time": 8.424,
+          "clock": 50,
+          "estimate": 57,
+          "pitch": 63,
+          "truth": 55.40927
+        },
+        {
+          "time": 9.376,
+          "clock": 60,
+          "estimate": null,
+          "pitch": null,
+          "truth": 68.9172
+        },
+        {
+          "time": 10.328,
+          "clock": 70,
+          "estimate": 80,
+          "pitch": 89,
+          "truth": 80.00087
+        },
+        {
+          "time": 11.28,
+          "clock": 80,
+          "estimate": null,
+          "pitch": null,
+          "truth": 88.48553
+        },
+        {
+          "time": 12.232,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 96.12548
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 7.2057899999999995,
+      "error": 2.2060800000000014,
+      "clockError": 3.597773333333334
+    },
+    {
+      "id": "005",
+      "lag": 0.13,
+      "reason": "No clear rise in pitch. Use a visible water line or listen again."
+    },
+    {
+      "id": "006",
+      "lag": 0.12,
+      "begin": 4.144,
+      "end": 14.784,
+      "startHz": 528.23598,
+      "endHz": 1872.78313,
+      "a": 17.50399,
+      "b": 81.49276,
+      "track": 0.72515,
+      "checks": [
+        {
+          "time": 5.208,
+          "clock": 10,
+          "estimate": 9,
+          "pitch": 8,
+          "truth": 6.47549
+        },
+        {
+          "time": 6.272,
+          "clock": 20,
+          "estimate": 21,
+          "pitch": 21,
+          "truth": 17.21339
+        },
+        {
+          "time": 7.336,
+          "clock": 30,
+          "estimate": 40,
+          "pitch": 50,
+          "truth": 26.88078
+        },
+        {
+          "time": 8.4,
+          "clock": 40,
+          "estimate": 41,
+          "pitch": 41,
+          "truth": 39.40917
+        },
+        {
+          "time": 9.464,
+          "clock": 50,
+          "estimate": 54,
+          "pitch": 57,
+          "truth": 51.22963
+        },
+        {
+          "time": 10.528,
+          "clock": 60,
+          "estimate": 64,
+          "pitch": 68,
+          "truth": 64.1556
+        },
+        {
+          "time": 11.592,
+          "clock": 70,
+          "estimate": 72,
+          "pitch": 74,
+          "truth": 77.41531
+        },
+        {
+          "time": 12.656,
+          "clock": 80,
+          "estimate": 84,
+          "pitch": 88,
+          "truth": 88.219
+        },
+        {
+          "time": 13.72,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 93.91307
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 5.408781249999999,
+      "error": 4.1976812500000005,
+      "clockError": 3.88008875
+    },
+    {
+      "id": "007",
+      "lag": 0.12,
+      "begin": 3.584,
+      "end": 12.784,
+      "startHz": 521.32124,
+      "endHz": 1830.61286,
+      "a": 16.19344,
+      "b": 83.82901,
+      "track": 0.76296,
+      "checks": [
+        {
+          "time": 4.504,
+          "clock": 10,
+          "estimate": 11,
+          "pitch": 12,
+          "truth": 9.66276
+        },
+        {
+          "time": 5.424,
+          "clock": 20,
+          "estimate": 23,
+          "pitch": 26,
+          "truth": 23.20885
+        },
+        {
+          "time": 6.344,
+          "clock": 30,
+          "estimate": 36,
+          "pitch": 42,
+          "truth": 36.02302
+        },
+        {
+          "time": 7.264,
+          "clock": 40,
+          "estimate": 46,
+          "pitch": 51,
+          "truth": 46.70897
+        },
+        {
+          "time": 8.184,
+          "clock": 50,
+          "estimate": 55,
+          "pitch": 60,
+          "truth": 57.35467
+        },
+        {
+          "time": 9.104,
+          "clock": 60,
+          "estimate": 67,
+          "pitch": 74,
+          "truth": 67.52975
+        },
+        {
+          "time": 10.024,
+          "clock": 70,
+          "estimate": 80,
+          "pitch": 89,
+          "truth": 80.48298
+        },
+        {
+          "time": 10.944,
+          "clock": 80,
+          "estimate": 85,
+          "pitch": 89,
+          "truth": 88.82743
+        },
+        {
+          "time": 11.864,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 95.68492
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 4.150196249999998,
+      "error": 1.1841137500000019,
+      "clockError": 6.309113750000002
+    },
+    {
+      "id": "008",
+      "lag": 0.08,
+      "begin": 3.504,
+      "end": 12.864,
+      "startHz": 532.41112,
+      "endHz": 1569.62315,
+      "a": 16.42137,
+      "b": 84.25682,
+      "track": 0.74324,
+      "checks": [
+        {
+          "time": 4.44,
+          "clock": 10,
+          "estimate": 11,
+          "pitch": 12,
+          "truth": 10.81431
+        },
+        {
+          "time": 5.376,
+          "clock": 20,
+          "estimate": 25,
+          "pitch": 29,
+          "truth": 24.4146
+        },
+        {
+          "time": 6.312,
+          "clock": 30,
+          "estimate": 37,
+          "pitch": 44,
+          "truth": 40.1761
+        },
+        {
+          "time": 7.248,
+          "clock": 40,
+          "estimate": 52,
+          "pitch": 64,
+          "truth": 54.41944
+        },
+        {
+          "time": 8.184,
+          "clock": 50,
+          "estimate": 64,
+          "pitch": 78,
+          "truth": 68.96646
+        },
+        {
+          "time": 9.12,
+          "clock": 60,
+          "estimate": 74,
+          "pitch": 87,
+          "truth": 80.19925
+        },
+        {
+          "time": 10.056,
+          "clock": 70,
+          "estimate": 83,
+          "pitch": 96,
+          "truth": 89.3107
+        },
+        {
+          "time": 10.992,
+          "clock": 80,
+          "estimate": 87,
+          "pitch": 94,
+          "truth": 94.8006
+        },
+        {
+          "time": 11.928,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 99.02596
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 5.3124675,
+      "error": 3.9554550000000006,
+      "clockError": 12.8876825
+    },
+    {
+      "id": "009",
+      "lag": 0.13,
+      "reason": "No clear rise in pitch. Use a visible water line or listen again."
+    },
+    {
+      "id": "010",
+      "lag": 0.08,
+      "begin": 3.424,
+      "end": 9.584,
+      "startHz": 499.3534,
+      "endHz": 1014.53596,
+      "a": 11.19714,
+      "b": 56.26409,
+      "track": 0.80208,
+      "checks": [
+        {
+          "time": 4.04,
+          "clock": 10,
+          "estimate": 10,
+          "pitch": 10,
+          "truth": 10.33659
+        },
+        {
+          "time": 4.656,
+          "clock": 20,
+          "estimate": 21,
+          "pitch": 22,
+          "truth": 24.8461
+        },
+        {
+          "time": 5.272,
+          "clock": 30,
+          "estimate": 34,
+          "pitch": 38,
+          "truth": 37.0725
+        },
+        {
+          "time": 5.888,
+          "clock": 40,
+          "estimate": 46,
+          "pitch": 51,
+          "truth": 50.45142
+        },
+        {
+          "time": 6.504,
+          "clock": 50,
+          "estimate": 53,
+          "pitch": 55,
+          "truth": 62.23009
+        },
+        {
+          "time": 7.12,
+          "clock": 60,
+          "estimate": 64,
+          "pitch": 68,
+          "truth": 71.51242
+        },
+        {
+          "time": 7.736,
+          "clock": 70,
+          "estimate": 75,
+          "pitch": 79,
+          "truth": 81.43802
+        },
+        {
+          "time": 8.352,
+          "clock": 80,
+          "estimate": 84,
+          "pitch": 87,
+          "truth": 91.22957
+        },
+        {
+          "time": 8.968,
+          "clock": 90,
+          "estimate": 93,
+          "pitch": 95,
+          "truth": 100
+        }
+      ],
+      "pitchWeight": 0.5069444444444444,
+      "pitchError": 3.0076522222222217,
+      "error": 5.457412222222221,
+      "clockError": 8.790745555555553
+    },
+    {
+      "id": "011",
+      "lag": 0.04,
+      "begin": 2.944,
+      "end": 7.424,
+      "startHz": 521.56734,
+      "endHz": 1002.09363,
+      "a": 17.06969,
+      "b": 55.92732,
+      "track": 0.7013,
+      "checks": [
+        {
+          "time": 3.392,
+          "clock": 10,
+          "estimate": 9,
+          "pitch": 8,
+          "truth": 11.84379
+        },
+        {
+          "time": 3.84,
+          "clock": 20,
+          "estimate": 20,
+          "pitch": 19,
+          "truth": 22.12022
+        },
+        {
+          "time": 4.288,
+          "clock": 30,
+          "estimate": null,
+          "pitch": null,
+          "truth": 36.21788
+        },
+        {
+          "time": 4.736,
+          "clock": 40,
+          "estimate": 45,
+          "pitch": 49,
+          "truth": 50.31861
+        },
+        {
+          "time": 5.184,
+          "clock": 50,
+          "estimate": 55,
+          "pitch": 59,
+          "truth": 59.47121
+        },
+        {
+          "time": 5.632,
+          "clock": 60,
+          "estimate": 65,
+          "pitch": 69,
+          "truth": 72.18461
+        },
+        {
+          "time": 6.08,
+          "clock": 70,
+          "estimate": 74,
+          "pitch": 77,
+          "truth": 86.10725
+        },
+        {
+          "time": 6.528,
+          "clock": 80,
+          "estimate": 82,
+          "pitch": 83,
+          "truth": 95.62088
+        },
+        {
+          "time": 6.976,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 100
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 4.80951,
+      "error": 6.80951,
+      "clockError": 9.666652857142859
+    },
+    {
+      "id": "012",
+      "lag": 0.04,
+      "begin": 2.464,
+      "end": 6.704,
+      "startHz": 503.66246,
+      "endHz": 961.99418,
+      "a": 14.07985,
+      "b": 56.96043,
+      "track": 0.68493,
+      "checks": [
+        {
+          "time": 2.888,
+          "clock": 10,
+          "estimate": 7,
+          "pitch": 5,
+          "truth": 7.73276
+        },
+        {
+          "time": 3.312,
+          "clock": 20,
+          "estimate": 22,
+          "pitch": 23,
+          "truth": 16.05416
+        },
+        {
+          "time": 3.736,
+          "clock": 30,
+          "estimate": 27,
+          "pitch": 24,
+          "truth": 27.16188
+        },
+        {
+          "time": 4.16,
+          "clock": 40,
+          "estimate": 40,
+          "pitch": 39,
+          "truth": 37.57649
+        },
+        {
+          "time": 4.584,
+          "clock": 50,
+          "estimate": 51,
+          "pitch": 51,
+          "truth": 48.57107
+        },
+        {
+          "time": 5.008,
+          "clock": 60,
+          "estimate": 60,
+          "pitch": 60,
+          "truth": 60.88012
+        },
+        {
+          "time": 5.432,
+          "clock": 70,
+          "estimate": 71,
+          "pitch": 71,
+          "truth": 72.29998
+        },
+        {
+          "time": 5.856,
+          "clock": 80,
+          "estimate": 87,
+          "pitch": 94,
+          "truth": 84.87037
+        },
+        {
+          "time": 6.28,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 97.87626
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 3.5003312500000012,
+      "error": 2.0003312500000012,
+      "clockError": 2.61926375
+    },
+    {
+      "id": "013",
+      "lag": 0.12,
+      "begin": 2.544,
+      "end": 8.784,
+      "startHz": 513.66959,
+      "endHz": 949.1587,
+      "a": 15.48667,
+      "b": 56.42112,
+      "track": 0.75,
+      "checks": [
+        {
+          "time": 3.168,
+          "clock": 10,
+          "estimate": 9,
+          "pitch": 8,
+          "truth": 8.22186
+        },
+        {
+          "time": 3.792,
+          "clock": 20,
+          "estimate": 22,
+          "pitch": 23,
+          "truth": 19.14648
+        },
+        {
+          "time": 4.416,
+          "clock": 30,
+          "estimate": 30,
+          "pitch": 29,
+          "truth": 27.85181
+        },
+        {
+          "time": 5.04,
+          "clock": 40,
+          "estimate": 41,
+          "pitch": 41,
+          "truth": 38.76425
+        },
+        {
+          "time": 5.664,
+          "clock": 50,
+          "estimate": 52,
+          "pitch": 54,
+          "truth": 48.07486
+        },
+        {
+          "time": 6.288,
+          "clock": 60,
+          "estimate": 63,
+          "pitch": 66,
+          "truth": 59.23468
+        },
+        {
+          "time": 6.912,
+          "clock": 70,
+          "estimate": 71,
+          "pitch": 72,
+          "truth": 70.57348
+        },
+        {
+          "time": 7.536,
+          "clock": 80,
+          "estimate": 80,
+          "pitch": 80,
+          "truth": 82.49937
+        },
+        {
+          "time": 8.16,
+          "clock": 90,
+          "estimate": 93,
+          "pitch": 95,
+          "truth": 98.74565
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 3.0912577777777774,
+      "error": 2.708622222222222,
+      "clockError": 2.280506666666667
+    },
+    {
+      "id": "014",
+      "lag": 0.13,
+      "begin": 2.224,
+      "end": 6.544,
+      "startHz": 502.27388,
+      "endHz": 942.63194,
+      "a": 12.88825,
+      "b": 56.61922,
+      "track": 0.71014,
+      "checks": [
+        {
+          "time": 2.656,
+          "clock": 10,
+          "estimate": null,
+          "pitch": null,
+          "truth": 7.52602
+        },
+        {
+          "time": 3.088,
+          "clock": 20,
+          "estimate": 21,
+          "pitch": 22,
+          "truth": 18.73971
+        },
+        {
+          "time": 3.52,
+          "clock": 30,
+          "estimate": 31,
+          "pitch": 31,
+          "truth": 29.81876
+        },
+        {
+          "time": 3.952,
+          "clock": 40,
+          "estimate": 41,
+          "pitch": 42,
+          "truth": 41.38425
+        },
+        {
+          "time": 4.384,
+          "clock": 50,
+          "estimate": 52,
+          "pitch": 54,
+          "truth": 49.55324
+        },
+        {
+          "time": 4.816,
+          "clock": 60,
+          "estimate": 60,
+          "pitch": 59,
+          "truth": 58.3266
+        },
+        {
+          "time": 5.248,
+          "clock": 70,
+          "estimate": 66,
+          "pitch": 61,
+          "truth": 69.70459
+        },
+        {
+          "time": 5.68,
+          "clock": 80,
+          "estimate": 82,
+          "pitch": 84,
+          "truth": 81.37612
+        },
+        {
+          "time": 6.112,
+          "clock": 90,
+          "estimate": 92,
+          "pitch": 94,
+          "truth": 94.20238
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 2.7135362499999998,
+      "error": 1.8095987500000001,
+      "clockError": 1.3524812500000012
+    },
+    {
+      "id": "015",
+      "lag": 0.05,
+      "reason": "No clear rise in pitch. Use a visible water line or listen again."
+    },
+    {
+      "id": "016",
+      "lag": 0.09,
+      "begin": 3.264,
+      "end": 8.304,
+      "startHz": 510.55108,
+      "endHz": 956.57956,
+      "a": 14.72627,
+      "b": 55.29247,
+      "track": 0.72289,
+      "checks": [
+        {
+          "time": 3.768,
+          "clock": 10,
+          "estimate": 13,
+          "pitch": 15,
+          "truth": 9.67658
+        },
+        {
+          "time": 4.272,
+          "clock": 20,
+          "estimate": 24,
+          "pitch": 28,
+          "truth": 24.27218
+        },
+        {
+          "time": 4.776,
+          "clock": 30,
+          "estimate": 35,
+          "pitch": 40,
+          "truth": 38.5128
+        },
+        {
+          "time": 5.28,
+          "clock": 40,
+          "estimate": 43,
+          "pitch": 45,
+          "truth": 48.91904
+        },
+        {
+          "time": 5.784,
+          "clock": 50,
+          "estimate": 57,
+          "pitch": 63,
+          "truth": 59.38246
+        },
+        {
+          "time": 6.288,
+          "clock": 60,
+          "estimate": 66,
+          "pitch": 72,
+          "truth": 72.15554
+        },
+        {
+          "time": 6.792,
+          "clock": 70,
+          "estimate": 76,
+          "pitch": 81,
+          "truth": 85.65285
+        },
+        {
+          "time": 7.296,
+          "clock": 80,
+          "estimate": 85,
+          "pitch": 89,
+          "truth": 97.59218
+        },
+        {
+          "time": 7.8,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 100
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 3.9344487500000005,
+      "error": 5.47630875,
+      "clockError": 9.601308750000001
+    },
+    {
+      "id": "017",
+      "lag": 0.04,
+      "begin": 3.024,
+      "end": 7.184,
+      "startHz": 523.81228,
+      "endHz": 924.41542,
+      "a": 19.26514,
+      "b": 55.44825,
+      "track": 0.68421,
+      "checks": [
+        {
+          "time": 3.44,
+          "clock": 10,
+          "estimate": 11,
+          "pitch": 11,
+          "truth": 1.35
+        },
+        {
+          "time": 3.856,
+          "clock": 20,
+          "estimate": 20,
+          "pitch": 19,
+          "truth": 13.32611
+        },
+        {
+          "time": 4.272,
+          "clock": 30,
+          "estimate": 35,
+          "pitch": 39,
+          "truth": 28.0434
+        },
+        {
+          "time": 4.688,
+          "clock": 40,
+          "estimate": 43,
+          "pitch": 46,
+          "truth": 40.03645
+        },
+        {
+          "time": 5.104,
+          "clock": 50,
+          "estimate": 53,
+          "pitch": 55,
+          "truth": 49.62771
+        },
+        {
+          "time": 5.52,
+          "clock": 60,
+          "estimate": 63,
+          "pitch": 66,
+          "truth": 60.06868
+        },
+        {
+          "time": 5.936,
+          "clock": 70,
+          "estimate": 74,
+          "pitch": 77,
+          "truth": 71.03673
+        },
+        {
+          "time": 6.352,
+          "clock": 80,
+          "estimate": 83,
+          "pitch": 86,
+          "truth": 83.28877
+        },
+        {
+          "time": 6.768,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 95.18975
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 6.527768749999999,
+      "error": 4.474961249999999,
+      "clockError": 2.760426250000001
+    },
+    {
+      "id": "018",
+      "lag": 0.13,
+      "begin": 2.704,
+      "end": 6.544,
+      "startHz": 511.12527,
+      "endHz": 952.48852,
+      "a": 15.03349,
+      "b": 54.67816,
+      "track": 0.68116,
+      "checks": [
+        {
+          "time": 3.088,
+          "clock": 10,
+          "estimate": 12,
+          "pitch": 13,
+          "truth": 8.7952
+        },
+        {
+          "time": 3.472,
+          "clock": 20,
+          "estimate": 24,
+          "pitch": 27,
+          "truth": 23.74715
+        },
+        {
+          "time": 3.856,
+          "clock": 30,
+          "estimate": 33,
+          "pitch": 35,
+          "truth": 36.42713
+        },
+        {
+          "time": 4.24,
+          "clock": 40,
+          "estimate": 42,
+          "pitch": 43,
+          "truth": 48.45734
+        },
+        {
+          "time": 4.624,
+          "clock": 50,
+          "estimate": 53,
+          "pitch": 56,
+          "truth": 60.52583
+        },
+        {
+          "time": 5.008,
+          "clock": 60,
+          "estimate": 64,
+          "pitch": 68,
+          "truth": 72.33576
+        },
+        {
+          "time": 5.392,
+          "clock": 70,
+          "estimate": 76,
+          "pitch": 82,
+          "truth": 83.31252
+        },
+        {
+          "time": 5.776,
+          "clock": 80,
+          "estimate": 85,
+          "pitch": 90,
+          "truth": 94.51335
+        },
+        {
+          "time": 6.16,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 100
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 3.6286975000000004,
+      "error": 5.7536975,
+      "clockError": 8.815485
+    },
+    {
+      "id": "019",
+      "lag": 0.09,
+      "begin": 2.304,
+      "end": 5.904,
+      "startHz": 556.95356,
+      "endHz": 880.67744,
+      "a": 22.741,
+      "b": 54.83681,
+      "track": 0.69231,
+      "checks": [
+        {
+          "time": 2.664,
+          "clock": 10,
+          "estimate": 9,
+          "pitch": 9,
+          "truth": 8.42023
+        },
+        {
+          "time": 3.024,
+          "clock": 20,
+          "estimate": 22,
+          "pitch": 24,
+          "truth": 24.80141
+        },
+        {
+          "time": 3.384,
+          "clock": 30,
+          "estimate": 33,
+          "pitch": 35,
+          "truth": 37.29533
+        },
+        {
+          "time": 3.744,
+          "clock": 40,
+          "estimate": 46,
+          "pitch": 51,
+          "truth": 50.23192
+        },
+        {
+          "time": 4.104,
+          "clock": 50,
+          "estimate": 62,
+          "pitch": 74,
+          "truth": 63.08921
+        },
+        {
+          "time": 4.464,
+          "clock": 60,
+          "estimate": 74,
+          "pitch": 87,
+          "truth": 78.02055
+        },
+        {
+          "time": 4.824,
+          "clock": 70,
+          "estimate": null,
+          "pitch": null,
+          "truth": 90.89294
+        },
+        {
+          "time": 5.184,
+          "clock": 80,
+          "estimate": null,
+          "pitch": null,
+          "truth": 100
+        },
+        {
+          "time": 5.544,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 100
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 4.055804999999999,
+      "error": 2.8363650000000007,
+      "clockError": 9.169698333333335
+    },
+    {
+      "id": "020",
+      "lag": 0.09,
+      "begin": 2.304,
+      "end": 6.704,
+      "startHz": 554.50158,
+      "endHz": 1017.32441,
+      "a": 18.76023,
+      "b": 54.51858,
+      "track": 0.72222,
+      "checks": [
+        {
+          "time": 2.744,
+          "clock": 10,
+          "estimate": null,
+          "pitch": null,
+          "truth": 10.1125
+        },
+        {
+          "time": 3.184,
+          "clock": 20,
+          "estimate": 20,
+          "pitch": 19,
+          "truth": 22.30568
+        },
+        {
+          "time": 3.624,
+          "clock": 30,
+          "estimate": 27,
+          "pitch": 25,
+          "truth": 36.675
+        },
+        {
+          "time": 4.064,
+          "clock": 40,
+          "estimate": 39,
+          "pitch": 38,
+          "truth": 49.92655
+        },
+        {
+          "time": 4.504,
+          "clock": 50,
+          "estimate": 45,
+          "pitch": 39,
+          "truth": 64.24004
+        },
+        {
+          "time": 4.944,
+          "clock": 60,
+          "estimate": 66,
+          "pitch": 71,
+          "truth": 79.80696
+        },
+        {
+          "time": 5.384,
+          "clock": 70,
+          "estimate": 76,
+          "pitch": 82,
+          "truth": 92.37623
+        },
+        {
+          "time": 5.824,
+          "clock": 80,
+          "estimate": 83,
+          "pitch": 86,
+          "truth": 100
+        },
+        {
+          "time": 6.264,
+          "clock": 90,
+          "estimate": 92,
+          "pitch": 93,
+          "truth": 100
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 11.5413075,
+      "error": 12.1663075,
+      "clockError": 13.1663075
+    },
+    {
+      "id": "021",
+      "lag": 0.09,
+      "reason": "No clear rise in pitch. Use a visible water line or listen again."
+    },
+    {
+      "id": "022",
+      "lag": 0.04,
+      "begin": 3.984,
+      "end": 15.744,
+      "startHz": 502.17961,
+      "endHz": 1445.63181,
+      "a": 9.26272,
+      "b": 69.73155,
+      "track": 0.81714,
+      "checks": [
+        {
+          "time": 5.16,
+          "clock": 10,
+          "estimate": 8,
+          "pitch": 7,
+          "truth": 10.10603
+        },
+        {
+          "time": 6.336,
+          "clock": 20,
+          "estimate": 19,
+          "pitch": 19,
+          "truth": 22.30591
+        },
+        {
+          "time": 7.512,
+          "clock": 30,
+          "estimate": 31,
+          "pitch": 32,
+          "truth": 34.10774
+        },
+        {
+          "time": 8.688,
+          "clock": 40,
+          "estimate": 41,
+          "pitch": 42,
+          "truth": 46.0744
+        },
+        {
+          "time": 9.864,
+          "clock": 50,
+          "estimate": 52,
+          "pitch": 53,
+          "truth": 56.11325
+        },
+        {
+          "time": 11.04,
+          "clock": 60,
+          "estimate": 60,
+          "pitch": 60,
+          "truth": 68.5583
+        },
+        {
+          "time": 12.216,
+          "clock": 70,
+          "estimate": 75,
+          "pitch": 79,
+          "truth": 79.62768
+        },
+        {
+          "time": 13.392,
+          "clock": 80,
+          "estimate": 87,
+          "pitch": 93,
+          "truth": 90.74911
+        },
+        {
+          "time": 14.568,
+          "clock": 90,
+          "estimate": 92,
+          "pitch": 93,
+          "truth": 97.1787
+        }
+      ],
+      "pitchWeight": 0.5545317406879592,
+      "pitchError": 3.4803222222222225,
+      "error": 4.424568888888889,
+      "clockError": 6.091235555555556
+    },
+    {
+      "id": "023",
+      "lag": 0.12,
+      "begin": 3.504,
+      "end": 12.544,
+      "startHz": 510.91768,
+      "endHz": 1412.85036,
+      "a": 11.13869,
+      "b": 71.11491,
+      "track": 0.78986,
+      "checks": [
+        {
+          "time": 4.408,
+          "clock": 10,
+          "estimate": 10,
+          "pitch": 10,
+          "truth": 10.66069
+        },
+        {
+          "time": 5.312,
+          "clock": 20,
+          "estimate": 20,
+          "pitch": 20,
+          "truth": 22.49913
+        },
+        {
+          "time": 6.216,
+          "clock": 30,
+          "estimate": 32,
+          "pitch": 34,
+          "truth": 33.39891
+        },
+        {
+          "time": 7.12,
+          "clock": 40,
+          "estimate": 41,
+          "pitch": 42,
+          "truth": 48.34474
+        },
+        {
+          "time": 8.024,
+          "clock": 50,
+          "estimate": 54,
+          "pitch": 58,
+          "truth": 60.3082
+        },
+        {
+          "time": 8.928,
+          "clock": 60,
+          "estimate": 67,
+          "pitch": 73,
+          "truth": 73.98992
+        },
+        {
+          "time": 9.832,
+          "clock": 70,
+          "estimate": 81,
+          "pitch": 91,
+          "truth": 83.13091
+        },
+        {
+          "time": 10.736,
+          "clock": 80,
+          "estimate": null,
+          "pitch": null,
+          "truth": 92.08856
+        },
+        {
+          "time": 11.64,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 100
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 3.03898,
+      "error": 3.9046428571428575,
+      "clockError": 7.476071428571429
+    },
+    {
+      "id": "024",
+      "lag": 0.13,
+      "reason": "No clear rise in pitch. Use a visible water line or listen again."
+    },
+    {
+      "id": "025",
+      "lag": 0.08,
+      "reason": "No clear rise in pitch. Use a visible water line or listen again."
+    },
+    {
+      "id": "026",
+      "lag": 0.13,
+      "begin": 4.224,
+      "end": 13.184,
+      "startHz": 493.38277,
+      "endHz": 2512.42698,
+      "a": 10.22532,
+      "b": 91.74944,
+      "track": 0.85039,
+      "checks": [
+        {
+          "time": 5.12,
+          "clock": 10,
+          "estimate": 6,
+          "pitch": 4,
+          "truth": 2.2108
+        },
+        {
+          "time": 6.016,
+          "clock": 20,
+          "estimate": 15,
+          "pitch": 13,
+          "truth": 9.79524
+        },
+        {
+          "time": 6.912,
+          "clock": 30,
+          "estimate": 27,
+          "pitch": 26,
+          "truth": 23.74559
+        },
+        {
+          "time": 7.808,
+          "clock": 40,
+          "estimate": 36,
+          "pitch": 34,
+          "truth": 36.39442
+        },
+        {
+          "time": 8.704,
+          "clock": 50,
+          "estimate": 51,
+          "pitch": 51,
+          "truth": 49.76032
+        },
+        {
+          "time": 9.6,
+          "clock": 60,
+          "estimate": 67,
+          "pitch": 71,
+          "truth": 61.88916
+        },
+        {
+          "time": 10.496,
+          "clock": 70,
+          "estimate": 77,
+          "pitch": 80,
+          "truth": 66.62376
+        },
+        {
+          "time": 11.392,
+          "clock": 80,
+          "estimate": 86,
+          "pitch": 89,
+          "truth": 86.12317
+        },
+        {
+          "time": 12.288,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 91.98154
+        }
+      ],
+      "pitchWeight": 0.6679790026246719,
+      "pitchError": 4.530797499999999,
+      "error": 3.68659,
+      "clockError": 4.935275
+    },
+    {
+      "id": "027",
+      "lag": 0.17,
+      "begin": 2.384,
+      "end": 11.664,
+      "startHz": 495.19867,
+      "endHz": 2454.19414,
+      "a": 9.25928,
+      "b": 85.49129,
+      "track": 0.75342,
+      "checks": [
+        {
+          "time": 3.312,
+          "clock": 10,
+          "estimate": 8,
+          "pitch": 5,
+          "truth": 4.01591
+        },
+        {
+          "time": 4.24,
+          "clock": 20,
+          "estimate": 17,
+          "pitch": 14,
+          "truth": 11.54814
+        },
+        {
+          "time": 5.168,
+          "clock": 30,
+          "estimate": 27,
+          "pitch": 24,
+          "truth": 22.95395
+        },
+        {
+          "time": 6.096,
+          "clock": 40,
+          "estimate": 36,
+          "pitch": 32,
+          "truth": 36.84706
+        },
+        {
+          "time": 7.024,
+          "clock": 50,
+          "estimate": 51,
+          "pitch": 51,
+          "truth": 50.07077
+        },
+        {
+          "time": 7.952,
+          "clock": 60,
+          "estimate": 61,
+          "pitch": 61,
+          "truth": 61.94808
+        },
+        {
+          "time": 8.88,
+          "clock": 70,
+          "estimate": 73,
+          "pitch": 76,
+          "truth": 73.54913
+        },
+        {
+          "time": 9.808,
+          "clock": 80,
+          "estimate": 83,
+          "pitch": 86,
+          "truth": 89.80949
+        },
+        {
+          "time": 10.736,
+          "clock": 90,
+          "estimate": 91,
+          "pitch": 91,
+          "truth": 95.62167
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 2.454266666666664,
+      "error": 3.13185111111111,
+      "clockError": 5.070453333333333
+    },
+    {
+      "id": "028",
+      "lag": 0.17,
+      "begin": 2.624,
+      "end": 11.264,
+      "startHz": 495.87611,
+      "endHz": 2371.20335,
+      "a": 9.57602,
+      "b": 86.30967,
+      "track": 0.71756,
+      "checks": [
+        {
+          "time": 3.488,
+          "clock": 10,
+          "estimate": 8,
+          "pitch": 5,
+          "truth": 6.03915
+        },
+        {
+          "time": 4.352,
+          "clock": 20,
+          "estimate": 20,
+          "pitch": 19,
+          "truth": 18.02295
+        },
+        {
+          "time": 5.216,
+          "clock": 30,
+          "estimate": 38,
+          "pitch": 46,
+          "truth": 32.28934
+        },
+        {
+          "time": 6.08,
+          "clock": 40,
+          "estimate": 42,
+          "pitch": 43,
+          "truth": 43.95735
+        },
+        {
+          "time": 6.944,
+          "clock": 50,
+          "estimate": 53,
+          "pitch": 56,
+          "truth": 53.72285
+        },
+        {
+          "time": 7.808,
+          "clock": 60,
+          "estimate": 64,
+          "pitch": 67,
+          "truth": 60.94349
+        },
+        {
+          "time": 8.672,
+          "clock": 70,
+          "estimate": 75,
+          "pitch": 79,
+          "truth": 69.38813
+        },
+        {
+          "time": 9.536,
+          "clock": 80,
+          "estimate": 83,
+          "pitch": 85,
+          "truth": 85.9768
+        },
+        {
+          "time": 10.4,
+          "clock": 90,
+          "estimate": 93,
+          "pitch": 95,
+          "truth": 94.75368
+        }
+      ],
+      "pitchWeight": 0.5,
+      "pitchError": 3.9836511111111097,
+      "error": 2.8586244444444437,
+      "clockError": 3.132586666666666
+    },
+    {
+      "id": "029",
+      "lag": 0.08,
+      "begin": 2.544,
+      "end": 11.824,
+      "startHz": 502.10307,
+      "endHz": 1249.72761,
+      "a": 0,
+      "b": 0,
+      "track": 0.77536,
+      "reason": "Insufficient reference change or recording length mismatch."
+    },
+    {
+      "id": "030",
+      "lag": 0.17,
+      "begin": 2.544,
+      "end": 13.504,
+      "startHz": 502.7217,
+      "endHz": 2632.84869,
+      "a": 7.87639,
+      "b": 88.66647,
+      "track": 0.83226,
+      "checks": [
+        {
+          "time": 3.64,
+          "clock": 10,
+          "estimate": 7,
+          "pitch": 5,
+          "truth": 7.35238
+        },
+        {
+          "time": 4.736,
+          "clock": 20,
+          "estimate": 17,
+          "pitch": 15,
+          "truth": 16.80551
+        },
+        {
+          "time": 5.832,
+          "clock": 30,
+          "estimate": 28,
+          "pitch": 26,
+          "truth": 29.70726
+        },
+        {
+          "time": 6.928,
+          "clock": 40,
+          "estimate": 38,
+          "pitch": 36,
+          "truth": 40.06648
+        },
+        {
+          "time": 8.024,
+          "clock": 50,
+          "estimate": 50,
+          "pitch": 50,
+          "truth": 51.71044
+        },
+        {
+          "time": 9.12,
+          "clock": 60,
+          "estimate": 61,
+          "pitch": 61,
+          "truth": 62.60505
+        },
+        {
+          "time": 10.216,
+          "clock": 70,
+          "estimate": 71,
+          "pitch": 71,
+          "truth": 71.47192
+        },
+        {
+          "time": 11.312,
+          "clock": 80,
+          "estimate": 82,
+          "pitch": 83,
+          "truth": 86.07071
+        },
+        {
+          "time": 12.408,
+          "clock": 90,
+          "estimate": null,
+          "pitch": null,
+          "truth": 95.73022
+        }
+      ],
+      "pitchWeight": 0.60752688172043,
+      "pitchError": 2.34871875,
+      "error": 1.5223412499999998,
+      "clockError": 2.2574312499999993
+    }
+  ]
+}

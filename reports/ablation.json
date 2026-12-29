@@ -1,0 +1,84 @@
+{
+  "population": 84,
+  "pairs": 43,
+  "products": 9,
+  "attribute": "firmness",
+  "margin": 1,
+  "summary": {
+    "group": {
+      "loss": 0.3850129198966409,
+      "accuracy": 0.6291989664082686
+    },
+    "zero": {
+      "loss": 0.4392764857881135,
+      "accuracy": 0.5839793281653748
+    },
+    "one": {
+      "loss": 0.3320413436692505,
+      "accuracy": 0.6808785529715762
+    },
+    "two": {
+      "loss": 0.3281653746770024,
+      "accuracy": 0.6808785529715762
+    },
+    "three": {
+      "loss": 0.32687338501291974,
+      "accuracy": 0.680878552971576
+    },
+    "uniform": {
+      "loss": 0.35063676633444074,
+      "accuracy": 0.6605989294942782
+    },
+    "otherPerson": {
+      "loss": 0.45607235142118846,
+      "accuracy": 0.5710594315245476
+    }
+  },
+  "threeMinus": {
+    "group": {
+      "difference": -0.05813953488372093,
+      "lo": -0.10723514211886304,
+      "hi": -0.014211886304909561,
+      "peopleImproved": 35,
+      "peopleWorse": 29
+    },
+    "zero": {
+      "difference": -0.11240310077519378,
+      "lo": -0.16279069767441862,
+      "hi": -0.06330749354005169,
+      "peopleImproved": 51,
+      "peopleWorse": 25
+    },
+    "one": {
+      "difference": -0.005167958656330746,
+      "lo": -0.027131782945736437,
+      "hi": 0.016795865633074936,
+      "peopleImproved": 21,
+      "peopleWorse": 14
+    },
+    "two": {
+      "difference": -0.0012919896640826815,
+      "lo": -0.018087855297157625,
+      "hi": 0.01550387596899226,
+      "peopleImproved": 12,
+      "peopleWorse": 12
+    },
+    "uniform": {
+      "difference": -0.023763381321520838,
+      "lo": -0.0419204503506829,
+      "hi": -0.005467884828349931,
+      "peopleImproved": 53,
+      "peopleWorse": 32
+    },
+    "otherPerson": {
+      "difference": -0.12919896640826875,
+      "lo": -0.20930232558139544,
+      "hi": -0.051679586563307504,
+      "peopleImproved": 45,
+      "peopleWorse": 22
+    }
+  },
+  "matchedGroup": 579,
+  "corrected": 112,
+  "broke": 72
+}

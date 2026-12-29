@@ -1,0 +1,16 @@
+{
+  "name": "by-feel",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node serve.mjs",
+    "build": "node build.mjs",
+    "test": "node build.mjs && node --test --test-concurrency=2 tests/*.test.mjs",
+    "ui": "node tests/views.mjs",
+    "media": "node tests/movies.mjs",
+    "verify": "node tests/verify-release.mjs",
+    "video": "python3 -B tools-video.py"
+  }
+}

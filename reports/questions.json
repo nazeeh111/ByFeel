@@ -1,0 +1,283 @@
+{
+  "source_count": 217,
+  "digests": {
+    "glass": "e9bc850a59be2301953fa27816faf51eaf20208cb874477993cc7c279bf7a64f",
+    "questions": "e3785d19efd9d18ae54a982297597d1f92e53ab5eec53977345bef92e8cec78b"
+  },
+  "counts": {
+    "checked_sources": 212,
+    "percent_6": 13,
+    "first_positions": 24611,
+    "valid_answer_pairs": 302374,
+    "ambiguous_first_positions": 3032,
+    "percent_8": 96,
+    "percent_4": 103,
+    "unseparated": 5
+  },
+  "example": {
+    "a": {
+      "h": 100,
+      "b": 62,
+      "t": 70,
+      "start": 20,
+      "stop": 60
+    },
+    "first": {
+      "h": 154,
+      "b": 87,
+      "t": 78,
+      "start": 25
+    },
+    "band": 6,
+    "separated": true,
+    "branches": [
+      {
+        "lo": 30,
+        "hi": 39,
+        "live": [
+          "total"
+        ],
+        "second": {
+          "h": 154,
+          "b": 64,
+          "t": 78,
+          "start": 49
+        },
+        "final": {
+          "total": [
+            54,
+            65
+          ]
+        }
+      },
+      {
+        "lo": 40,
+        "hi": 42,
+        "live": [
+          "added",
+          "total"
+        ],
+        "second": {
+          "h": 154,
+          "b": 64,
+          "t": 64,
+          "start": 49
+        },
+        "final": {
+          "added": [
+            82,
+            99
+          ],
+          "total": [
+            54,
+            70
+          ]
+        }
+      },
+      {
+        "lo": 43,
+        "hi": 55,
+        "live": [
+          "added"
+        ],
+        "second": {
+          "h": 114,
+          "b": 105,
+          "t": 94,
+          "start": 18
+        },
+        "final": {
+          "added": [
+            28,
+            41
+          ]
+        }
+      },
+      {
+        "lo": 56,
+        "hi": 57,
+        "live": [
+          "added",
+          "layer"
+        ],
+        "second": {
+          "h": 74,
+          "b": 55,
+          "t": 55,
+          "start": 7
+        },
+        "final": {
+          "added": [
+            59,
+            67
+          ],
+          "layer": [
+            43,
+            51
+          ]
+        }
+      },
+      {
+        "lo": 58,
+        "hi": 72,
+        "live": [
+          "layer"
+        ],
+        "second": {
+          "h": 114,
+          "b": 45,
+          "t": 55,
+          "start": 11
+        },
+        "final": {
+          "layer": [
+            45,
+            57
+          ]
+        }
+      },
+      {
+        "lo": 73,
+        "hi": 74,
+        "live": [
+          "balance",
+          "layer"
+        ],
+        "second": {
+          "h": 88,
+          "b": 64,
+          "t": 64,
+          "start": 9
+        },
+        "final": {
+          "balance": [
+            24,
+            33
+          ],
+          "layer": [
+            44,
+            54
+          ]
+        }
+      },
+      {
+        "lo": 75,
+        "hi": 83,
+        "live": [
+          "balance"
+        ],
+        "second": {
+          "h": 88,
+          "b": 64,
+          "t": 64,
+          "start": 9
+        },
+        "final": {
+          "balance": [
+            24,
+            33
+          ]
+        }
+      },
+      {
+        "lo": 84,
+        "hi": 88,
+        "live": [
+          "balance",
+          "fraction"
+        ],
+        "second": {
+          "h": 88,
+          "b": 64,
+          "t": 64,
+          "start": 9
+        },
+        "final": {
+          "balance": [
+            24,
+            33
+          ],
+          "fraction": [
+            48,
+            58
+          ]
+        }
+      },
+      {
+        "lo": 89,
+        "hi": 91,
+        "live": [
+          "balance",
+          "fraction"
+        ],
+        "second": {
+          "h": 154,
+          "b": 64,
+          "t": 64,
+          "start": 15
+        },
+        "final": {
+          "balance": [
+            39,
+            56
+          ],
+          "fraction": [
+            84,
+            101
+          ]
+        }
+      },
+      {
+        "lo": 92,
+        "hi": 101,
+        "live": [
+          "fraction"
+        ],
+        "second": {
+          "h": 154,
+          "b": 64,
+          "t": 64,
+          "start": 15
+        },
+        "final": {
+          "fraction": [
+            84,
+            101
+          ]
+        }
+      },
+      {
+        "lo": 102,
+        "hi": 104,
+        "live": [],
+        "second": null
+      },
+      {
+        "lo": 105,
+        "hi": 123,
+        "live": [
+          "gap"
+        ],
+        "second": {
+          "h": 74,
+          "b": 64,
+          "t": 64,
+          "start": 17
+        },
+        "final": {
+          "gap": [
+            30,
+            38
+          ]
+        }
+      },
+      {
+        "lo": 124,
+        "hi": 144,
+        "live": [],
+        "second": null
+      }
+    ]
+  },
+  "scope": "Integer slider placements within the margin of the stated geometric rule. Synthetic inputs. No claim about users, measurement errors or rules outside the candidate set."
+}

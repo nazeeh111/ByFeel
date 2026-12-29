@@ -1,0 +1,1480 @@
+{
+  "summary": {
+    "split": "train",
+    "count": 24,
+    "tracked": 21,
+    "accepted": 21,
+    "estimates": 150,
+    "attempts": 216,
+    "meanAbsoluteError": 5.027354504913077,
+    "meanAbsoluteClockError": 4.988482598261528,
+    "better": 8,
+    "over10": 15
+  },
+  "results": [
+    {
+      "id": "001",
+      "lag": 0.08,
+      "begin": 1.664,
+      "end": 6.304,
+      "startHz": 503.62462,
+      "endHz": 1211.23623,
+      "a": 12.11852,
+      "b": 63.21328,
+      "track": 0.73973,
+      "checks": [
+        {
+          "time": 2.128,
+          "clock": 10,
+          "estimate": null,
+          "truth": 8.48798
+        },
+        {
+          "time": 2.592,
+          "clock": 20,
+          "estimate": 16,
+          "truth": 19.04638
+        },
+        {
+          "time": 3.056,
+          "clock": 30,
+          "estimate": 25,
+          "truth": 30.12959
+        },
+        {
+          "time": 3.52,
+          "clock": 40,
+          "estimate": 38,
+          "truth": 40.5835
+        },
+        {
+          "time": 3.984,
+          "clock": 50,
+          "estimate": 49,
+          "truth": 53.87888
+        },
+        {
+          "time": 4.448,
+          "clock": 60,
+          "estimate": 69,
+          "truth": 66.33142
+        },
+        {
+          "time": 4.912,
+          "clock": 70,
+          "estimate": 85,
+          "truth": 78.51335
+        },
+        {
+          "time": 5.376,
+          "clock": 80,
+          "estimate": 83,
+          "truth": 91.70896
+        },
+        {
+          "time": 5.84,
+          "clock": 90,
+          "estimate": null,
+          "truth": 100
+        }
+      ],
+      "error": 4.7860771428571445,
+      "clockError": 4.585617142857144
+    },
+    {
+      "id": "002",
+      "lag": 0.09,
+      "reason": "The sound breaks up. Record one continuous pour without talking or stopping."
+    },
+    {
+      "id": "003",
+      "lag": 0.08,
+      "begin": 1.664,
+      "end": 6.864,
+      "startHz": 497.14819,
+      "endHz": 1137.99646,
+      "a": 12.65635,
+      "b": 62.54771,
+      "track": 0.73077,
+      "checks": [
+        {
+          "time": 2.184,
+          "clock": 10,
+          "estimate": 7,
+          "truth": 4.38368
+        },
+        {
+          "time": 2.704,
+          "clock": 20,
+          "estimate": 18,
+          "truth": 16.20551
+        },
+        {
+          "time": 3.224,
+          "clock": 30,
+          "estimate": 27,
+          "truth": 26.87312
+        },
+        {
+          "time": 3.744,
+          "clock": 40,
+          "estimate": 43,
+          "truth": 39.70415
+        },
+        {
+          "time": 4.264,
+          "clock": 50,
+          "estimate": null,
+          "truth": 51.78383
+        },
+        {
+          "time": 4.784,
+          "clock": 60,
+          "estimate": 78,
+          "truth": 65.77557
+        },
+        {
+          "time": 5.304,
+          "clock": 70,
+          "estimate": 77,
+          "truth": 77.7648
+        },
+        {
+          "time": 5.824,
+          "clock": 80,
+          "estimate": null,
+          "truth": 89.47508
+        },
+        {
+          "time": 6.344,
+          "clock": 90,
+          "estimate": null,
+          "truth": 99.39918
+        }
+      ],
+      "error": 3.4704616666666652,
+      "clockError": 4.395651666666666
+    },
+    {
+      "id": "004",
+      "lag": 0.12,
+      "begin": 1.824,
+      "end": 5.184,
+      "startHz": 533.9365,
+      "endHz": 1143.70078,
+      "a": 18.62209,
+      "b": 63.54387,
+      "track": 0.65574,
+      "checks": [
+        {
+          "time": 2.16,
+          "clock": 10,
+          "estimate": 8,
+          "truth": 9.82344
+        },
+        {
+          "time": 2.496,
+          "clock": 20,
+          "estimate": 16,
+          "truth": 20.04982
+        },
+        {
+          "time": 2.832,
+          "clock": 30,
+          "estimate": null,
+          "truth": 29.12046
+        },
+        {
+          "time": 3.168,
+          "clock": 40,
+          "estimate": 57,
+          "truth": 38.43084
+        },
+        {
+          "time": 3.504,
+          "clock": 50,
+          "estimate": 52,
+          "truth": 49.26525
+        },
+        {
+          "time": 3.84,
+          "clock": 60,
+          "estimate": 58,
+          "truth": 61.98703
+        },
+        {
+          "time": 4.176,
+          "clock": 70,
+          "estimate": null,
+          "truth": 76.69461
+        },
+        {
+          "time": 4.512,
+          "clock": 80,
+          "estimate": 89,
+          "truth": 89.29169
+        },
+        {
+          "time": 4.848,
+          "clock": 90,
+          "estimate": null,
+          "truth": 98.67872
+        }
+      ],
+      "error": 5.2426483333333325,
+      "clockError": 2.301501666666666
+    },
+    {
+      "id": "005",
+      "lag": 0.09,
+      "begin": 2.144,
+      "end": 6.864,
+      "startHz": 504.51087,
+      "endHz": 1168.18379,
+      "a": 14.39645,
+      "b": 63.65959,
+      "track": 0.6,
+      "checks": [
+        {
+          "time": 2.616,
+          "clock": 10,
+          "estimate": 14,
+          "truth": 7.69478
+        },
+        {
+          "time": 3.088,
+          "clock": 20,
+          "estimate": 21,
+          "truth": 17.13722
+        },
+        {
+          "time": 3.56,
+          "clock": 30,
+          "estimate": 29,
+          "truth": 28.23788
+        },
+        {
+          "time": 4.032,
+          "clock": 40,
+          "estimate": 42,
+          "truth": 39.0439
+        },
+        {
+          "time": 4.504,
+          "clock": 50,
+          "estimate": 47,
+          "truth": 48.58338
+        },
+        {
+          "time": 4.976,
+          "clock": 60,
+          "estimate": 57,
+          "truth": 57.99739
+        },
+        {
+          "time": 5.448,
+          "clock": 70,
+          "estimate": 75,
+          "truth": 71.05531
+        },
+        {
+          "time": 5.92,
+          "clock": 80,
+          "estimate": 90,
+          "truth": 85.41416
+        },
+        {
+          "time": 6.392,
+          "clock": 90,
+          "estimate": 96,
+          "truth": 96.38723
+        }
+      ],
+      "error": 2.8205277777777784,
+      "clockError": 2.684683333333334
+    },
+    {
+      "id": "006",
+      "lag": 0.08,
+      "begin": 1.024,
+      "end": 4.944,
+      "startHz": 511.98843,
+      "endHz": 1090.14923,
+      "a": 15.0338,
+      "b": 63.89508,
+      "track": 0.73016,
+      "checks": [
+        {
+          "time": 1.416,
+          "clock": 10,
+          "estimate": null,
+          "truth": 4.87092
+        },
+        {
+          "time": 1.808,
+          "clock": 20,
+          "estimate": 18,
+          "truth": 13.43078
+        },
+        {
+          "time": 2.2,
+          "clock": 30,
+          "estimate": 23,
+          "truth": 25.28198
+        },
+        {
+          "time": 2.592,
+          "clock": 40,
+          "estimate": 38,
+          "truth": 36.53279
+        },
+        {
+          "time": 2.984,
+          "clock": 50,
+          "estimate": 60,
+          "truth": 49.11415
+        },
+        {
+          "time": 3.376,
+          "clock": 60,
+          "estimate": 65,
+          "truth": 61.82228
+        },
+        {
+          "time": 3.768,
+          "clock": 70,
+          "estimate": 74,
+          "truth": 74.31348
+        },
+        {
+          "time": 4.16,
+          "clock": 80,
+          "estimate": null,
+          "truth": 88.29795
+        },
+        {
+          "time": 4.552,
+          "clock": 90,
+          "estimate": null,
+          "truth": 98.13895
+        }
+      ],
+      "error": 3.782576666666666,
+      "clockError": 3.6293433333333325
+    },
+    {
+      "id": "007",
+      "lag": 0.04,
+      "begin": 3.504,
+      "end": 8.704,
+      "startHz": 497.77484,
+      "endHz": 1061.94337,
+      "a": 15.94699,
+      "b": 61.24831,
+      "track": 0.85333,
+      "checks": [
+        {
+          "time": 4.024,
+          "clock": 10,
+          "estimate": 4,
+          "truth": 4.88077
+        },
+        {
+          "time": 4.544,
+          "clock": 20,
+          "estimate": 20,
+          "truth": 13.94658
+        },
+        {
+          "time": 5.064,
+          "clock": 30,
+          "estimate": 29,
+          "truth": 24.97966
+        },
+        {
+          "time": 5.584,
+          "clock": 40,
+          "estimate": 45,
+          "truth": 37.01088
+        },
+        {
+          "time": 6.104,
+          "clock": 50,
+          "estimate": 54,
+          "truth": 47.06524
+        },
+        {
+          "time": 6.624,
+          "clock": 60,
+          "estimate": 67,
+          "truth": 59.01249
+        },
+        {
+          "time": 7.144,
+          "clock": 70,
+          "estimate": 72,
+          "truth": 70.5306
+        },
+        {
+          "time": 7.664,
+          "clock": 80,
+          "estimate": 88,
+          "truth": 83.7824
+        },
+        {
+          "time": 8.184,
+          "clock": 90,
+          "estimate": null,
+          "truth": 94.43339
+        }
+      ],
+      "error": 4.944114999999999,
+      "clockError": 3.4271725
+    },
+    {
+      "id": "008",
+      "lag": 0.13,
+      "begin": 3.664,
+      "end": 8.144,
+      "startHz": 514.69523,
+      "endHz": 1005.80317,
+      "a": 17.5984,
+      "b": 57.99398,
+      "track": 0.7971,
+      "checks": [
+        {
+          "time": 4.112,
+          "clock": 10,
+          "estimate": 11,
+          "truth": 8.60218
+        },
+        {
+          "time": 4.56,
+          "clock": 20,
+          "estimate": 22,
+          "truth": 19.21557
+        },
+        {
+          "time": 5.008,
+          "clock": 30,
+          "estimate": 41,
+          "truth": 34.48615
+        },
+        {
+          "time": 5.456,
+          "clock": 40,
+          "estimate": 50,
+          "truth": 48.61195
+        },
+        {
+          "time": 5.904,
+          "clock": 50,
+          "estimate": 62,
+          "truth": 58.66865
+        },
+        {
+          "time": 6.352,
+          "clock": 60,
+          "estimate": 73,
+          "truth": 68.96684
+        },
+        {
+          "time": 6.8,
+          "clock": 70,
+          "estimate": 86,
+          "truth": 80.87474
+        },
+        {
+          "time": 7.248,
+          "clock": 80,
+          "estimate": null,
+          "truth": 90.89579
+        },
+        {
+          "time": 7.696,
+          "clock": 90,
+          "estimate": null,
+          "truth": 99.44765
+        }
+      ],
+      "error": 3.6534171428571414,
+      "clockError": 6.255797142857143
+    },
+    {
+      "id": "009",
+      "lag": 0.13,
+      "begin": 3.904,
+      "end": 8.624,
+      "startHz": 519.66743,
+      "endHz": 1003.47803,
+      "a": 16.87399,
+      "b": 59.47569,
+      "track": 0.75,
+      "checks": [
+        {
+          "time": 4.376,
+          "clock": 10,
+          "estimate": null,
+          "truth": 5.50458
+        },
+        {
+          "time": 4.848,
+          "clock": 20,
+          "estimate": 16,
+          "truth": 12.22318
+        },
+        {
+          "time": 5.32,
+          "clock": 30,
+          "estimate": 19,
+          "truth": 21.41134
+        },
+        {
+          "time": 5.792,
+          "clock": 40,
+          "estimate": 44,
+          "truth": 30.20374
+        },
+        {
+          "time": 6.264,
+          "clock": 50,
+          "estimate": 46,
+          "truth": 38.41094
+        },
+        {
+          "time": 6.736,
+          "clock": 60,
+          "estimate": 60,
+          "truth": 48.55172
+        },
+        {
+          "time": 7.208,
+          "clock": 70,
+          "estimate": 76,
+          "truth": 63.62877
+        },
+        {
+          "time": 7.68,
+          "clock": 80,
+          "estimate": 81,
+          "truth": 78.86146
+        },
+        {
+          "time": 8.152,
+          "clock": 90,
+          "estimate": null,
+          "truth": 95.54118
+        }
+      ],
+      "error": 7.647361428571429,
+      "clockError": 8.101264285714286
+    },
+    {
+      "id": "010",
+      "lag": 0.04,
+      "begin": 3.664,
+      "end": 8.624,
+      "startHz": 506.63648,
+      "endHz": 1009.74361,
+      "a": 16.78351,
+      "b": 66.77194,
+      "track": 0.6875,
+      "checks": [
+        {
+          "time": 4.16,
+          "clock": 10,
+          "estimate": 4,
+          "truth": 8.46907
+        },
+        {
+          "time": 4.656,
+          "clock": 20,
+          "estimate": 19,
+          "truth": 19.31557
+        },
+        {
+          "time": 5.152,
+          "clock": 30,
+          "estimate": 27,
+          "truth": 29.94904
+        },
+        {
+          "time": 5.648,
+          "clock": 40,
+          "estimate": 47,
+          "truth": 40.55055
+        },
+        {
+          "time": 6.144,
+          "clock": 50,
+          "estimate": 61,
+          "truth": 52.78051
+        },
+        {
+          "time": 6.64,
+          "clock": 60,
+          "estimate": 63,
+          "truth": 65.25812
+        },
+        {
+          "time": 7.136,
+          "clock": 70,
+          "estimate": 84,
+          "truth": 77.1402
+        },
+        {
+          "time": 7.632,
+          "clock": 80,
+          "estimate": 94,
+          "truth": 88.85083
+        },
+        {
+          "time": 8.128,
+          "clock": 90,
+          "estimate": null,
+          "truth": 98.63302
+        }
+      ],
+      "error": 4.583713750000001,
+      "clockError": 3.35581625
+    },
+    {
+      "id": "011",
+      "lag": 0.13,
+      "begin": 4.624,
+      "end": 8.864,
+      "startHz": 535.75083,
+      "endHz": 1010.38013,
+      "a": 21.20985,
+      "b": 60.04385,
+      "track": 0.73973,
+      "checks": [
+        {
+          "time": 5.048,
+          "clock": 10,
+          "estimate": 10,
+          "truth": 6.55782
+        },
+        {
+          "time": 5.472,
+          "clock": 20,
+          "estimate": 28,
+          "truth": 16.72171
+        },
+        {
+          "time": 5.896,
+          "clock": 30,
+          "estimate": 35,
+          "truth": 29.16172
+        },
+        {
+          "time": 6.32,
+          "clock": 40,
+          "estimate": 50,
+          "truth": 42.71709
+        },
+        {
+          "time": 6.744,
+          "clock": 50,
+          "estimate": 58,
+          "truth": 54.07987
+        },
+        {
+          "time": 7.168,
+          "clock": 60,
+          "estimate": 72,
+          "truth": 66.25395
+        },
+        {
+          "time": 7.592,
+          "clock": 70,
+          "estimate": 86,
+          "truth": 79.02525
+        },
+        {
+          "time": 8.016,
+          "clock": 80,
+          "estimate": null,
+          "truth": 90.48789
+        },
+        {
+          "time": 8.44,
+          "clock": 90,
+          "estimate": null,
+          "truth": 99.02146
+        }
+      ],
+      "error": 6.354655714285714,
+      "clockError": 4.2335585714285715
+    },
+    {
+      "id": "012",
+      "lag": 0.09,
+      "begin": 2.624,
+      "end": 6.304,
+      "startHz": 520.09086,
+      "endHz": 1030.87172,
+      "a": 22.27494,
+      "b": 63.46568,
+      "track": 0.76271,
+      "checks": [
+        {
+          "time": 2.992,
+          "clock": 10,
+          "estimate": 8,
+          "truth": 7.64291
+        },
+        {
+          "time": 3.36,
+          "clock": 20,
+          "estimate": 22,
+          "truth": 15.94431
+        },
+        {
+          "time": 3.728,
+          "clock": 30,
+          "estimate": 36,
+          "truth": 26.83669
+        },
+        {
+          "time": 4.096,
+          "clock": 40,
+          "estimate": 42,
+          "truth": 38.63144
+        },
+        {
+          "time": 4.464,
+          "clock": 50,
+          "estimate": 61,
+          "truth": 51.98139
+        },
+        {
+          "time": 4.832,
+          "clock": 60,
+          "estimate": 69,
+          "truth": 62.90361
+        },
+        {
+          "time": 5.2,
+          "clock": 70,
+          "estimate": 84,
+          "truth": 75.2608
+        },
+        {
+          "time": 5.568,
+          "clock": 80,
+          "estimate": null,
+          "truth": 88.12583
+        },
+        {
+          "time": 5.936,
+          "clock": 90,
+          "estimate": null,
+          "truth": 99.10718
+        }
+      ],
+      "error": 6.114121428571429,
+      "clockError": 3.012921428571429
+    },
+    {
+      "id": "013",
+      "lag": 0.04,
+      "begin": 3.184,
+      "end": 8.144,
+      "startHz": 518.79426,
+      "endHz": 999.6804,
+      "a": 15.72525,
+      "b": 60.83511,
+      "track": 0.7,
+      "checks": [
+        {
+          "time": 3.68,
+          "clock": 10,
+          "estimate": 6,
+          "truth": 7.06297
+        },
+        {
+          "time": 4.176,
+          "clock": 20,
+          "estimate": 17,
+          "truth": 15.62544
+        },
+        {
+          "time": 4.672,
+          "clock": 30,
+          "estimate": 36,
+          "truth": 29.79725
+        },
+        {
+          "time": 5.168,
+          "clock": 40,
+          "estimate": 52,
+          "truth": 43.31072
+        },
+        {
+          "time": 5.664,
+          "clock": 50,
+          "estimate": 60,
+          "truth": 54.11188
+        },
+        {
+          "time": 6.16,
+          "clock": 60,
+          "estimate": 70,
+          "truth": 64.52105
+        },
+        {
+          "time": 6.656,
+          "clock": 70,
+          "estimate": null,
+          "truth": 76.06234
+        },
+        {
+          "time": 7.152,
+          "clock": 80,
+          "estimate": 95,
+          "truth": 87.8095
+        },
+        {
+          "time": 7.648,
+          "clock": 90,
+          "estimate": null,
+          "truth": 97.31696
+        }
+      ],
+      "error": 5.126732857142857,
+      "clockError": 3.895355714285716
+    },
+    {
+      "id": "014",
+      "lag": 0.04,
+      "begin": 2.864,
+      "end": 7.344,
+      "startHz": 505.81031,
+      "endHz": 1051.61953,
+      "a": 16.84462,
+      "b": 59.20872,
+      "track": 0.80882,
+      "checks": [
+        {
+          "time": 3.312,
+          "clock": 10,
+          "estimate": 11,
+          "truth": 9.4534
+        },
+        {
+          "time": 3.76,
+          "clock": 20,
+          "estimate": 22,
+          "truth": 19.73126
+        },
+        {
+          "time": 4.208,
+          "clock": 30,
+          "estimate": 27,
+          "truth": 29.09611
+        },
+        {
+          "time": 4.656,
+          "clock": 40,
+          "estimate": 41,
+          "truth": 41.18139
+        },
+        {
+          "time": 5.104,
+          "clock": 50,
+          "estimate": 61,
+          "truth": 52.24589
+        },
+        {
+          "time": 5.552,
+          "clock": 60,
+          "estimate": 68,
+          "truth": 63.41502
+        },
+        {
+          "time": 6,
+          "clock": 70,
+          "estimate": 75,
+          "truth": 74.14493
+        },
+        {
+          "time": 6.448,
+          "clock": 80,
+          "estimate": 89,
+          "truth": 87.65132
+        },
+        {
+          "time": 6.896,
+          "clock": 90,
+          "estimate": null,
+          "truth": 99.49016
+        }
+      ],
+      "error": 2.70446,
+      "clockError": 2.5447225000000007
+    },
+    {
+      "id": "015",
+      "lag": 0.04,
+      "begin": 2.944,
+      "end": 7.744,
+      "startHz": 506.4966,
+      "endHz": 1006.48554,
+      "a": 16.08877,
+      "b": 60.93179,
+      "track": 0.71605,
+      "checks": [
+        {
+          "time": 3.424,
+          "clock": 10,
+          "estimate": 9,
+          "truth": 7.4148
+        },
+        {
+          "time": 3.904,
+          "clock": 20,
+          "estimate": 19,
+          "truth": 18.2477
+        },
+        {
+          "time": 4.384,
+          "clock": 30,
+          "estimate": 34,
+          "truth": 29.27355
+        },
+        {
+          "time": 4.864,
+          "clock": 40,
+          "estimate": 69,
+          "truth": 38.043
+        },
+        {
+          "time": 5.344,
+          "clock": 50,
+          "estimate": 66,
+          "truth": 47.13792
+        },
+        {
+          "time": 5.824,
+          "clock": 60,
+          "estimate": 63,
+          "truth": 58.60352
+        },
+        {
+          "time": 6.304,
+          "clock": 70,
+          "estimate": 75,
+          "truth": 70.67854
+        },
+        {
+          "time": 6.784,
+          "clock": 80,
+          "estimate": 88,
+          "truth": 85.32529
+        },
+        {
+          "time": 7.264,
+          "clock": 90,
+          "estimate": null,
+          "truth": 95.80321
+        }
+      ],
+      "error": 8.53446,
+      "clockError": 2.160417499999999
+    },
+    {
+      "id": "016",
+      "lag": 0.12,
+      "begin": 3.504,
+      "end": 7.664,
+      "startHz": 512.73406,
+      "endHz": 1033.11514,
+      "a": 19.00775,
+      "b": 57.21379,
+      "track": 0.71642,
+      "checks": [
+        {
+          "time": 3.92,
+          "clock": 10,
+          "estimate": 8,
+          "truth": 12.44542
+        },
+        {
+          "time": 4.336,
+          "clock": 20,
+          "estimate": 26,
+          "truth": 24.43326
+        },
+        {
+          "time": 4.752,
+          "clock": 30,
+          "estimate": 39,
+          "truth": 36.91548
+        },
+        {
+          "time": 5.168,
+          "clock": 40,
+          "estimate": 53,
+          "truth": 47.21013
+        },
+        {
+          "time": 5.584,
+          "clock": 50,
+          "estimate": 60,
+          "truth": 59.45072
+        },
+        {
+          "time": 6,
+          "clock": 60,
+          "estimate": 77,
+          "truth": 73.27756
+        },
+        {
+          "time": 6.416,
+          "clock": 70,
+          "estimate": null,
+          "truth": 86.06115
+        },
+        {
+          "time": 6.832,
+          "clock": 80,
+          "estimate": null,
+          "truth": 95.90662
+        },
+        {
+          "time": 7.248,
+          "clock": 90,
+          "estimate": null,
+          "truth": 100
+        }
+      ],
+      "error": 3.026378333333335,
+      "clockError": 7.288761666666666
+    },
+    {
+      "id": "017",
+      "lag": 0.08,
+      "begin": 4.224,
+      "end": 15.904,
+      "startHz": 514.42904,
+      "endHz": 1930.24787,
+      "a": 16.59384,
+      "b": 91.48846,
+      "track": 0.8024,
+      "checks": [
+        {
+          "time": 5.392,
+          "clock": 10,
+          "estimate": 14,
+          "truth": 12.84004
+        },
+        {
+          "time": 6.56,
+          "clock": 20,
+          "estimate": 31,
+          "truth": 28.00206
+        },
+        {
+          "time": 7.728,
+          "clock": 30,
+          "estimate": 51,
+          "truth": 42.6864
+        },
+        {
+          "time": 8.896,
+          "clock": 40,
+          "estimate": 62,
+          "truth": 55.53801
+        },
+        {
+          "time": 10.064,
+          "clock": 50,
+          "estimate": 80,
+          "truth": 68.43568
+        },
+        {
+          "time": 11.232,
+          "clock": 60,
+          "estimate": 87,
+          "truth": 78.82047
+        },
+        {
+          "time": 12.4,
+          "clock": 70,
+          "estimate": null,
+          "truth": 88.99762
+        },
+        {
+          "time": 13.568,
+          "clock": 80,
+          "estimate": null,
+          "truth": 95.94284
+        },
+        {
+          "time": 14.736,
+          "clock": 90,
+          "estimate": null,
+          "truth": 99.87489
+        }
+      ],
+      "error": 6.446223333333332,
+      "clockError": 12.720443333333336
+    },
+    {
+      "id": "018",
+      "lag": 0.04,
+      "begin": 3.424,
+      "end": 8.464,
+      "startHz": 509.32557,
+      "endHz": 986.30219,
+      "a": 15.04364,
+      "b": 57.77518,
+      "track": 0.7037,
+      "checks": [
+        {
+          "time": 3.928,
+          "clock": 10,
+          "estimate": 7,
+          "truth": 10.15208
+        },
+        {
+          "time": 4.432,
+          "clock": 20,
+          "estimate": 22,
+          "truth": 20.91109
+        },
+        {
+          "time": 4.936,
+          "clock": 30,
+          "estimate": 29,
+          "truth": 30.09079
+        },
+        {
+          "time": 5.44,
+          "clock": 40,
+          "estimate": 43,
+          "truth": 40.89779
+        },
+        {
+          "time": 5.944,
+          "clock": 50,
+          "estimate": 52,
+          "truth": 53.09532
+        },
+        {
+          "time": 6.448,
+          "clock": 60,
+          "estimate": 73,
+          "truth": 66.90091
+        },
+        {
+          "time": 6.952,
+          "clock": 70,
+          "estimate": 87,
+          "truth": 80.33738
+        },
+        {
+          "time": 7.456,
+          "clock": 80,
+          "estimate": 92,
+          "truth": 90.88906
+        },
+        {
+          "time": 7.96,
+          "clock": 90,
+          "estimate": null,
+          "truth": 100
+        }
+      ],
+      "error": 2.8002450000000003,
+      "clockError": 4.159302499999999
+    },
+    {
+      "id": "019",
+      "lag": 0.12,
+      "begin": 2.784,
+      "end": 7.664,
+      "startHz": 502.7411,
+      "endHz": 1022.96358,
+      "a": 14.46781,
+      "b": 58.00086,
+      "track": 0.73684,
+      "checks": [
+        {
+          "time": 3.272,
+          "clock": 10,
+          "estimate": 6,
+          "truth": 8.7146
+        },
+        {
+          "time": 3.76,
+          "clock": 20,
+          "estimate": 23,
+          "truth": 21.87896
+        },
+        {
+          "time": 4.248,
+          "clock": 30,
+          "estimate": 37,
+          "truth": 34.3113
+        },
+        {
+          "time": 4.736,
+          "clock": 40,
+          "estimate": 54,
+          "truth": 45.15126
+        },
+        {
+          "time": 5.224,
+          "clock": 50,
+          "estimate": 66,
+          "truth": 56.01647
+        },
+        {
+          "time": 5.712,
+          "clock": 60,
+          "estimate": 74,
+          "truth": 67.45619
+        },
+        {
+          "time": 6.2,
+          "clock": 70,
+          "estimate": 76,
+          "truth": 78.71058
+        },
+        {
+          "time": 6.688,
+          "clock": 80,
+          "estimate": 87,
+          "truth": 90.02629
+        },
+        {
+          "time": 7.176,
+          "clock": 90,
+          "estimate": null,
+          "truth": 99.66241
+        }
+      ],
+      "error": 4.704661249999999,
+      "clockError": 5.60455625
+    },
+    {
+      "id": "020",
+      "lag": 0.08,
+      "begin": 3.344,
+      "end": 7.264,
+      "startHz": 524.33402,
+      "endHz": 1169.89559,
+      "a": 21.2374,
+      "b": 59.83157,
+      "track": 0.72464,
+      "checks": [
+        {
+          "time": 3.736,
+          "clock": 10,
+          "estimate": 10,
+          "truth": 2.3365
+        },
+        {
+          "time": 4.128,
+          "clock": 20,
+          "estimate": 15,
+          "truth": 11.62247
+        },
+        {
+          "time": 4.52,
+          "clock": 30,
+          "estimate": 29,
+          "truth": 21.63949
+        },
+        {
+          "time": 4.912,
+          "clock": 40,
+          "estimate": 41,
+          "truth": 34.25755
+        },
+        {
+          "time": 5.304,
+          "clock": 50,
+          "estimate": 38,
+          "truth": 48.02238
+        },
+        {
+          "time": 5.696,
+          "clock": 60,
+          "estimate": 58,
+          "truth": 63.61983
+        },
+        {
+          "time": 6.088,
+          "clock": 70,
+          "estimate": 67,
+          "truth": 77.35465
+        },
+        {
+          "time": 6.48,
+          "clock": 80,
+          "estimate": 82,
+          "truth": 90.65752
+        },
+        {
+          "time": 6.872,
+          "clock": 90,
+          "estimate": 90,
+          "truth": 100
+        }
+      ],
+      "error": 7.7553744444444455,
+      "clockError": 7.083734444444446
+    },
+    {
+      "id": "021",
+      "lag": 0.09,
+      "begin": 3.264,
+      "end": 13.824,
+      "startHz": 495.42834,
+      "endHz": 1308.45248,
+      "a": 12.5065,
+      "b": 82.17356,
+      "track": 0.68072,
+      "checks": [
+        {
+          "time": 4.32,
+          "clock": 10,
+          "estimate": 7,
+          "truth": 6.14787
+        },
+        {
+          "time": 5.376,
+          "clock": 20,
+          "estimate": 21,
+          "truth": 17.34086
+        },
+        {
+          "time": 6.432,
+          "clock": 30,
+          "estimate": 39,
+          "truth": 31.06993
+        },
+        {
+          "time": 7.488,
+          "clock": 40,
+          "estimate": 56,
+          "truth": 45.11779
+        },
+        {
+          "time": 8.544,
+          "clock": 50,
+          "estimate": 73,
+          "truth": 59.30581
+        },
+        {
+          "time": 9.6,
+          "clock": 60,
+          "estimate": 85,
+          "truth": 73.51773
+        },
+        {
+          "time": 10.656,
+          "clock": 70,
+          "estimate": null,
+          "truth": 85.02764
+        },
+        {
+          "time": 11.712,
+          "clock": 80,
+          "estimate": null,
+          "truth": 92.58185
+        },
+        {
+          "time": 12.768,
+          "clock": 90,
+          "estimate": null,
+          "truth": 96.04364
+        }
+      ],
+      "error": 8.083335,
+      "clockError": 5.920421666666667
+    },
+    {
+      "id": "022",
+      "lag": 0.12,
+      "reason": "The pitch doubles back. Compare the visible levels instead."
+    },
+    {
+      "id": "023",
+      "lag": 0.12,
+      "begin": 3.504,
+      "end": 7.664,
+      "startHz": 512.73406,
+      "endHz": 1033.11514,
+      "a": 20.02469,
+      "b": 60.80339,
+      "track": 0.71642,
+      "checks": [
+        {
+          "time": 3.92,
+          "clock": 10,
+          "estimate": 8,
+          "truth": 12.66997
+        },
+        {
+          "time": 4.336,
+          "clock": 20,
+          "estimate": 26,
+          "truth": 24.46016
+        },
+        {
+          "time": 4.752,
+          "clock": 30,
+          "estimate": 39,
+          "truth": 36.81904
+        },
+        {
+          "time": 5.168,
+          "clock": 40,
+          "estimate": 53,
+          "truth": 47.3063
+        },
+        {
+          "time": 5.584,
+          "clock": 50,
+          "estimate": 60,
+          "truth": 59.59073
+        },
+        {
+          "time": 6,
+          "clock": 60,
+          "estimate": 77,
+          "truth": 73.53635
+        },
+        {
+          "time": 6.416,
+          "clock": 70,
+          "estimate": null,
+          "truth": 86.21322
+        },
+        {
+          "time": 6.832,
+          "clock": 80,
+          "estimate": null,
+          "truth": 95.95521
+        },
+        {
+          "time": 7.248,
+          "clock": 90,
+          "estimate": null,
+          "truth": 100
+        }
+      ],
+      "error": 2.992898333333333,
+      "clockError": 7.3970916666666655
+    },
+    {
+      "id": "024",
+      "lag": 0.04,
+      "reason": "The pitch doubles back. Compare the visible levels instead."
+    }
+  ]
+}

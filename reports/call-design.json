@@ -1,0 +1,881 @@
+{
+  "digest": "dc2328e44e32f0c4042877dc6a3e3e2622f109b06d6cf8e253e990a27ef1d800",
+  "results": {
+    "4": {
+      "trees": 14,
+      "prunedChoices": 14,
+      "pairs": 10,
+      "fixedBest": {
+        "direct": 10,
+        "ordered": 3,
+        "orderedAtDirectPicture": 3,
+        "totalWidth": 8
+      },
+      "fixedPictures": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mostDirectFixed": 10,
+      "half": {
+        "direct": 10,
+        "ordered": 3,
+        "orderedAtDirectPicture": 3,
+        "totalWidth": 8
+      },
+      "chosen": {
+        "eligibleTrees": 14,
+        "completions": 14,
+        "direct": 10,
+        "ordered": 3,
+        "orderedAtDirectPicture": 3,
+        "totalWidth": 8
+      },
+      "paths": [
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ]
+      ]
+    },
+    "5": {
+      "trees": 42,
+      "prunedChoices": 42,
+      "pairs": 15,
+      "fixedBest": {
+        "direct": 15,
+        "ordered": 6,
+        "orderedAtDirectPicture": 6,
+        "totalWidth": 10
+      },
+      "fixedPictures": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mostDirectFixed": 15,
+      "half": {
+        "direct": 15,
+        "ordered": 6,
+        "orderedAtDirectPicture": 6,
+        "totalWidth": 10
+      },
+      "chosen": {
+        "eligibleTrees": 42,
+        "completions": 42,
+        "direct": 15,
+        "ordered": 6,
+        "orderedAtDirectPicture": 6,
+        "totalWidth": 10
+      },
+      "paths": [
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          3,
+          4,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          4,
+          1,
+          0
+        ]
+      ]
+    },
+    "6": {
+      "trees": 100,
+      "prunedChoices": 114,
+      "pairs": 21,
+      "fixedBest": {
+        "direct": 20,
+        "ordered": 9,
+        "orderedAtDirectPicture": 9,
+        "totalWidth": 14
+      },
+      "fixedPictures": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "mostDirectFixed": 20,
+      "half": {
+        "direct": 21,
+        "ordered": 10,
+        "orderedAtDirectPicture": 10,
+        "totalWidth": 12
+      },
+      "chosen": {
+        "eligibleTrees": 64,
+        "completions": 8864,
+        "direct": 21,
+        "ordered": 10,
+        "orderedAtDirectPicture": 10,
+        "totalWidth": 12
+      },
+      "paths": [
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          1,
+          4,
+          0
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          1
+        ]
+      ]
+    },
+    "7": {
+      "trees": 221,
+      "prunedChoices": 281,
+      "pairs": 28,
+      "fixedBest": {
+        "direct": 26,
+        "ordered": 13,
+        "orderedAtDirectPicture": 13,
+        "totalWidth": 18
+      },
+      "fixedPictures": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mostDirectFixed": 26,
+      "half": {
+        "direct": 28,
+        "ordered": 15,
+        "orderedAtDirectPicture": 15,
+        "totalWidth": 14
+      },
+      "chosen": {
+        "eligibleTrees": 113,
+        "completions": 367560,
+        "direct": 28,
+        "ordered": 15,
+        "orderedAtDirectPicture": 15,
+        "totalWidth": 14
+      },
+      "paths": [
+        [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          2,
+          5,
+          1
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          2
+        ]
+      ]
+    },
+    "8": {
+      "trees": 470,
+      "prunedChoices": 650,
+      "pairs": 36,
+      "fixedBest": {
+        "direct": 32,
+        "ordered": 17,
+        "orderedAtDirectPicture": 17,
+        "totalWidth": 24
+      },
+      "fixedPictures": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mostDirectFixed": 33,
+      "half": {
+        "direct": 36,
+        "ordered": 21,
+        "orderedAtDirectPicture": 21,
+        "totalWidth": 16
+      },
+      "chosen": {
+        "eligibleTrees": 186,
+        "completions": 3663520,
+        "direct": 36,
+        "ordered": 21,
+        "orderedAtDirectPicture": 21,
+        "totalWidth": 16
+      },
+      "paths": [
+        [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          2,
+          5,
+          1
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    },
+    "9": {
+      "trees": 958,
+      "prunedChoices": 1455,
+      "pairs": 45,
+      "fixedBest": {
+        "direct": 39,
+        "ordered": 22,
+        "orderedAtDirectPicture": 22,
+        "totalWidth": 30
+      },
+      "fixedPictures": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mostDirectFixed": 41,
+      "half": {
+        "direct": 45,
+        "ordered": 28,
+        "orderedAtDirectPicture": 28,
+        "totalWidth": 18
+      },
+      "chosen": {
+        "eligibleTrees": 262,
+        "completions": 11788750,
+        "direct": 45,
+        "ordered": 28,
+        "orderedAtDirectPicture": 28,
+        "totalWidth": 18
+      },
+      "paths": [
+        [
+          4,
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          4,
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          4,
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          4,
+          0,
+          2,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          3,
+          6,
+          2
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    },
+    "10": {
+      "trees": 1860,
+      "prunedChoices": 3186,
+      "pairs": 55,
+      "fixedBest": {
+        "direct": 46,
+        "ordered": 27,
+        "orderedAtDirectPicture": 27,
+        "totalWidth": 38
+      },
+      "fixedPictures": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "mostDirectFixed": 50,
+      "half": {
+        "direct": 55,
+        "ordered": 36,
+        "orderedAtDirectPicture": 33,
+        "totalWidth": 20
+      },
+      "chosen": {
+        "eligibleTrees": 284,
+        "completions": 14827104,
+        "direct": 55,
+        "ordered": 36,
+        "orderedAtDirectPicture": 36,
+        "totalWidth": 20
+      },
+      "paths": [
+        [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          6,
+          5,
+          3,
+          2
+        ],
+        [
+          4,
+          6,
+          5,
+          7,
+          3
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          5
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ],
+        [
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      ]
+    },
+    "11": {
+      "trees": 3434,
+      "prunedChoices": 6658,
+      "pairs": 66,
+      "fixedBest": {
+        "direct": 54,
+        "ordered": 33,
+        "orderedAtDirectPicture": 33,
+        "totalWidth": 46
+      },
+      "fixedPictures": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mostDirectFixed": 60,
+      "half": {
+        "direct": 66,
+        "ordered": 45,
+        "orderedAtDirectPicture": 39,
+        "totalWidth": 22
+      },
+      "chosen": {
+        "eligibleTrees": 286,
+        "completions": 8079757,
+        "direct": 66,
+        "ordered": 45,
+        "orderedAtDirectPicture": 45,
+        "totalWidth": 22
+      },
+      "paths": [
+        [
+          5,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          5,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          5,
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          5,
+          3,
+          1,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          3,
+          4,
+          6,
+          7
+        ],
+        [
+          5,
+          7,
+          6,
+          4,
+          3
+        ],
+        [
+          5,
+          7,
+          6,
+          8,
+          4
+        ],
+        [
+          5,
+          7,
+          8,
+          9,
+          6
+        ],
+        [
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          5,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          5,
+          7,
+          8,
+          9,
+          10
+        ]
+      ]
+    },
+    "12": {
+      "trees": 6036,
+      "prunedChoices": 13336,
+      "pairs": 78,
+      "fixedBest": {
+        "direct": 62,
+        "ordered": 39,
+        "orderedAtDirectPicture": 39,
+        "totalWidth": 56
+      },
+      "fixedPictures": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mostDirectFixed": 70,
+      "half": {
+        "direct": 78,
+        "ordered": 55,
+        "orderedAtDirectPicture": 48,
+        "totalWidth": 24
+      },
+      "chosen": {
+        "eligibleTrees": 200,
+        "completions": 1992736,
+        "direct": 78,
+        "ordered": 55,
+        "orderedAtDirectPicture": 52,
+        "totalWidth": 24
+      },
+      "paths": [
+        [
+          5,
+          3,
+          1,
+          0,
+          4
+        ],
+        [
+          5,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          5,
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          5,
+          3,
+          1,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          3,
+          4,
+          6,
+          8
+        ],
+        [
+          5,
+          8,
+          6,
+          4,
+          7
+        ],
+        [
+          5,
+          8,
+          6,
+          7,
+          4
+        ],
+        [
+          5,
+          8,
+          6,
+          7,
+          9
+        ],
+        [
+          5,
+          8,
+          9,
+          10,
+          7
+        ],
+        [
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          5,
+          8,
+          9,
+          10,
+          11
+        ]
+      ]
+    }
+  }
+}

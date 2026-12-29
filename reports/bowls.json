@@ -1,0 +1,306 @@
+{
+  "source": "simulation only",
+  "units": "millimeters after 20 seconds",
+  "report": [
+    {
+      "noise": 0,
+      "method": "unchanged",
+      "total": 120,
+      "reachable": 96,
+      "offered": 120,
+      "within4mm": 24,
+      "closerToOther": 60,
+      "checks": 0,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 24
+        },
+        {
+          "target": 54,
+          "hits": 0
+        }
+      ],
+      "reasons": {
+        "fixed": 120
+      }
+    },
+    {
+      "noise": 0,
+      "method": "copy",
+      "total": 120,
+      "reachable": 96,
+      "offered": 120,
+      "within4mm": 30,
+      "closerToOther": 30,
+      "checks": 0,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 16
+        },
+        {
+          "target": 54,
+          "hits": 14
+        }
+      ],
+      "reasons": {
+        "fixed": 120
+      }
+    },
+    {
+      "noise": 0,
+      "method": "pooled",
+      "total": 120,
+      "reachable": 96,
+      "offered": 100,
+      "within4mm": 0,
+      "closerToOther": 48,
+      "checks": 390,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 0
+        },
+        {
+          "target": 54,
+          "hits": 0
+        }
+      ],
+      "reasons": {
+        "pause": 16,
+        "check": 100,
+        "between": 4
+      }
+    },
+    {
+      "noise": 0,
+      "method": "personal",
+      "total": 120,
+      "reachable": 96,
+      "offered": 75,
+      "within4mm": 75,
+      "closerToOther": 0,
+      "checks": 358,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 35
+        },
+        {
+          "target": 54,
+          "hits": 40
+        }
+      ],
+      "reasons": {
+        "pause": 21,
+        "check": 75,
+        "thin": 24
+      }
+    },
+    {
+      "noise": 2,
+      "method": "unchanged",
+      "total": 2400,
+      "reachable": 1920,
+      "offered": 2400,
+      "within4mm": 480,
+      "closerToOther": 1200,
+      "checks": 0,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 480
+        },
+        {
+          "target": 54,
+          "hits": 0
+        }
+      ],
+      "reasons": {
+        "fixed": 2400
+      }
+    },
+    {
+      "noise": 2,
+      "method": "copy",
+      "total": 2400,
+      "reachable": 1920,
+      "offered": 2400,
+      "within4mm": 600,
+      "closerToOther": 600,
+      "checks": 0,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 320
+        },
+        {
+          "target": 54,
+          "hits": 280
+        }
+      ],
+      "reasons": {
+        "fixed": 2400
+      }
+    },
+    {
+      "noise": 2,
+      "method": "pooled",
+      "total": 2400,
+      "reachable": 1920,
+      "offered": 1754,
+      "within4mm": 0,
+      "closerToOther": 840,
+      "checks": 8096,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 0
+        },
+        {
+          "target": 54,
+          "hits": 0
+        }
+      ],
+      "reasons": {
+        "pause": 538,
+        "flat": 32,
+        "check": 1754,
+        "reverse": 20,
+        "between": 44,
+        "thin": 12
+      }
+    },
+    {
+      "noise": 2,
+      "method": "personal",
+      "total": 2400,
+      "reachable": 1920,
+      "offered": 1280,
+      "within4mm": 1276,
+      "closerToOther": 0,
+      "checks": 7907,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 611
+        },
+        {
+          "target": 54,
+          "hits": 665
+        }
+      ],
+      "reasons": {
+        "pause": 620,
+        "flat": 31,
+        "check": 1280,
+        "reverse": 26,
+        "between": 22,
+        "thin": 421
+      }
+    },
+    {
+      "noise": 5,
+      "method": "unchanged",
+      "total": 2400,
+      "reachable": 1920,
+      "offered": 2400,
+      "within4mm": 480,
+      "closerToOther": 1200,
+      "checks": 0,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 480
+        },
+        {
+          "target": 54,
+          "hits": 0
+        }
+      ],
+      "reasons": {
+        "fixed": 2400
+      }
+    },
+    {
+      "noise": 5,
+      "method": "copy",
+      "total": 2400,
+      "reachable": 1920,
+      "offered": 2400,
+      "within4mm": 600,
+      "closerToOther": 600,
+      "checks": 0,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 320
+        },
+        {
+          "target": 54,
+          "hits": 280
+        }
+      ],
+      "reasons": {
+        "fixed": 2400
+      }
+    },
+    {
+      "noise": 5,
+      "method": "pooled",
+      "total": 2400,
+      "reachable": 1920,
+      "offered": 918,
+      "within4mm": 56,
+      "closerToOther": 451,
+      "checks": 8528,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 51
+        },
+        {
+          "target": 54,
+          "hits": 5
+        }
+      ],
+      "reasons": {
+        "flat": 146,
+        "reverse": 516,
+        "pause": 628,
+        "check": 918,
+        "between": 76,
+        "thin": 116
+      }
+    },
+    {
+      "noise": 5,
+      "method": "personal",
+      "total": 2400,
+      "reachable": 1920,
+      "offered": 768,
+      "within4mm": 689,
+      "closerToOther": 0,
+      "checks": 8188,
+      "byTarget": [
+        {
+          "target": 36,
+          "hits": 384
+        },
+        {
+          "target": 54,
+          "hits": 305
+        }
+      ],
+      "reasons": {
+        "pause": 646,
+        "flat": 151,
+        "reverse": 397,
+        "check": 768,
+        "between": 72,
+        "thin": 366
+      }
+    }
+  ]
+}

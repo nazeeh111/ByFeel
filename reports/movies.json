@@ -1,0 +1,258 @@
+{
+  "sha256": "4eed83c286b3b50d45099c20b5f803b32bcb9c8ee42c8b4cb560293b0537218e",
+  "scope": "Private macOS WebKit view. Input via file control. Public recordings and a local transcode. Synthetic answers. No physical phone used.",
+  "cases": [
+    {
+      "sample": "mp4",
+      "source": "work/mix.mp4",
+      "sourceSHA256": "2d64b1243b446d68d3d33e53268e1f751adf7dd69fa470395eb89b32a31cbb52",
+      "manualReader": false,
+      "checks": [
+        {
+          "name": "upload",
+          "pass": true,
+          "result": {
+            "builtIn": true
+          },
+          "errors": []
+        },
+        {
+          "name": "uploaded",
+          "pass": true,
+          "result": {
+            "element": "CANVAS",
+            "duration": 5,
+            "picks": 3,
+            "ready": 4,
+            "width": 320,
+            "err": 0,
+            "scan": "Picture only · about 0.1 s between frames. ",
+            "message": ""
+          },
+          "errors": []
+        },
+        {
+          "name": "decision",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "pictures",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "kept",
+          "pass": true,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "sample": "phone",
+      "source": "work/phone-compatible.mov",
+      "sourceSHA256": "735aa5b2613b15b6e91744f143cfffe7cf87bc6cfb35b459bbdb6578342e3460",
+      "manualReader": true,
+      "checks": [
+        {
+          "name": "upload",
+          "pass": true,
+          "result": {
+            "builtIn": true
+          },
+          "errors": []
+        },
+        {
+          "name": "uploaded",
+          "pass": true,
+          "result": {
+            "element": "CANVAS",
+            "duration": 5,
+            "picks": 3,
+            "ready": 4,
+            "width": 320,
+            "err": 0,
+            "scan": "Picture only · about 0.1 s between frames. ",
+            "message": ""
+          },
+          "errors": []
+        },
+        {
+          "name": "fastcrop",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "faststrip",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "trytiming",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "tryresume",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fastcrop",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "faststrip",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "tryinside",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "midpoint",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "quarter",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "tryback",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fastcrop",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "faststrip",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fastask",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "oneturn",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fastkeep",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fastlesson",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fasttest",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fastclean",
+          "pass": true,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "sample": "pour",
+      "source": "work/pour.mp4",
+      "sourceSHA256": "d8fc8ac1a2361848735c08f374ca7eca55ae8c50cf8e62986db3bb6e6fa55b71",
+      "manualReader": true,
+      "checks": [
+        {
+          "name": "upload",
+          "pass": true,
+          "result": {
+            "builtIn": true
+          },
+          "errors": []
+        },
+        {
+          "name": "uploaded",
+          "pass": true,
+          "result": {
+            "element": "CANVAS",
+            "duration": 14.625,
+            "picks": 3,
+            "ready": 4,
+            "width": 180,
+            "err": 0,
+            "scan": "Picture and sound · about 0.1 s between frames. ",
+            "message": ""
+          },
+          "errors": []
+        },
+        {
+          "name": "soundcheck",
+          "pass": true,
+          "result": {
+            "timing": "Sound estimate · experimental\n\nStart · 0:00.5\nEnd · 0:13.3\n\nAt 0:07.5 · about 57% through the tracked rise\n\nThe estimate combines rising pitch with elapsed time. It covers only the trac"
+          },
+          "errors": []
+        },
+        {
+          "name": "pourframe",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "rim",
+          "pass": true,
+          "result": {
+            "offered": "Check the numbered lines, or tap the actual surface. Ignore reflections and foam.\n\nUse line 1"
+          },
+          "errors": []
+        },
+        {
+          "name": "levelmark",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "answerone",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "answertwo",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "markfirst",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "confirmed",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "glassdone",
+          "pass": true,
+          "result": {
+            "testMarkMm": 106
+          },
+          "errors": []
+        }
+      ]
+    }
+  ]
+}

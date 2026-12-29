@@ -1,0 +1,25 @@
+namespace moment
+
+test "one picture needs a real answer even with tolerance" {
+    let rows = compile(1)
+    assert rows[0].unique == 1
+    assert rows[1].ask == NO_PLAN
+    assert rows[STATES + 1].ask == 1
+    assert rows[STATES + 1].unique == 3
+}
+
+test "five and seven are the sharp budgets for twelve pictures" {
+    let one = compile(1)
+    let all = compile(0)
+    assert one[4 * STATES + 12].ask == NO_PLAN
+    assert one[5 * STATES + 12].ask != NO_PLAN
+    assert all[6 * STATES + 12].ask == NO_PLAN
+    assert all[7 * STATES + 12].unique == 91
+}
+
+test "resolve both edges after a positive answer" {
+    let all = compile(0)
+    let s = split(5, 6)
+    assert all[5 * STATES + s].ask == NO_PLAN
+    assert all[6 * STATES + s].unique == 42
+}

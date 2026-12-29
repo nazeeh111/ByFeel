@@ -1,0 +1,4 @@
+Package {
+    name: "moment"
+    entry: "moment.main"
+}

@@ -1,0 +1,352 @@
+{
+  "notes": "Exploratory, one public example and two time modifications. Manual marks made after signal inspection. Not calibrated volume.",
+  "ys": [
+    423,
+    394,
+    374,
+    331,
+    301,
+    270,
+    242,
+    212,
+    180,
+    152,
+    123,
+    101,
+    79,
+    63,
+    61
+  ],
+  "all": [
+    {
+      "speeds": [
+        1,
+        1
+      ],
+      "original": true,
+      "usable": 10,
+      "attempts": 12,
+      "pitchErrorPoints": 1.6055555555555556,
+      "estimateErrorPoints": 1.505555555555556,
+      "timeErrorPoints": 3.3190131124913735,
+      "checks": [
+        {
+          "time": 1.5,
+          "referenceY": 394,
+          "referencePercent": 8.055555555555555,
+          "pitch": 4,
+          "estimate": 5,
+          "clock": 8.043478260869566
+        },
+        {
+          "time": 2.5,
+          "referenceY": 374,
+          "referencePercent": 13.61111111111111,
+          "pitch": 12,
+          "estimate": 13,
+          "clock": 15.80745341614907
+        },
+        {
+          "time": 3.5,
+          "referenceY": 331,
+          "referencePercent": 25.555555555555557,
+          "pitch": 25,
+          "estimate": 25,
+          "clock": 23.571428571428577
+        },
+        {
+          "time": 4.5,
+          "referenceY": 301,
+          "referencePercent": 33.888888888888886,
+          "pitch": 33,
+          "estimate": 33,
+          "clock": 31.335403726708073
+        },
+        {
+          "time": 5.5,
+          "referenceY": 270,
+          "referencePercent": 42.5,
+          "pitch": 40,
+          "estimate": 40,
+          "clock": 39.099378881987576
+        },
+        {
+          "time": 6.5,
+          "referenceY": 242,
+          "referencePercent": 50.27777777777778,
+          "pitch": 49,
+          "estimate": 49,
+          "clock": 46.86335403726708
+        },
+        {
+          "time": 7.5,
+          "referenceY": 212,
+          "referencePercent": 58.611111111111114,
+          "pitch": 58,
+          "estimate": 57,
+          "clock": 54.62732919254658
+        },
+        {
+          "time": 8.5,
+          "referenceY": 180,
+          "referencePercent": 67.5,
+          "pitch": 65,
+          "estimate": 65,
+          "clock": 62.391304347826086
+        },
+        {
+          "time": 9.5,
+          "referenceY": 152,
+          "referencePercent": 75.27777777777777,
+          "pitch": 77,
+          "estimate": 76,
+          "clock": 70.15527950310559
+        },
+        {
+          "time": 10.5,
+          "referenceY": 123,
+          "referencePercent": 83.33333333333333,
+          "pitch": 83,
+          "estimate": 82,
+          "clock": 77.91925465838509
+        },
+        {
+          "time": 11.5,
+          "referenceY": 101,
+          "referencePercent": 89.44444444444444,
+          "pitch": null,
+          "estimate": null,
+          "clock": 85.6832298136646
+        },
+        {
+          "time": 12.5,
+          "referenceY": 79,
+          "referencePercent": 95.55555555555556,
+          "pitch": null,
+          "estimate": null,
+          "clock": 93.4472049689441
+        }
+      ]
+    },
+    {
+      "speeds": [
+        0.75,
+        1.5
+      ],
+      "original": false,
+      "usable": 11,
+      "attempts": 12,
+      "pitchErrorPoints": 1.914141414141415,
+      "estimateErrorPoints": 1.914141414141415,
+      "timeErrorPoints": 6.508799652971433,
+      "checks": [
+        {
+          "time": 2,
+          "referenceY": 394,
+          "referencePercent": 8.055555555555555,
+          "pitch": 7,
+          "estimate": 7,
+          "clock": 10.552147239263803
+        },
+        {
+          "time": 3.3333333333333335,
+          "referenceY": 374,
+          "referencePercent": 13.61111111111111,
+          "pitch": 17,
+          "estimate": 17,
+          "clock": 20.77709611451943
+        },
+        {
+          "time": 4.666666666666667,
+          "referenceY": 331,
+          "referencePercent": 25.555555555555557,
+          "pitch": 28,
+          "estimate": 28,
+          "clock": 31.002044989775058
+        },
+        {
+          "time": 6,
+          "referenceY": 301,
+          "referencePercent": 33.888888888888886,
+          "pitch": 36,
+          "estimate": 36,
+          "clock": 41.22699386503068
+        },
+        {
+          "time": 7.333333333333333,
+          "referenceY": 270,
+          "referencePercent": 42.5,
+          "pitch": 42,
+          "estimate": 42,
+          "clock": 51.451942740286306
+        },
+        {
+          "time": 8.666666666666666,
+          "referenceY": 242,
+          "referencePercent": 50.27777777777778,
+          "pitch": 51,
+          "estimate": 51,
+          "clock": 61.67689161554192
+        },
+        {
+          "time": 9.799999999999999,
+          "referenceY": 212,
+          "referencePercent": 58.611111111111114,
+          "pitch": 59,
+          "estimate": 59,
+          "clock": 70.36809815950919
+        },
+        {
+          "time": 10.466666666666667,
+          "referenceY": 180,
+          "referencePercent": 67.5,
+          "pitch": 63,
+          "estimate": 63,
+          "clock": 75.48057259713701
+        },
+        {
+          "time": 11.133333333333333,
+          "referenceY": 152,
+          "referencePercent": 75.27777777777777,
+          "pitch": 76,
+          "estimate": 76,
+          "clock": 80.59304703476482
+        },
+        {
+          "time": 11.799999999999999,
+          "referenceY": 123,
+          "referencePercent": 83.33333333333333,
+          "pitch": 84,
+          "estimate": 84,
+          "clock": 85.70552147239263
+        },
+        {
+          "time": 12.466666666666667,
+          "referenceY": 101,
+          "referencePercent": 89.44444444444444,
+          "pitch": 94,
+          "estimate": 94,
+          "clock": 90.81799591002046
+        },
+        {
+          "time": 13.133333333333333,
+          "referenceY": 79,
+          "referencePercent": 95.55555555555556,
+          "pitch": null,
+          "estimate": null,
+          "clock": 95.93047034764825
+        }
+      ]
+    },
+    {
+      "speeds": [
+        1.5,
+        0.75
+      ],
+      "original": false,
+      "usable": 9,
+      "attempts": 12,
+      "pitchErrorPoints": 2.666666666666667,
+      "estimateErrorPoints": 6.839506172839505,
+      "timeErrorPoints": 14.820638248311203,
+      "checks": [
+        {
+          "time": 1,
+          "referenceY": 394,
+          "referencePercent": 8.055555555555555,
+          "pitch": null,
+          "estimate": null,
+          "clock": 4.8427672955974845
+        },
+        {
+          "time": 1.6666666666666667,
+          "referenceY": 374,
+          "referencePercent": 13.61111111111111,
+          "pitch": 12,
+          "estimate": 11,
+          "clock": 10.083857442348009
+        },
+        {
+          "time": 2.3333333333333335,
+          "referenceY": 331,
+          "referencePercent": 25.555555555555557,
+          "pitch": 20,
+          "estimate": 18,
+          "clock": 15.324947589098537
+        },
+        {
+          "time": 3,
+          "referenceY": 301,
+          "referencePercent": 33.888888888888886,
+          "pitch": 31,
+          "estimate": 27,
+          "clock": 20.56603773584906
+        },
+        {
+          "time": 3.6666666666666665,
+          "referenceY": 270,
+          "referencePercent": 42.5,
+          "pitch": 42,
+          "estimate": 37,
+          "clock": 25.80712788259958
+        },
+        {
+          "time": 4.333333333333333,
+          "referenceY": 242,
+          "referencePercent": 50.27777777777778,
+          "pitch": 48,
+          "estimate": 42,
+          "clock": 31.048218029350107
+        },
+        {
+          "time": 5.199999999999999,
+          "referenceY": 212,
+          "referencePercent": 58.611111111111114,
+          "pitch": 57,
+          "estimate": 51,
+          "clock": 37.861635220125784
+        },
+        {
+          "time": 6.533333333333333,
+          "referenceY": 180,
+          "referencePercent": 67.5,
+          "pitch": 59,
+          "estimate": 55,
+          "clock": 48.343815513626836
+        },
+        {
+          "time": 7.866666666666666,
+          "referenceY": 152,
+          "referencePercent": 75.27777777777777,
+          "pitch": 76,
+          "estimate": 70,
+          "clock": 58.825995807127875
+        },
+        {
+          "time": 9.2,
+          "referenceY": 123,
+          "referencePercent": 83.33333333333333,
+          "pitch": 83,
+          "estimate": 78,
+          "clock": 69.30817610062893
+        },
+        {
+          "time": 10.533333333333333,
+          "referenceY": 101,
+          "referencePercent": 89.44444444444444,
+          "pitch": null,
+          "estimate": null,
+          "clock": 79.79035639412999
+        },
+        {
+          "time": 11.866666666666667,
+          "referenceY": 79,
+          "referencePercent": 95.55555555555556,
+          "pitch": null,
+          "estimate": null,
+          "clock": 90.27253668763103
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sha256": "fd0056e466b68945ef809699754730cfd0a701790f97c7832d63ecbe7fd364b6",
+  "environment": "Node + LinkeDOM. Emulated host controls and media elements. No layout engine.",
+  "checks": [
+    "bundle script digest and local resource policy",
+    "comparison, changing ingredients and a three-portion check",
+    "real footage example, consent defaults, cropped replay handoff without source video and clip analysis",
+    "cue concealment, private note and withheld attribution",
+    "memory capture, sample question, editing, reload, guided practice and deletion",
+    "decoded research pixels through capture, two JPEG slots via a canvas stand-in, selective download",
+    "fresh notebook import, storage readback, deletion and unsupported format",
+    "read inert data only from playable HTML, then save a script-free kitchen card",
+    "standalone re-sharing with the same CSP, no notebook, raw clip, selected frame or attribution leakage",
+    "playable example, movement comparison, keyboard path entry, hiding the guide",
+    "teaching a stroke, asking contrasts, escaping lesson content and withholding movement data",
+    "five recognition answers retain an ordered before/ready pair without typing a cue",
+    "two independently scripted decisions, a fresh learner and re-sharing with permission reset",
+    "two repeated versions of one stroke, hidden guide and no movement export by default",
+    "passphrase-protected video replay, wrong passphrase, readable-copy consent and erasure",
+    "a short opportunity tested from a standalone lesson and preserved on paper"
+  ]
+}

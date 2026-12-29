@@ -1,0 +1,40 @@
+# What a family can keep
+
+A portable lesson carries the maker’s evidence and words. The software can change without making the original judgments disappear. Keep a plain-language card alongside any digital archive, and respect the maker’s permission to save, copy or delete it.
+
+| Item | How to open it | What travels |
+| --- | --- | --- |
+| `.json` lesson | **Open a lesson** | Selected text, measurements and approved evidence |
+| `.byfeel` lesson | **Open a lesson**, then enter the passphrase | The same approved lesson, encrypted |
+| Playable `.html` | Open a trusted file directly, or import it in your own copy of BY FEEL | The lesson and a copy of the player |
+| Kitchen card | Browser or printer | A script-free reading copy with the selected evidence |
+| `BY FEEL question.json` | **Open a lesson** | An action and reviewed pictures, with any sample credit |
+| Reply number | Open the same question, choose **I have a reply** | Picture judgments and whether the maker saw one opportunity |
+| `.byfeelclip` | **Capture** | A local recording excerpt. Treat this as private source material |
+
+Only the locked lesson has passphrase protection. File names, existence and approximate sizes are visible. The app cannot recall files or recover a passphrase. A reply number is readable data. Keep it separate from a private picture number.
+
+## What survives a change of software
+
+The [example lesson](../examples/Folding%20the%20corn.json) and the [reader and writer](../app/book.mjs) define `by-feel/1`. It is a UTF-8 JSON object with a `format`, a `lesson` and an optional license `notice`. The receiver checks fields and sizes before offering to save. The lesson object has a title, an optional maker attribution in `by`, a written instruction, a type, an example flag, up to eight moments and up to five spoon tests. Unknown data may be refused. Original sources and access permissions cannot be verified from the file.
+
+* A moment has a cue and action. Notes on earlier and later states, the origin of a suggestion, a response when signs disagree, and counterfactual answers can accompany them. Film times are in seconds from the start of what was read. A short excerpt starts its own clock.
+* A spoon test keeps two perpendicular widths in millimetres. Its judgment `y` uses −1 for too thick, 0 for accepted, and +1 for too thin. A glass uses inside dimensions and levels in millimetres and an optional measured capacity in millilitres. The `check` on a current glass record contains the tested rule and maker’s actual mark. Older preview-only approvals stay readable. A declined rule can have a check but cannot supply a new target.
+* A silent replay contains twelve JPEG data URLs, a zero-based selected frame and a nominal frame interval in milliseconds. A `calls` record addresses distinct positions after collapsing consecutive identical pictures. Version 1 stores one or two people’s decisions about having acted by each picture. Version 2 records too early, right now, too late as −1, 0, +1. A null answer means the person could not tell. An absent position received no answer. Optional closer views store real cropped images, their quarter position between sampled pictures and their replies. Their positions describe requests to the recording. Decoder granularity limits actual precision.
+* A selected sound is base64-encoded mono signed 16-bit little-endian audio at 16 kHz, lasting 0.25 to 8 seconds, with a caption. [Movement records](../app/move.mjs) use normalized coordinates and relative timing. A point-by-point drawing has no observed timing. Recomputed classifications and evidence are different things. Preserve the original file when trying a new reader.
+
+The browser notebook uses `byfeel.notebook.1` in local storage. Private practice entries and optional two-person rounds live there. The [writer](../app/book.mjs) checks the previously read bytes before saving, validates the candidate and reads the write back. This is a stale-change check. It cannot prevent two truly simultaneous writes. Local browser storage can be lost.
+
+## Protected copies
+
+[The implementation](../app/private.mjs) uses browser Web Crypto. The passphrase input must have at least 16 characters after trimming for the length check. Leading and trailing spaces are retained for derivation. The key material is UTF-8 after NFC normalization. PBKDF2 with HMAC-SHA-256, 600,000 iterations and a fresh random 16-byte salt derives a 256-bit AES-GCM key. Each copy uses a fresh 12-byte IV and a 128-bit authentication tag. The header is the ASCII text `BY FEEL private lesson 1` followed by one LF byte. This is also the additional authenticated data. The remainder is standard base64 of the concatenated salt, IV and ciphertext including tag. The plaintext is the selected JSON lesson.
+
+[Web Crypto key derivation](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/deriveKey), [GCM parameters](https://developer.mozilla.org/en-US/docs/Web/API/AesGcmParams) and [OWASP’s PBKDF2 guidance](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#pbkdf2) informed this implementation. [Round-trip tests](../tests/private.test.mjs) check functionality. This implementation has not undergone an independent security audit. It does not protect the device, browser profile, unlocked screen or other copies.
+
+## Picture checks
+
+The [question reader](../app/return.mjs) accepts `by-feel/question-1`, the move, four to twelve distinct JPEG pictures and an optional sample notice. The private choice never enters the object. A screen handoff hides it visually. The action in the pictures, crop and phrasing can still reveal it. A person with access to the device can also see other information on it.
+
+[The short reply](../research/RETURN.md) uses three digits for the exact interview. With **Judge the rest**, the [extended reply](../app/complete.mjs) uses eight digits. Start with the shape index (once, again, unsure in that order). In chronological order multiply by four and add the answer index (early, now, late, cannot tell). Write the resulting decimal integer with leading zeros. Since 3 × 4¹² = 50,331,648 it always fits. The reader replays the adaptive choices to recover question order.
+
+Both forms append six digits to help catch ordinary mistakes. They are the first unsigned big-endian 32 bits of SHA-256 over the UTF-8 encoding of JavaScript `JSON.stringify([cleanQuestion, paddedDigits])`, reduced modulo one million and zero-padded. The reader rebuilds the question object in a fixed field order. This is a transcription check. A person can create or change a reply. It cannot prove authorship or consent. [Compatibility tests](../tests/return.test.mjs) cover the versioned question paths and sample reply numbers.

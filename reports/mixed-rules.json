@@ -1,0 +1,87 @@
+{
+  "digests": {
+    "glass": "e9bc850a59be2301953fa27816faf51eaf20208cb874477993cc7c279bf7a64f",
+    "questions": "e3785d19efd9d18ae54a982297597d1f92e53ab5eec53977345bef92e8cec78b",
+    "surprise": "67db1ac81c5b2fc0c5f6e6bbbf56801bc408d3d5783c4c6f5862839ecc79d826"
+  },
+  "previews": {
+    "4": {
+      "trials": 243,
+      "caught": 139,
+      "randomExpected": 91.31706446771128
+    },
+    "8": {
+      "trials": 243,
+      "caught": 37,
+      "randomExpected": 14.705801193037184
+    }
+  },
+  "notes": "Assumption stress test. Four synthetic intentions absent from the candidate set. Proposals are what would happen if the system acted on model agreement before a maker confirmed. Every match has the wrong generative reason by design.",
+  "rows": {
+    "mostlyHeight": {
+      "cases": 110,
+      "probeDidNotFit": 1,
+      "noProbe": 0,
+      "noMatch": 53,
+      "anyMatch": 56,
+      "singleMatch": 56,
+      "canTransfer": 110,
+      "proposals": 56,
+      "actionClose": 38,
+      "actionMiss": 18,
+      "proposalForImpossible": 0
+    },
+    "mostlySpace": {
+      "cases": 110,
+      "probeDidNotFit": 0,
+      "noProbe": 0,
+      "noMatch": 27,
+      "anyMatch": 83,
+      "singleMatch": 83,
+      "canTransfer": 108,
+      "proposals": 81,
+      "actionClose": 63,
+      "actionMiss": 18,
+      "proposalForImpossible": 0
+    },
+    "mostlyLayer": {
+      "cases": 110,
+      "probeDidNotFit": 0,
+      "noProbe": 0,
+      "noMatch": 47,
+      "anyMatch": 63,
+      "singleMatch": 63,
+      "canTransfer": 108,
+      "proposals": 63,
+      "actionClose": 49,
+      "actionMiss": 14,
+      "proposalForImpossible": 0
+    },
+    "mostlyAmount": {
+      "cases": 110,
+      "probeDidNotFit": 0,
+      "noProbe": 0,
+      "noMatch": 69,
+      "anyMatch": 41,
+      "singleMatch": 41,
+      "canTransfer": 91,
+      "proposals": 34,
+      "actionClose": 21,
+      "actionMiss": 13,
+      "proposalForImpossible": 0
+    }
+  },
+  "total": {
+    "cases": 440,
+    "probeDidNotFit": 1,
+    "noProbe": 0,
+    "noMatch": 196,
+    "anyMatch": 243,
+    "singleMatch": 243,
+    "canTransfer": 417,
+    "proposals": 234,
+    "actionClose": 171,
+    "actionMiss": 63,
+    "proposalForImpossible": 0
+  }
+}

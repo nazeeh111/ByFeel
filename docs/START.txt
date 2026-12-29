@@ -1,0 +1,33 @@
+BY FEEL
+Keep the part of a recipe that never made it onto the page.
+
+Open BY FEEL.html in a browser with JavaScript enabled. Everything in
+the notebook works locally. If your phone only previews files, use a
+browser on a computer and bring your phone recording. No account needed.
+
+Try Your moment.html
+Pick picture 9, then Keep my choice here. Choose Enter a reply.
+Type 267 561 918. Then choose Check a second reply and type 096 503 203.
+You should see Too late and Right now on the same picture. The replies
+are fictional. The inside of the bowl comes from a licensed cooking clip.
+
+Try One pour.html
+Set the three lines to 8.6 cm, 2.8 cm and 5.7 cm. Does the explanation
+fit? Try 8.6, 2.8 and 3.8 instead to keep a counterexample.
+
+Open Corn kitchen card.html to read or print with scripts off.
+The other examples let you compare two sauces, movements, a toast color
+and decisions about a spoon. For a real task, use Capture in BY FEEL.html.
+
+Use familiar low-risk tasks. Ask before recording, keeping or sharing
+anyone's words or pictures. The app cannot judge food safety. A saved
+notebook stays readable in this browser profile. Use Pass it on to make
+a backup. Only a passphrase-locked lesson file is encrypted. Review the
+text as well as the pictures. Keep your passphrase separately.
+
+Use a trusted copy of BY FEEL to import lessons. Only run HTML from a
+source you trust. Each local file may have a separate browser notebook.
+The extras are examples. Start personal work in the main notebook.
+
+Guide and research
+https://github.com/nazeeh111/ByFeel

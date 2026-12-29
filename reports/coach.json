@@ -1,0 +1,181 @@
+{
+  "description": "Exploratory replay of displayed feedback. Correct means agreement with the generating example set. The original exercise did not use BY FEEL or involve a novice imitating a teacher.",
+  "digests": {
+    "app/detail.mjs": "a15627b73390a68e16a15e29d8c28f7a42363798b6f1839fa3f32a318d919fb2",
+    "app/two-ways.mjs": "ff04e0a013b40b2ad0c2b2120f972e42180940f0edf04caa0e85f81654e1a7af",
+    "app/move.mjs": "931d58ef1f5ac1dbe7cb7089b3992b19ebcc9ba5b69adf9bc50e2dbebfd62990",
+    "research/contrast-eval.mjs": "4be22e88f61b86cf8bf752a9ec75717be0c38f6a924043bd592259eb70a40700",
+    "research/paths.mjs": "507f16219c793dc00146520a994764ed728aadb76e1a7345e6224b7aea6f503a",
+    "reports/speeds.json": "df16b212e173b31cf852af54a33a54bd29457e7646cf6d1441cc2b75047e619f"
+  },
+  "speed": {
+    "medium": {
+      "offered": 27,
+      "cases": 1120,
+      "withDetail": 378,
+      "feedback": 296,
+      "correct": 292,
+      "incorrect": 4,
+      "other": {
+        "between": 39,
+        "conflict": 8,
+        "outside": 35,
+        "unclear": 742
+      },
+      "tasks": {
+        "arrow": {
+          "labels": 30,
+          "failures": 1
+        },
+        "caret": {
+          "labels": 13,
+          "failures": 0
+        },
+        "check": {
+          "labels": 0,
+          "failures": 0
+        },
+        "circle": {
+          "labels": 34,
+          "failures": 0
+        },
+        "delete_mark": {
+          "labels": 11,
+          "failures": 0
+        },
+        "left_curly_brace": {
+          "labels": 18,
+          "failures": 0
+        },
+        "left_sq_bracket": {
+          "labels": 21,
+          "failures": 0
+        },
+        "pigtail": {
+          "labels": 33,
+          "failures": 0
+        },
+        "question_mark": {
+          "labels": 27,
+          "failures": 0
+        },
+        "rectangle": {
+          "labels": 10,
+          "failures": 2
+        },
+        "right_curly_brace": {
+          "labels": 12,
+          "failures": 0
+        },
+        "right_sq_bracket": {
+          "labels": 12,
+          "failures": 0
+        },
+        "star": {
+          "labels": 35,
+          "failures": 0
+        },
+        "triangle": {
+          "labels": 32,
+          "failures": 0
+        },
+        "v": {
+          "labels": 0,
+          "failures": 0
+        },
+        "x": {
+          "labels": 8,
+          "failures": 1
+        }
+      }
+    },
+    "changed": {
+      "offered": 27,
+      "cases": 3200,
+      "withDetail": 1080,
+      "feedback": 704,
+      "correct": 655,
+      "incorrect": 49,
+      "other": {
+        "conflict": 50,
+        "between": 226,
+        "outside": 100,
+        "unclear": 2120
+      },
+      "tasks": {
+        "arrow": {
+          "labels": 82,
+          "failures": 5
+        },
+        "caret": {
+          "labels": 22,
+          "failures": 2
+        },
+        "check": {
+          "labels": 0,
+          "failures": 0
+        },
+        "circle": {
+          "labels": 63,
+          "failures": 2
+        },
+        "delete_mark": {
+          "labels": 30,
+          "failures": 0
+        },
+        "left_curly_brace": {
+          "labels": 58,
+          "failures": 1
+        },
+        "left_sq_bracket": {
+          "labels": 50,
+          "failures": 1
+        },
+        "pigtail": {
+          "labels": 68,
+          "failures": 13
+        },
+        "question_mark": {
+          "labels": 60,
+          "failures": 4
+        },
+        "rectangle": {
+          "labels": 26,
+          "failures": 6
+        },
+        "right_curly_brace": {
+          "labels": 27,
+          "failures": 0
+        },
+        "right_sq_bracket": {
+          "labels": 29,
+          "failures": 3
+        },
+        "star": {
+          "labels": 88,
+          "failures": 2
+        },
+        "triangle": {
+          "labels": 80,
+          "failures": 2
+        },
+        "v": {
+          "labels": 0,
+          "failures": 0
+        },
+        "x": {
+          "labels": 21,
+          "failures": 8
+        }
+      }
+    }
+  },
+  "development": {
+    "pairs": 1346,
+    "selected": 621,
+    "correct": 2353,
+    "queries": 2484,
+    "sameSource": 2721,
+    "falseOffer": 34
+  }
+}

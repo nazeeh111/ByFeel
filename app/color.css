@@ -1,0 +1,7 @@
+.colorSample{display:flex;align-items:center;gap:12px;flex:1;min-width:145px}
+.colorSample small{display:block}
+.swatch{width:48px;height:48px;border-radius:50%;border:1px solid #56382136;flex-shrink:0}
+.looks{display:flex;align-items:center;gap:24px;padding:20px;border-bottom:1px solid var(--line)}
+.looks>div:first-child{flex:1}
+.looks h3{margin-bottom:4px}
+@media(max-width:620px){.looks{flex-wrap:wrap;gap:8px;padding:18px 8px}.looks>div:first-child{min-width:100%}}

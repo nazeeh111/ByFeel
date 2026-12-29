@@ -1,0 +1,27 @@
+.motionPad{width:100%;height:auto;display:block;touch-action:none;user-select:none;-webkit-user-select:none}
+.motionPad[tabindex]{cursor:crosshair;border-radius:18px}
+.padWrap{width:100%;max-width:402px;margin:0 auto}
+.miniMove{flex-shrink:0;width:88px;height:88px}
+.miniMove svg{pointer-events:none}
+.motionPad .guidePath,.motionPad .trialPath{stroke-linecap:round;stroke-linejoin:round;fill:none}
+.motionPad .guidePath{stroke:#28665c;stroke-width:3.6}
+.motionPad .trialPath{stroke:#a14624;stroke-width:3.5;stroke-dasharray:7 4}
+.motionPad .firstDot{fill:#10574f;stroke:#fffdf2;stroke-width:1.5}
+.motionPad .finishDot{fill:#fffdf2;stroke:#10574f;stroke-width:2.4}
+.motionPad .movingTip,.motionPad .spot{fill:#eb7840;stroke:#532f1e;stroke-width:1.4}
+.trackFrame{width:100%;height:auto;max-width:min(100%,440px);justify-self:center;cursor:crosshair;touch-action:manipulation}
+.motionBox{display:flex;gap:20px;align-items:center;background:var(--stone);padding:20px;border-radius:16px}
+.motionBox .actions{margin-left:auto}
+.motionBox h2{font-size:1.15rem;margin-bottom:4px}
+.motionBox p{max-width:38ch}
+@media(max-width:1120px){.motionBox{flex-wrap:wrap;gap:12px}.motionBox .actions{margin-left:0}}
+@media(max-width:600px){.motionBox>div:nth-child(2){flex:1;min-width:136px}.motionBox{padding:16px}.miniMove{width:72px;height:72px}}
+.shelfSpace{margin-top:16px}
+.motionPad .teacherTip{fill:#12544f;stroke:#f4f3ec}
+.twinPads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,4vw,34px);max-width:770px}
+.twinPads svg{width:100%;max-width:320px;margin:auto}
+.twinPads>section{background:var(--stone);border-radius:16px;padding:20px;gap:8px;min-width:0}
+.twinPads>section>h2{font-weight:500}
+.twinPads>section>strong{color:var(--deep)}
+@media(max-width:600px){.twinPads>section{padding:12px}.twinPads>section>h2{font-size:1.03rem}}
+@media(max-width:360px){.twinPads>section{padding:8px}.twinPads>section>strong,.twinPads>section>.small{font-size:.84rem}}

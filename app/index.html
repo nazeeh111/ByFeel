@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f3ec">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Turn a kitchen recording into a private lesson you can pass on and practice.">
+<title>BY FEEL · Kitchen notebook</title>
+<link rel="icon" type="image/svg+xml" href="assets/spoon.svg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="color.css"><link rel="stylesheet" href="replay.css"><link rel="stylesheet" href="glass.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to lesson</a>
+<header>
+  <button type="button" class="brand" data-go="home" aria-label="BY FEEL home">
+    <svg viewBox="0 0 48 48" width="44" height="44" fill="none" aria-hidden="true">
+      <path fill="currentColor" d="M5 20C10 10 21 7 26 11C30 14 40 5 44 4C47 3 49 7 45 9L29 17C27 30 0 31 5 20Z"/>
+      <path d="M9 20Q15 13 23 14" stroke="var(--stone)" stroke-width="1.8" stroke-linecap="round"/>
+      <path fill="currentColor" d="M15.5 30C17 35 21 37 19.5 41A4.7 4.7 0 0 1 11 38C11 35 14 33 15.5 30Z"/>
+    </svg>
+    BY FEEL
+  </button>
+  <div class="topline">
+    <span id="crumb">Kitchen notebook</span>
+    <button type="button" class="plain" data-go="privacy" id="privacyHint"></button>
+  </div>
+  <button type="button" id="menu" class="plain" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+<nav id="nav" aria-label="Notebook"></nav>
+<main id="main" tabindex="-1"></main>
+<div role="status" aria-live="polite" id="status"></div>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<noscript>BY FEEL needs JavaScript to process your video on this device.</noscript>
+<script type="module" src="main.mjs"></script>
+</body>
+</html>

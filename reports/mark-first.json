@@ -1,0 +1,375 @@
+{
+  "scope": "Simulation. Every matching explanation assumed endorsed. No person, anchor effect or food quality measured.",
+  "digests": {
+    "research/BEFORE.md": "31f7c18b0b6e3672d7eb9873c6f7650d538f5103922e47c780ee3b226e7404f0",
+    "research/mark-first.mjs": "3b6bb6d9f4b41dacb965825342c515ff055f9bc3a319dda77f6b7dfe17698613",
+    "app/glass.mjs": "e9bc850a59be2301953fa27816faf51eaf20208cb874477993cc7c279bf7a64f",
+    "app/questions.mjs": "e3785d19efd9d18ae54a982297597d1f92e53ab5eec53977345bef92e8cec78b",
+    "app/surprise.mjs": "67db1ac81c5b2fc0c5f6e6bbbf56801bc408d3d5783c4c6f5862839ecc79d826",
+    "app/glass-teach.mjs": "e72328e389e3c4acc4edbac97b3042d37996082cdf18703faa44fb9645656e3c"
+  },
+  "seed": 944277,
+  "draws": 120,
+  "results": {
+    "0": {
+      "inside": {
+        "cases": 660,
+        "reachable": 560,
+        "initialRefusals": 0,
+        "notUnique": 0,
+        "noNewPicture": 0,
+        "methods": {
+          "noCheck": {
+            "candidates": 660,
+            "suggested": 560,
+            "close": 560,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "chosen4": {
+            "candidates": 660,
+            "suggested": 560,
+            "close": 560,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "uniform4": {
+            "candidates": 660,
+            "suggested": 560,
+            "close": 560,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "chosen8": {
+            "candidates": 660,
+            "suggested": 560,
+            "close": 560,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "uniform8": {
+            "candidates": 660,
+            "suggested": 560,
+            "close": 560,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          }
+        }
+      },
+      "outside": {
+        "cases": 480,
+        "reachable": 470,
+        "initialRefusals": 0,
+        "notUnique": 172,
+        "noNewPicture": 0,
+        "methods": {
+          "noCheck": {
+            "candidates": 308,
+            "suggested": 301,
+            "close": 254,
+            "far": 47,
+            "impossible": 0,
+            "wrongButClose": 254,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "chosen4": {
+            "candidates": 308,
+            "suggested": 151,
+            "close": 135,
+            "far": 16,
+            "impossible": 0,
+            "wrongButClose": 135,
+            "mistakesPrevented": 31,
+            "closeLost": 119
+          },
+          "uniform4": {
+            "candidates": 308,
+            "suggested": 222,
+            "close": 197,
+            "far": 25,
+            "impossible": 0,
+            "wrongButClose": 197,
+            "mistakesPrevented": 22,
+            "closeLost": 57
+          },
+          "chosen8": {
+            "candidates": 308,
+            "suggested": 264,
+            "close": 230,
+            "far": 34,
+            "impossible": 0,
+            "wrongButClose": 230,
+            "mistakesPrevented": 13,
+            "closeLost": 24
+          },
+          "uniform8": {
+            "candidates": 308,
+            "suggested": 282,
+            "close": 241,
+            "far": 41,
+            "impossible": 0,
+            "wrongButClose": 241,
+            "mistakesPrevented": 6,
+            "closeLost": 13
+          }
+        }
+      }
+    },
+    "2": {
+      "inside": {
+        "cases": 660,
+        "reachable": 560,
+        "initialRefusals": 0,
+        "notUnique": 18,
+        "noNewPicture": 0,
+        "methods": {
+          "noCheck": {
+            "candidates": 642,
+            "suggested": 545,
+            "close": 545,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "chosen4": {
+            "candidates": 642,
+            "suggested": 528,
+            "close": 528,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 17
+          },
+          "uniform4": {
+            "candidates": 642,
+            "suggested": 525,
+            "close": 525,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 20
+          },
+          "chosen8": {
+            "candidates": 642,
+            "suggested": 545,
+            "close": 545,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "uniform8": {
+            "candidates": 642,
+            "suggested": 545,
+            "close": 545,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          }
+        }
+      },
+      "outside": {
+        "cases": 480,
+        "reachable": 470,
+        "initialRefusals": 0,
+        "notUnique": 190,
+        "noNewPicture": 0,
+        "methods": {
+          "noCheck": {
+            "candidates": 290,
+            "suggested": 282,
+            "close": 232,
+            "far": 50,
+            "impossible": 0,
+            "wrongButClose": 232,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "chosen4": {
+            "candidates": 290,
+            "suggested": 132,
+            "close": 116,
+            "far": 16,
+            "impossible": 0,
+            "wrongButClose": 116,
+            "mistakesPrevented": 34,
+            "closeLost": 116
+          },
+          "uniform4": {
+            "candidates": 290,
+            "suggested": 193,
+            "close": 167,
+            "far": 26,
+            "impossible": 0,
+            "wrongButClose": 167,
+            "mistakesPrevented": 24,
+            "closeLost": 65
+          },
+          "chosen8": {
+            "candidates": 290,
+            "suggested": 236,
+            "close": 202,
+            "far": 34,
+            "impossible": 0,
+            "wrongButClose": 202,
+            "mistakesPrevented": 16,
+            "closeLost": 30
+          },
+          "uniform8": {
+            "candidates": 290,
+            "suggested": 261,
+            "close": 217,
+            "far": 44,
+            "impossible": 0,
+            "wrongButClose": 217,
+            "mistakesPrevented": 6,
+            "closeLost": 15
+          }
+        }
+      }
+    },
+    "5": {
+      "inside": {
+        "cases": 660,
+        "reachable": 560,
+        "initialRefusals": 1,
+        "notUnique": 282,
+        "noNewPicture": 0,
+        "methods": {
+          "noCheck": {
+            "candidates": 377,
+            "suggested": 323,
+            "close": 320,
+            "far": 2,
+            "impossible": 1,
+            "wrongButClose": 2,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "chosen4": {
+            "candidates": 377,
+            "suggested": 188,
+            "close": 188,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 3,
+            "closeLost": 132
+          },
+          "uniform4": {
+            "candidates": 377,
+            "suggested": 184,
+            "close": 184,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 0,
+            "mistakesPrevented": 3,
+            "closeLost": 136
+          },
+          "chosen8": {
+            "candidates": 377,
+            "suggested": 280,
+            "close": 280,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 1,
+            "mistakesPrevented": 3,
+            "closeLost": 40
+          },
+          "uniform8": {
+            "candidates": 377,
+            "suggested": 283,
+            "close": 283,
+            "far": 0,
+            "impossible": 0,
+            "wrongButClose": 1,
+            "mistakesPrevented": 3,
+            "closeLost": 37
+          }
+        }
+      },
+      "outside": {
+        "cases": 480,
+        "reachable": 470,
+        "initialRefusals": 0,
+        "notUnique": 265,
+        "noNewPicture": 0,
+        "methods": {
+          "noCheck": {
+            "candidates": 215,
+            "suggested": 211,
+            "close": 155,
+            "far": 55,
+            "impossible": 1,
+            "wrongButClose": 155,
+            "mistakesPrevented": 0,
+            "closeLost": 0
+          },
+          "chosen4": {
+            "candidates": 215,
+            "suggested": 76,
+            "close": 61,
+            "far": 15,
+            "impossible": 0,
+            "wrongButClose": 61,
+            "mistakesPrevented": 41,
+            "closeLost": 94
+          },
+          "uniform4": {
+            "candidates": 215,
+            "suggested": 107,
+            "close": 81,
+            "far": 26,
+            "impossible": 0,
+            "wrongButClose": 81,
+            "mistakesPrevented": 30,
+            "closeLost": 74
+          },
+          "chosen8": {
+            "candidates": 215,
+            "suggested": 143,
+            "close": 113,
+            "far": 30,
+            "impossible": 0,
+            "wrongButClose": 113,
+            "mistakesPrevented": 26,
+            "closeLost": 42
+          },
+          "uniform8": {
+            "candidates": 215,
+            "suggested": 156,
+            "close": 118,
+            "far": 38,
+            "impossible": 0,
+            "wrongButClose": 118,
+            "mistakesPrevented": 18,
+            "closeLost": 37
+          }
+        }
+      }
+    }
+  }
+}

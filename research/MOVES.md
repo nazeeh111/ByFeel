@@ -1,0 +1,7 @@
+# A movement test
+
+Can a representation of one continuous stroke distinguish two ways of doing the same task while tolerating a different size and speed? This tests reproducibility of relative movement. No learner is trained by this benchmark.
+
+Use the public DigiLeTs raw complete set. Read coordinates, time and pen transitions. No demographics, absolute screen location, file identity, pressure or device metadata as prediction inputs. Use one continuous stroke lasting at least 120 ms with at least eight valid points. For each symbol, pair adjacent eligible sources in repository order, dropping only the last if odd. Freeze the first three repetitions as examples and reserve the last two as queries for each pair. Do not swap samples based on results. Test whether the query is closer to its own example set than the other set under the identical written symbol. Give half credit for ties. Report coverage, number of pairs and per-symbol rates. Treat sources as repeated across symbols. There is no claim to generalization beyond this dataset.
+
+Compare a static sampled outline with no direction, a time-normalized replay with no local adjustment, a length-normalized ordered path, and the full product metric including relative timing. Repeat with only one example. Rescale and translate the held-out attempts and rescale elapsed time as an invariance check. Do not infer a correct technique, an identity or human imitation success from this diagnostic.
