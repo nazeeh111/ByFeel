@@ -157,6 +157,14 @@ The DOM test uses the pinned LinkeDOM file from `research/get.py` and FFmpeg-dec
 
 ## Check the portable download
 
+The [public ZIP](https://github.com/nazeeh111/ByFeel/archive/refs/tags/portable-v0.3.0.zip) uses the [portable tag](https://github.com/nazeeh111/ByFeel/tree/portable-v0.3.0). The source tag `v0.3.0` contains the code and evidence. GitHub supplies the ZIP wrapper, so compare each file’s bytes against a trusted copy of [the release list](../reports/release.json). For a download in `work/download.zip`, run
+
+```sh
+python3 -B tests/check_download.py work/download.zip
+```
+
+Expect 17 files. The same check accepts the standalone HTML notebook and reports one file. It does not execute or extract anything. Matching hashes check contents against a reference. They cannot authenticate that reference.
+
 After the small offline checks, run `python3 -B release.py`. The packager accepts exactly the pages and notices recorded in [the reviewed file list](../reports/release.json). It checks the contents after compression. Under `work/release`, `BY-FEEL.html` and the archive's `BY FEEL.html` are identical to `dist/BY FEEL.html`. Compare the checksums of the uncompressed contents when using different ZIP implementations. The local decoder, work files and original recordings are excluded.
 
 On macOS, run `python3 -B tests/guide.py` after packaging. It compares the actual packaged bytes to the tested pages, exercises both sample numbers from the README, tests all three paths through the glass example and opens all eleven pages. The card is loaded with scripting off. [Recorded first-use checks](../reports/first-use.json)

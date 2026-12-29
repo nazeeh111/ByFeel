@@ -4,9 +4,11 @@
 
 Two people can follow “thin it until it feels right” and make different sauces. One lifts the spoon and waits for a crease. The other watches it disappear. BY FEEL is an offline notebook that asks a maker to show those decisions and helps someone else try them in another kitchen.
 
-[Download BY FEEL](https://github.com/nazeeh111/ByFeel/releases/download/v0.3.0/BY-FEEL.html) · [All examples and printable card](https://github.com/nazeeh111/ByFeel/releases/download/v0.3.0/BY-FEEL.zip) · [Short guide](docs/GUIDE.md) · [Evidence](research/RESULTS.md)
+[Download BY FEEL with examples (ZIP)](https://github.com/nazeeh111/ByFeel/archive/refs/tags/portable-v0.3.0.zip) · [Single notebook file](https://github.com/nazeeh111/ByFeel/blob/portable-v0.3.0/BY%20FEEL.html) · [Short guide](docs/GUIDE.md) · [Evidence](research/RESULTS.md)
 
-Save the HTML file and open it in a browser with JavaScript enabled. No sign-in, server or installation. Phone preview panes may show a static page. If that happens, open the download in a browser or use a computer with the phone recording. This is a research preview. **Whether beginners retain a particular maker’s technique remains untested.**
+**Unzip the download and open `BY FEEL.html` in a browser with JavaScript enabled.** The ZIP includes a printable kitchen card. For just the notebook, follow the single-file link and use GitHub’s download button. No sign-in, server or installation. If your phone only shows a preview, open the file in a browser or bring the recording to a computer.
+
+This is a research preview. **Whether beginners retain a particular maker’s technique remains untested.**
 
 ![The notebook offers Mira’s dip, whose fold holds its shape, and Sam’s drizzle, whose ribbon sinks back in. Both start from one instruction.](docs/preview/notebook.png)
 
