@@ -98,6 +98,38 @@ for(const name of ['WATER','LINES']){
   assert.ok(pinned.length>=2)
   for(const [,h,p]of pinned)assert.equal(digest(p),h,'Recorded development choice '+p)
 }
+const crossover=report('crossover'),replication=report('crossover-check'),background=report('history')
+digestGroup(crossover.digests,false)
+digestGroup(background.digests,false)
+assert.equal(replication.verifier,digest('research/check-crossover.mjs'))
+assert.equal(replication.result,digest('reports/crossover.json'))
+assert.deepEqual([crossover.normal,crossover.repeatedCookRecipe],[164,47])
+for(const mode of ['shared','different']){
+  const c=crossover[mode],r=replication[mode]
+  assert.equal(c.comparisons,r.n)
+  assert.equal(c.groups,r.groups)
+  assert.equal(c.counts.guarded.robust,r.win)
+  assert.equal(c.counts.guarded.reversed,r.reversed)
+  assert.equal(c.context.samePast,r.matchingHistory.n)
+  assert.equal(r.matchingHistory.win+r.differentHistory.win,r.win)
+  assert.equal(r.matchingHistory.reversed+r.differentHistory.reversed,r.reversed)
+  close(c.groupMeans.guarded.robust,r.mean)
+  assert.ok(c.leaveOneGroupOut[0]<=r.mean&&r.mean<=c.leaveOneGroupOut[1])
+}
+assert.deepEqual([replication.shared.win,replication.shared.reversed,replication.shared.n],[14,2,22])
+for(const group of [background.all,background.otherRecipes]){
+  assert.equal(group.comparisons,group.groups*4)
+  assert.equal(group.stepListMismatch,0)
+  for(const r of Object.values(group.methods)){
+    for(const field of [r.selected,r.unrestrictedHere])assert.equal(sum(Object.values(field)),r.offered)
+    close(r.coverage,r.offered/group.comparisons)
+    close(r.winYield,r.selected.robust/group.comparisons)
+    close(r.reversalDifference,(r.selected.reversed-r.unrestrictedHere.reversed)/r.offered)
+  }
+}
+const past=background.all.methods.history
+assert.deepEqual([background.all.groups,past.offered,past.selected.reversed,past.unrestrictedHere.reversed],[72,234,44,65])
+ok('Cross-kitchen timing and history comparisons, independent counts and coverage')
 const marks=report('mark-first')
 digestGroup(marks.digests,false)
 for(const conditions of Object.values(marks.results))for(const [kind,group]of Object.entries(conditions)){

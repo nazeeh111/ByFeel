@@ -1,0 +1,44 @@
+{
+  "scope": "Companion annotation file for the same recordings. Comparison by observed preceding steps is post hoc.",
+  "verifier": "2c57458e978a727f4347a2fc0dfbd038eee4b537cb2860f9a073d69b898827a0",
+  "result": "e12b6cf0a1f68e4716bcfeb9b946ce9885196e0f09484141ac7613a87b86f5f6",
+  "jsonSource": "c9f3050b7f7487bbcf5f798f22a232a1030c92b8825da26b2dc08c889bb182cf",
+  "shared": {
+    "groups": 9,
+    "n": 22,
+    "offered": 22,
+    "win": 14,
+    "reversed": 2,
+    "mean": 0.6388888888888888,
+    "sameOrder": 19,
+    "matchingHistory": {
+      "n": 8,
+      "win": 7,
+      "reversed": 0
+    },
+    "differentHistory": {
+      "n": 14,
+      "win": 7,
+      "reversed": 2
+    }
+  },
+  "different": {
+    "groups": 75,
+    "n": 80,
+    "offered": 80,
+    "win": 39,
+    "reversed": 20,
+    "mean": 0.49333333333333335,
+    "sameOrder": 66,
+    "matchingHistory": {
+      "n": 10,
+      "win": 7,
+      "reversed": 0
+    },
+    "differentHistory": {
+      "n": 70,
+      "win": 32,
+      "reversed": 20
+    }
+  }
+}

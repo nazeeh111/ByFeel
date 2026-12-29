@@ -1,0 +1,177 @@
+{
+  "scope": "Published annotation times. No judgment, expertise level, novice or training effect measured.",
+  "digests": {
+    "research/crossover.py": "d89ee67b73f29467d394c6cc74d66a8e954f904f157b933e80717b998dd7c81e",
+    "research/CROSSOVER.md": "cfc03ef8d5aba4fb6335d0460de84edd6fd92f13f75165ab7b72b570b9160325",
+    "research/get.py": "3c1a076cd841ff4657a829ad63e0493cf46720b7c1f55f9380b2bd46bbb0c13e"
+  },
+  "normalSHA256": "aa6871e45cce8b72c88ba97550f846c5ccc472dedf693ea6da91e058ee0d539e",
+  "normal": 164,
+  "repeatedCookRecipe": 47,
+  "shared": {
+    "recipes": 4,
+    "groups": 9,
+    "comparisons": 22,
+    "sameSequence": 0,
+    "actions": 230,
+    "eligible": 214,
+    "pairs": 952,
+    "counts": {
+      "guarded": {
+        "robust": 14,
+        "reversed": 2,
+        "uncertain": 6,
+        "abstain": 0,
+        "nominal": 17
+      },
+      "greatest": {
+        "robust": 14,
+        "reversed": 4,
+        "uncertain": 4,
+        "abstain": 0,
+        "nominal": 16
+      },
+      "uniform": {
+        "robust": 9.679603729603729,
+        "reversed": 4.827894327894327,
+        "uncertain": 7.492501942501942,
+        "abstain": 0,
+        "nominal": 13.963092463092464
+      },
+      "raw": {
+        "robust": 13,
+        "reversed": 4,
+        "uncertain": 5,
+        "abstain": 0,
+        "nominal": 18
+      }
+    },
+    "context": {
+      "sameOrder": 19,
+      "samePast": 8
+    },
+    "groupMeans": {
+      "guarded": {
+        "robust": 0.6388888888888888,
+        "reversed": 0.08333333333333333,
+        "uncertain": 0.2777777777777778,
+        "abstain": 0,
+        "nominal": 0.7777777777777778
+      },
+      "greatest": {
+        "robust": 0.6111111111111112,
+        "reversed": 0.19444444444444445,
+        "uncertain": 0.19444444444444445,
+        "abstain": 0,
+        "nominal": 0.7222222222222222
+      },
+      "uniform": {
+        "robust": 0.4528792195458862,
+        "reversed": 0.23117931451264784,
+        "uncertain": 0.31594146594146594,
+        "abstain": 0,
+        "nominal": 0.6275792109125442
+      },
+      "raw": {
+        "robust": 0.5833333333333334,
+        "reversed": 0.19444444444444445,
+        "uncertain": 0.2222222222222222,
+        "abstain": 0,
+        "nominal": 0.8055555555555556
+      },
+      "forecast": {
+        "own": 0.4593619942559909,
+        "local": 0.5322115609433535,
+        "ratio": 0.6201859277347952,
+        "midpoint": 0.4055136999199982
+      }
+    },
+    "leaveOneGroupOut": [
+      0.59375,
+      0.71875
+    ]
+  },
+  "different": {
+    "recipes": 11,
+    "groups": 75,
+    "comparisons": 80,
+    "sameSequence": 0,
+    "actions": 963,
+    "eligible": 883,
+    "pairs": 4844,
+    "counts": {
+      "guarded": {
+        "robust": 39,
+        "reversed": 20,
+        "uncertain": 21,
+        "abstain": 0,
+        "nominal": 49
+      },
+      "greatest": {
+        "robust": 40,
+        "reversed": 18,
+        "uncertain": 22,
+        "abstain": 0,
+        "nominal": 52
+      },
+      "uniform": {
+        "robust": 33.08497817971502,
+        "reversed": 24.194648626227572,
+        "uncertain": 22.720373194057405,
+        "abstain": 0,
+        "nominal": 45.50603577708841
+      },
+      "raw": {
+        "robust": 39,
+        "reversed": 30,
+        "uncertain": 11,
+        "abstain": 0,
+        "nominal": 44
+      }
+    },
+    "context": {
+      "sameOrder": 66,
+      "samePast": 10
+    },
+    "groupMeans": {
+      "guarded": {
+        "robust": 0.49333333333333335,
+        "reversed": 0.25333333333333335,
+        "uncertain": 0.25333333333333335,
+        "abstain": 0,
+        "nominal": 0.6133333333333333
+      },
+      "greatest": {
+        "robust": 0.5066666666666667,
+        "reversed": 0.23333333333333334,
+        "uncertain": 0.26,
+        "abstain": 0,
+        "nominal": 0.6533333333333333
+      },
+      "uniform": {
+        "robust": 0.4211330423962003,
+        "reversed": 0.3081508705719232,
+        "uncertain": 0.2707160870318765,
+        "abstain": 0,
+        "nominal": 0.5680434399908084
+      },
+      "raw": {
+        "robust": 0.49333333333333335,
+        "reversed": 0.38,
+        "uncertain": 0.12666666666666668,
+        "abstain": 0,
+        "nominal": 0.5466666666666666
+      },
+      "forecast": {
+        "own": 0.4657610304423873,
+        "local": 0.55419083448636,
+        "ratio": 0.6585433617812863,
+        "midpoint": 0.4331651123179595
+      }
+    },
+    "leaveOneGroupOut": [
+      0.4864864864864865,
+      0.5
+    ]
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "scope": "Different four-kitchen groupings of existing annotated times. No learner trials. Uses destination order for retrospective screens.",
+  "digests": {
+    "research/history.py": "b6d05fac607c0f3fe1878152ee523cae970c30430b66cc1f9f0530117a760680",
+    "research/HISTORY.md": "3a6c7574a177407b51f6583727bbfaf098416ffc6475112fb7e0fb93789021cd",
+    "research/crossover.py": "d89ee67b73f29467d394c6cc74d66a8e954f904f157b933e80717b998dd7c81e",
+    "reports/crossover.json": "e12b6cf0a1f68e4716bcfeb9b946ce9885196e0f09484141ac7613a87b86f5f6",
+    "reports/crossover-check.json": "d05d01425e07d2f26db716356a12fa06cff1ff799ed4f6370ed255199c0a2679"
+  },
+  "overlap": {
+    "previousRecordings": 73,
+    "recordings": 76,
+    "sharedRecordings": 57
+  },
+  "all": {
+    "comparisons": 288,
+    "groups": 72,
+    "recipes": 12,
+    "stepListMismatch": 0,
+    "methods": {
+      "unrestricted": {
+        "offered": 288,
+        "decisionsChanged": 0,
+        "selected": {
+          "robust": 128,
+          "reversed": 79,
+          "uncertain": 81
+        },
+        "unrestrictedHere": {
+          "robust": 128,
+          "reversed": 79,
+          "uncertain": 81
+        },
+        "coverage": 1.0,
+        "weighted": {
+          "robust": 0.4444444444444444,
+          "reversed": 0.2743055555555555,
+          "uncertain": 0.28125
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.4444444444444444,
+          "reversed": 0.2743055555555555,
+          "uncertain": 0.28125
+        },
+        "winYield": 0.4444444444444444,
+        "reversalDifference": 0.0
+      },
+      "source": {
+        "offered": 256,
+        "decisionsChanged": 227,
+        "selected": {
+          "robust": 118,
+          "reversed": 60,
+          "uncertain": 78
+        },
+        "unrestrictedHere": {
+          "robust": 115,
+          "reversed": 71,
+          "uncertain": 70
+        },
+        "coverage": 0.8888888888888888,
+        "weighted": {
+          "robust": 0.4609375,
+          "reversed": 0.234375,
+          "uncertain": 0.3046875
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.44921875,
+          "reversed": 0.27734375,
+          "uncertain": 0.2734375
+        },
+        "winYield": 0.4097222222222222,
+        "reversalDifference": -0.04296875
+      },
+      "order": {
+        "offered": 288,
+        "decisionsChanged": 38,
+        "selected": {
+          "robust": 127,
+          "reversed": 76,
+          "uncertain": 85
+        },
+        "unrestrictedHere": {
+          "robust": 128,
+          "reversed": 79,
+          "uncertain": 81
+        },
+        "coverage": 1.0,
+        "weighted": {
+          "robust": 0.4409722222222222,
+          "reversed": 0.2638888888888889,
+          "uncertain": 0.2951388888888889
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.4444444444444444,
+          "reversed": 0.2743055555555555,
+          "uncertain": 0.28125
+        },
+        "winYield": 0.4409722222222222,
+        "reversalDifference": -0.01041666666666663
+      },
+      "position": {
+        "offered": 234,
+        "decisionsChanged": 215,
+        "selected": {
+          "robust": 88,
+          "reversed": 46,
+          "uncertain": 100
+        },
+        "unrestrictedHere": {
+          "robust": 108,
+          "reversed": 65,
+          "uncertain": 61
+        },
+        "coverage": 0.8125,
+        "weighted": {
+          "robust": 0.376068376068376,
+          "reversed": 0.19658119658119658,
+          "uncertain": 0.42735042735042733
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.46153846153846156,
+          "reversed": 0.27777777777777773,
+          "uncertain": 0.2606837606837607
+        },
+        "winYield": 0.3055555555555555,
+        "reversalDifference": -0.08119658119658116
+      },
+      "history": {
+        "offered": 234,
+        "decisionsChanged": 215,
+        "selected": {
+          "robust": 88,
+          "reversed": 44,
+          "uncertain": 102
+        },
+        "unrestrictedHere": {
+          "robust": 108,
+          "reversed": 65,
+          "uncertain": 61
+        },
+        "coverage": 0.8125,
+        "weighted": {
+          "robust": 0.376068376068376,
+          "reversed": 0.188034188034188,
+          "uncertain": 0.43589743589743585
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.46153846153846156,
+          "reversed": 0.27777777777777773,
+          "uncertain": 0.2606837606837607
+        },
+        "winYield": 0.3055555555555555,
+        "reversalDifference": -0.08974358974358973
+      }
+    }
+  },
+  "otherRecipes": {
+    "comparisons": 32,
+    "groups": 8,
+    "recipes": 3,
+    "stepListMismatch": 0,
+    "methods": {
+      "unrestricted": {
+        "offered": 32,
+        "decisionsChanged": 0,
+        "selected": {
+          "robust": 13,
+          "reversed": 12,
+          "uncertain": 7
+        },
+        "unrestrictedHere": {
+          "robust": 13,
+          "reversed": 12,
+          "uncertain": 7
+        },
+        "coverage": 1.0,
+        "weighted": {
+          "robust": 0.40625,
+          "reversed": 0.375,
+          "uncertain": 0.21875
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.40625,
+          "reversed": 0.375,
+          "uncertain": 0.21875
+        },
+        "winYield": 0.40625,
+        "reversalDifference": 0.0
+      },
+      "source": {
+        "offered": 31,
+        "decisionsChanged": 25,
+        "selected": {
+          "robust": 13,
+          "reversed": 13,
+          "uncertain": 5
+        },
+        "unrestrictedHere": {
+          "robust": 12,
+          "reversed": 12,
+          "uncertain": 7
+        },
+        "coverage": 0.96875,
+        "weighted": {
+          "robust": 0.41935483870967744,
+          "reversed": 0.41935483870967744,
+          "uncertain": 0.16129032258064516
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.3870967741935484,
+          "reversed": 0.3870967741935484,
+          "uncertain": 0.22580645161290322
+        },
+        "winYield": 0.40625,
+        "reversalDifference": 0.03225806451612906
+      },
+      "order": {
+        "offered": 32,
+        "decisionsChanged": 3,
+        "selected": {
+          "robust": 13,
+          "reversed": 13,
+          "uncertain": 6
+        },
+        "unrestrictedHere": {
+          "robust": 13,
+          "reversed": 12,
+          "uncertain": 7
+        },
+        "coverage": 1.0,
+        "weighted": {
+          "robust": 0.40625,
+          "reversed": 0.40625,
+          "uncertain": 0.1875
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.40625,
+          "reversed": 0.375,
+          "uncertain": 0.21875
+        },
+        "winYield": 0.40625,
+        "reversalDifference": 0.03125
+      },
+      "position": {
+        "offered": 31,
+        "decisionsChanged": 29,
+        "selected": {
+          "robust": 14,
+          "reversed": 9,
+          "uncertain": 8
+        },
+        "unrestrictedHere": {
+          "robust": 12,
+          "reversed": 12,
+          "uncertain": 7
+        },
+        "coverage": 0.96875,
+        "weighted": {
+          "robust": 0.45161290322580644,
+          "reversed": 0.2903225806451613,
+          "uncertain": 0.25806451612903225
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.3870967741935484,
+          "reversed": 0.3870967741935484,
+          "uncertain": 0.22580645161290322
+        },
+        "winYield": 0.4375,
+        "reversalDifference": -0.09677419354838707
+      },
+      "history": {
+        "offered": 31,
+        "decisionsChanged": 29,
+        "selected": {
+          "robust": 14,
+          "reversed": 9,
+          "uncertain": 8
+        },
+        "unrestrictedHere": {
+          "robust": 12,
+          "reversed": 12,
+          "uncertain": 7
+        },
+        "coverage": 0.96875,
+        "weighted": {
+          "robust": 0.45161290322580644,
+          "reversed": 0.2903225806451613,
+          "uncertain": 0.25806451612903225
+        },
+        "weightedUnrestrictedHere": {
+          "robust": 0.3870967741935484,
+          "reversed": 0.3870967741935484,
+          "uncertain": 0.22580645161290322
+        },
+        "winYield": 0.4375,
+        "reversalDifference": -0.09677419354838707
+      }
+    }
+  }
+}

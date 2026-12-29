@@ -38,6 +38,12 @@ At **Find the change**, move to the decision and choose **Ask with pictures**. C
 
 A picture labeled “Unasked” has no answer from the maker. When the evidence is ambiguous, choose “I’m not sure.” A repeated cue may need a shorter passage. A picture can leave out the scrape of the spoon or the resistance in the hand.
 
+### Before copying the timing
+
+Play two recordings of the same recipe. Pick one difference, such as a longer pause before the last stir. Check what had happened by that point in each take. Was the sauce already diluted? Was the spoonful you are watching the first one after a rest?
+
+Ask, “If it had already loosened, would you still have waited?” Keep the maker’s answer with the sign they actually noticed. If the order matters, choose **It depends** and describe the sequence under **What decides it instead?** Or put it in the cue itself. Try the change on a small portion. [What happened when the same cooks changed kitchens](../research/RESULTS.md#same-pair-of-cooks-new-kitchen) explains why a repeat of the timing alone is weak evidence.
+
 ## Try a different kitchen
 
 **Yogurt sauce.** Start with a spoonful the maker actually accepts. Use a level 5 mL teaspoon, a clean flat dark plate and a ruler. Release it without smearing. At 20 seconds measure across the center in two perpendicular directions. Add another sample only if the maker can judge it. A request for a nearby width is a question, never a new target.

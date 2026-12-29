@@ -63,6 +63,41 @@ The planned absolute log-ratio comparison gives the same ordering. In the same-t
 
 A second check used [CaptainCook4D](https://arxiv.org/abs/2312.14556) and its [pinned annotations](https://github.com/CaptainCook4D/annotations/tree/a8a920a3293c4db27099a20ddbe3a3a9be1283e3). From 384 recordings and 5,700 step rows we removed every recording with a flagged step, repeated instances and invalid durations. Of 2,384 retained rows, 2,383 had a match from another cook in another kitchen. Copying one matching step time gave **41.2% median absolute relative error** over 10,790 directed pairs across 24 recipes. The median of other cooks gave 33.9% over targets. These weightings differ. Errors use target duration as the denominator. Neither calculation measures quality. [Timing result](../reports/timing.json)
 
+## Same pair of cooks, new kitchen
+
+A difference in timing may suggest where to look for a decision. Can a difference between two people's films survive a change of kitchen? The [first comparison plan](CROSSOVER.md) uses real annotated intervals from CaptainCook4D. The [authors](https://arxiv.org/html/2312.14556v1) gave people step sequences on a tablet. We used all 164 [normal recordings](https://github.com/CaptainCook4D/annotations/blob/a8a920a3293c4db27099a20ddbe3a3a9be1283e3/data_splits/recordings_data_split_normal.json). The set equals the takes with no flagged step in the pinned tables. Forty-seven combinations of cook and recipe recurred in multiple environments.
+
+The tightest comparison needs two people to cook the same recipe in a shared kitchen, then both to cook it again in another shared kitchen. The two locations are interchangeable as starting points. This gave 22 directed comparisons in nine groups of the same recipe, pair of people and pair of kitchens, across just four recipes. The step IDs and descriptions matched in each comparison. **None of the 22 had identical full step order across all four takes.** The data do not document repeated expert results from identical written instructions.
+
+Consider two steps, such as folding and stirring. Measure how long one took relative to the other. Compare that ratio between the cooks. A person doing everything twice as slowly leaves this comparison unchanged. Use the two source takes to choose the difference hardest to erase by shifting each step boundary up to a second. Exclude explicitly timed actions from the choice. In the destination measure the direction again, allowing the same shifts. Equal weight per group is important because some conditions have more recordings.
+
+| Source selection | Clear repeats, out of 22 | Clear reversals | Uncertain | Mean repeat rate across groups |
+| --- | ---: | ---: | ---: | ---: |
+| Largest lower bound on the ratio | 14 | 2 | 6 | 63.9% |
+| Largest observed ratio | 14 | 4 | 4 | 61.1% |
+| Uniform pair, exact expectation | 9.68 | 4.83 | 7.49 | 45.3% |
+| Largest difference on one action | 13 | 4 | 5 | 58.3% |
+
+Leaving out any one group put the first rate between 59.4% and 71.9%. This is sensitivity to a small sample, not a population interval. In a further 80 comparisons the cooks moved from a shared kitchen to **different** destination kitchens. There the selected ratio's direction clearly held 39 times and reversed 20 times. The simpler largest-ratio choice did slightly better, holding 40 times and reversing 18.
+
+We also tried predicting durations. Lower mean absolute log error is better. In the paired kitchens copying a person's own earlier time gave 0.459, using their peer's destination time gave 0.532, adjusting by the peer's timing change gave 0.620, and the geometric mean of the first two times gave 0.406. With separate destination kitchens the figures were 0.466, 0.554, 0.659 and 0.433. The latter three estimates need another recording in a destination setting. [Totals](../reports/crossover.json) · [Independent calculation from the alternate annotation file](../reports/crossover-check.json)
+
+### What happened before the decision?
+
+After scoring those 102 comparisons, we noticed that all 22 clear reversals occurred among the 84 cases in which different sets of steps had preceded the two selected actions. This suggested checking the history of the ingredients. The [next plan](HISTORY.md) tested that suggestion on four different kitchens per comparison. The data comprise 72 unordered sets of four recordings and four possible choices of starting pair in each, across 12 recipes. These groupings are different, but **57 of 76 recordings also appeared in the previous analysis**. This is a stress test on reused material.
+
+| Screen applied before selecting actions | Comparisons retained / 288 | Clear repeats | Clear reversals | Unclear | Reversals without this screen in those same cases |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| No order restriction | 288 | 128 | 79 | 81 | 79 |
+| Same preceding work in the two source films | 256 | 118 | 60 | 78 | 71 |
+| Same relative order in all four | 288 | 127 | 76 | 85 | 79 |
+| Same positions in all four | 234 | 88 | 46 | 100 | 65 |
+| Same preceding work in all four | 234 | 88 | 44 | 102 | 65 |
+
+On the 234 cases with matching history available, using that constraint reduced the reversal rate by **9.0 percentage points**, from 65/234 to 44/234. But it also reduced clear repeats from 108 to 88. Counting the other 54 cases as abstentions, the yield of clear repeats fell from 44.4% to 30.6% of 288. Checking position alone gave nearly the same results. On three recipes absent from the previous comparison, matching history and matching position both retained 31 of 32, with 14 clear repeats and 9 reversals. The history rule restricted only to the source films gave 13 reversals on 31, compared with 12 on those same cases without the rule. The stricter screens see destination order. They do not see its durations.
+
+**Practical consequence.** Use a contrast to ask what changed before the move. A clock difference alone gives little reason to prescribe timing. Shared histories cannot rule out a different ingredient, tool, physical state or judgment. The analysis did not measure expertise, quality, imitation or retention. [All counts and denominators](../reports/history.json) · [Second enumeration of all four-room sets](check-history.py) · [Reproduce](REPRODUCE.md#same-cooks-in-another-kitchen)
+
 ## Hearing the rise
 
 [The Sound of Water](https://arxiv.org/abs/2411.11222) motivates an acoustic cue. In a straight-sided open vessel a resonant pitch can rise as the air column shortens. BY FEEL follows a rising frequency path offline. It converts inverse frequency into progress over the tracked interval, mixes it with a clock according to track coverage and reversals, and declines unclear stretches. It needs the completed recording. It cannot announce when to stop in real time or tell how full a vessel is.

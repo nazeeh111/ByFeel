@@ -88,6 +88,20 @@ node research/capacity.mjs
 
 The inputs include real kitchen footage, 77 public motion text tables, two published MATLAB timing tables, eight color photographs and one container CSV. The Python readers check the expected bytes or the source revision's Git blob IDs. The MATLAB and R readers accept the pinned layouts. They do not invoke downloaded research code or load a Python pickle. The source [mixing example](../examples/README.md) is already packaged. Pass a new output name if regenerating media. Encoders can vary across platforms.
 
+## Same cooks in another kitchen
+
+From the project directory with Python 3.11+, Node 22+ and curl, run the following. This comparison needs only four public annotation files. The scripts read existing copies or fetch the pinned inputs and verify their hashes. They never request video or execute downloaded code.
+
+```sh
+python3 -B tests/crossover_checks.py
+python3 -B research/crossover.py
+node research/check-crossover.mjs
+python3 -B research/history.py
+python3 -B research/check-history.py
+```
+
+The [first implementation](crossover.py) compares durations as fractions using the CSV file and checks the official normal split. The [second](check-crossover.mjs) uses the [companion JSON](https://github.com/CaptainCook4D/annotations/blob/a8a920a3293c4db27099a20ddbe3a3a9be1283e3/annotation_json/step_annotations.json) and enumerates the corners of the duration error intervals. These implementations share the underlying observations. They are not two independent data collections. The [history check](check-history.py) enumerates unordered groups of four, tests each possible starting pair and recomputes all five methods with log ratios. Expect 72 groups and 288 directed comparisons. The five small tests include invariance to changing the unseen destination times while preserving step order.
+
 ## Sensory panel
 
 ```sh
