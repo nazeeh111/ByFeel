@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto'
 import {lessonFromFile} from '../app/pass.mjs'
 import {checkedReel} from '../app/film.mjs'
 import {openTransfer} from '../app/book.mjs'
+import {paperModel} from '../paper/folds.mjs'
 import {kitchenCard} from '../app/card.mjs'
 import {callFrames,nextCall,compareCalls} from '../app/calls.mjs'
 
@@ -23,7 +24,7 @@ const plain=read('dist/BY FEEL.html')
 const compiled=html=>html.match(/<script>([\s\S]*?)<\/script>/)?.[1]
 const script=compiled(plain)
 const sourceHash=hash(script,'base64')
-const approvedFiles=['BY FEEL','Your moment','One spoon','Just right','Folding the corn','Mira’s dip','Two rhythms','One pour','Two kitchens','Toast','Corn kitchen card']
+const approvedFiles=['BY FEEL','Your moment','One spoon','Just right','Two passes','Folding the corn','Mira’s dip','Two rhythms','One pour','One fold','Two kitchens','Toast','Corn kitchen card']
 assert.deepEqual(sorted(readdirSync('dist').filter(s=>s.endsWith('.html'))),sorted(approvedFiles.map(x=>x+'.html')))
 const policy=html=>html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)">/)?.[1]?.replaceAll('&#39;',"'")
 const checkPolicy=(html,local=false)=>{
@@ -50,6 +51,8 @@ const fixture=JSON.parse(inert(plain,'kitchenExample'))
 assert.deepEqual(checkedReel(fixture.reel),JSON.parse(read('examples/mix.byfeelclip')))
 assert.equal(fixture.reel.images.length,40)
 assert.equal(fixture.lesson,corn)
+assert.deepEqual(fixture.passes,JSON.parse(read('examples/passes.json')))
+assert.equal(new Set(fixture.passes).size,4)
 assert.ok(!fixture.reel.pcm16)
 for(const name of approvedFiles){
   const html=read('dist/'+name+'.html')
@@ -62,8 +65,12 @@ for(const name of approvedFiles){
   }
   checkPolicy(html)
   assert.ok(!html.includes('data:video/'))
-  const example=['BY FEEL','One pour','Two kitchens','Your moment'].includes(name)
+  const example=['BY FEEL','One pour','One fold','Two kitchens','Your moment'].includes(name)
   assert.equal(!!inert(html,'kitchenExample'),example)
+  const extra=inert(html,'laterScoop')
+  if(name==='Two passes')assert.deepEqual(JSON.parse(extra),[35,36,25,26].map(i=>fixture.reel.images[i]))
+  else assert.equal(extra,null)
+  assert.equal(html.includes('<span hidden id="startFold"></span>'),name==='One fold')
   if(example)continue
   const l=lessonFromFile(html)
   assert.ok(l.example)
@@ -76,10 +83,15 @@ for(const name of approvedFiles){
     assert.equal(compareCalls(12,...r.calls.sets.map(s=>s.answers)).focus.i,8)
   }
   if(name==='Mira’s dip')assert.ok(l.moments.some(m=>m.moves?.length))
+  if(name==='Two passes'){
+    const a=l.moments[0].approach
+    assert.equal(a.rule,'direction')
+    assert.deepEqual(a.passes.flatMap(p=>p.images),fixture.passes)
+  }
   if(name==='Two rhythms')assert.ok(l.twoWays&&l.moments.every(m=>m.moves?.length===3))
   if(name==='Toast')assert.ok(l.moments[0].shade)
 }
-ok('Portable app, nine interactive entry points or lessons, script-free card, embedded licenses and resource policy')
+ok('Portable app, eleven interactive entry points or lessons, script-free card, embedded licenses and resource policy')
 
 const digestGroup=(set,prefix=true)=>{
   for(const [k,h] of Object.entries(set)){
@@ -98,6 +110,174 @@ for(const name of ['WATER','LINES']){
   assert.ok(pinned.length>=2)
   for(const [,h,p]of pinned)assert.equal(digest(p),h,'Recorded development choice '+p)
 }
+// Check both the observations the camera rule depends on and its refusals.
+// Replaying the integer implementation is optional on systems without C++17.
+for(const name of ['views','grip','grip-color','objects','next-objects','boards','board-audit'])
+  digestGroup(report(name).sha256,false)
+const boards=report('boards'),audit=report('board-audit')
+const boardRows=Object.values(boards.photos)
+assert.equal(boardRows.length,26)
+assert.deepEqual(sorted(Object.keys(boards.photos)),sorted(Object.keys(audit.rows)))
+for(const [photo,{between,same}] of Object.entries(boards.photos)){
+  const {right,wrong,open}=between.parallel
+  assert.deepEqual(audit.rows[photo],[right,wrong,open,same.parallel.wrong,same.n])
+}
+for(const [name,group] of Object.entries(boards.totals)){
+  assert.equal(group.n,sum(boardRows.map(r=>r[name].n)))
+  for(const [key,counts] of Object.entries(group)){
+    if(key==='n')continue
+    for(const field of ['right','wrong','open']){
+      assert.equal(counts[field],sum(boardRows.map(r=>r[name][key][field])))
+      if(name==='same')assert.equal(counts.right,0)
+    }
+    assert.equal(counts.right+counts.wrong+counts.open,group.n)
+  }
+}
+const {between,same}=boards.totals
+assert.deepEqual([between.n,between.parallel.right,between.parallel.wrong,between.parallel.open],[64584,64184,0,400])
+assert.deepEqual([same.n,same.parallel.wrong,same.ratio.wrong,same.edge.wrong],[12948,0,12946,937])
+const views=report('views')
+for(const [key,count,calls] of [['HH',840,319],['HR',210,90]]){
+  const panel=views.panels[key],tasks=Object.values(panel.tasks)
+  const {shared}=panel.summary.fifth.policies
+  assert.equal(sum(tasks.map(t=>t.segments)),panel.raw)
+  assert.equal(sum(tasks.map(t=>t.eligible)),count)
+  assert.equal(panel.count,count)
+  assert.equal(sum(tasks.map(t=>t.sharedCalls)),calls)
+  assert.equal(sum(tasks.map(t=>t.sharedWrong)),shared.wrong)
+  assert.deepEqual([shared.correct,shared.wrong],[calls,0])
+  for(const {projected,policies} of Object.values(panel.summary)){
+    assert.equal(projected,count*views.settings.projections)
+    for(const stats of Object.values(policies))assert.equal(sum(Object.values(stats)),projected)
+  }
+}
+for(const [key,returned,verified,complete] of [['grip',2,2,0],['grip-color',8,7,6]]){
+  const tasks=Object.values(report(key).tasks)
+  const counts=['opportunities','returned','verified','endToEnd'].map(k=>sum(tasks.map(t=>t[k])))
+  assert.deepEqual(counts,[7,returned,verified,complete])
+}
+const moves=report('next-objects'),baseline=report('objects').tasks
+for(const [task,row] of Object.entries(moves.original)){
+  const start=baseline[task]
+  assert.equal(row.eligible,start.eligible)
+  assert.equal(row.first.offered,start.rows.earlier.suggested)
+  assert.equal(row.first.joint9,start.rows.earlier.joint9)
+}
+for(const [group,eligible,previous,offered,hits] of [['original',35,9,27,23],['additional',19,5,9,5]]){
+  const cases=Object.values(moves[group])
+  for(const {eligible,queries,first,expanded,correction} of cases){
+    assert.equal(eligible,queries.length)
+    assert.equal(first.joint9,queries.filter(q=>q.earlier).length)
+    assert.equal(expanded.joint9,queries.filter(q=>q.updated).length)
+    assert.equal(expanded.offered,queries.filter(q=>q.source!=='ask').length)
+    assert.equal(correction.oneOfThree,queries.filter(q=>q.options).length)
+    assert.ok(correction.earliest<=correction.oneOfThree)
+    assert.ok(queries.every(q=>!q.earlier||q.updated))
+  }
+  assert.equal(sum(cases.map(t=>t.eligible)),eligible)
+  assert.equal(sum(cases.map(t=>t.first.joint9)),previous)
+  assert.equal(sum(cases.map(t=>t.expanded.offered)),offered)
+  assert.equal(sum(cases.map(t=>t.expanded.joint9)),hits)
+}
+for(const [key,count] of [['earliest',11],['oneOfThree',16]])
+  assert.equal(sum(Object.values(moves.additional).map(t=>t.correction[key])),count)
+ok('Per-view board audit, angle checks, independent grayscale run and follow-up object results')
+const locations=report('placement'),exact=report('placement-audit')
+digestGroup(locations.sha256,false)
+digestGroup(exact.sha256,false)
+const entries=Object.entries(locations.photos)
+assert.equal(entries.length,31)
+assert.equal(exact.rows,3416)
+assert.equal(exact.computed,exact.rows)
+for(const [name,fresh,n] of [['development',false,1456],['newViews',true,1960]]){
+  const g=locations[name]
+  const photos=entries.filter(([key])=>key.startsWith('data')===fresh).map(([,v])=>v)
+  assert.equal(photos.length,fresh?5:26)
+  assert.equal(sum(photos.map(v=>v.n)),n)
+  assert.equal(g.n,n)
+  for(const k of ['center','ratio','midpoint']){
+    close(sum(photos.map(v=>v[k].mean*v.n))/n,g[k].mean)
+    close(Math.max(...photos.map(v=>v[k].max)),g[k].max)
+  }
+  for(const k of fresh?['box','corner','pointAgain','chosen']:['box']){
+    for(const f of ['usable','computed','missed','outside'])assert.equal(sum(photos.map(v=>v[k][f])),g[k][f])
+    close(sum(photos.map(v=>v[k].width*v[k].computed))/g[k].computed,g[k].width)
+    close(sum(photos.map(v=>v[k].usedWidth*v[k].usable))/g[k].usable,g[k].usedWidth)
+  }
+  const controlled=locations[fresh?'sameNew':'sameDevelopment']
+  const total=n*(photos.length-1)
+  for(const counts of Object.values(controlled.scores))assert.equal(sum(Object.values(counts)),total)
+  assert.equal(controlled.draw.offered+controlled.draw.open,total)
+  assert.ok(controlled.draw.withinThree<=controlled.draw.offered)
+  close(controlled.draw.meanPx/288,controlled.draw.meanFraction)
+  assert.equal(controlled.scores.guard.wrong,exact.falseEqual[Number(fresh)])
+}
+assert.deepEqual([locations.development.box.usable,locations.newViews.box.usable],[1099,1960])
+assert.deepEqual([locations.sameNew.draw.withinThree,locations.sameDevelopment.scores.fivePoints.wrong],[7840,76])
+assert.deepEqual(exact.falseEqual,[0,0])
+for(const [k,comp] of Object.entries(locations.between)){
+  const n=sum(Object.values(exact.between[k]))
+  assert.deepEqual(comp.guard,exact.between[k])
+  for(const stats of Object.values(comp))assert.equal(sum(Object.values(stats)),n)
+}
+const {guard,fivePoints}=locations.between.all
+assert.deepEqual([guard.right,guard.wrong,guard.open,fivePoints.right,fivePoints.wrong],[811596,0,615284,1269300,0])
+for(const q of Object.values(locations.questions)){
+  assert.equal(q.used,locations.development.box.usable+locations.newViews.box.usable)
+  assert.equal(q.answers,q.used*99)
+  assert.equal(q.covered+q.ambiguous+q.uncovered,q.answers)
+  assert.equal(q.wrong,0)
+  assert.equal(q.used,sum(Object.values(q.scales)))
+}
+assert.deepEqual([locations.questions.planned.separated,locations.questions.double.separated],[2041,1549])
+const camera=report('line-camera')
+assert.equal(camera.sha256,hash(plain))
+for(const [name,h]of Object.entries(camera.inputs)){
+  assert.ok(['left02.jpg','right04.jpg'].includes(name))
+  const path='work/boards/'+name
+  if(existsSync(path))assert.equal(digest(path),h)
+}
+for(const w of [320,390,1024]){
+  const {screens,linedepth:m,placeruler,linetry}=camera.runs[w]
+  assert.equal(screens.length,22)
+  assert.ok(['linephoto','placeruler','linetry','linecompare','lineexact','pairpaper','pairreads','pairpaperend'].every(s=>screens.includes(s)))
+  assert.ok(m.low<=4000&&m.high>=4000&&m.rule==='start'&&m.answer===20)
+  assert.equal(+linetry.guide,Math.round(m.mark*2/300))
+  assert.equal(+placeruler.ruler,Number((m.mark*20/25400).toFixed(1)))
+}
+ok('Placement ranges, corrections, size questions and photographic browser trials')
+const folds=report('fold-replay'),foldAudit=report('fold-audit'),forms=report('print')
+for(const r of [folds,foldAudit,forms])digestGroup(r.sha256,false)
+const foldTotals=folds.all
+for(const rows of [folds.sources,folds.contrasts]){
+  for(const [key,value] of Object.entries(foldTotals))
+    assert.equal(sum(Object.values(rows).map(r=>r[key])),value)
+}
+assert.equal(foldTotals.pairs,3*exact.rows)
+assert.equal(foldTotals.invalid,3*folds.byInput.invalid)
+assert.equal(foldTotals.eligible+foldTotals.uncertain+foldTotals.invalid,foldTotals.pairs)
+assert.equal(folds.byInput.unique+folds.byInput.none+folds.byInput.ambiguous+folds.byInput.wrong,3*folds.byInput.usable)
+assert.deepEqual([foldTotals.pairs,foldTotals.eligible,foldTotals.fixed,folds.bestFixed.count,foldTotals.offered],
+                 [10248,8236,3373,6540,7451])
+assert.deepEqual(folds.bestFixed.first,[33,80])
+assert.equal(foldTotals.ideal,foldTotals.offered)
+assert.equal(sum(Object.values(folds.first)),foldTotals.offered)
+assert.equal(sum(Object.values(folds.second)),foldTotals.offered)
+assert.equal(foldTotals.wrongChecks,4*foldTotals.offered)
+assert.equal(foldTotals.duplicateChecks,2*foldTotals.offered)
+assert.deepEqual([foldTotals.wrongPass,foldTotals.duplicatePass,foldTotals.swappedPass],[0,0,0])
+assert.deepEqual([foldAudit.plans,foldAudit.integerComparisons],[foldTotals.offered,35071062])
+const handout=paperModel()
+assert.deepEqual(handout.plan.map(p=>p.n),[130,220])
+const totalsPerMaker=handout.tables.map(rows=>sum(rows.map(([,lo,hi])=>hi-lo+1)))
+assert.deepEqual(totalsPerMaker,[40,84])
+for(const name of ['A4','Letter']){
+  const m=forms.files[name]
+  assert.equal(m.sha256,digest('paper/Paper-folds-'+name+'.pdf'))
+  assert.deepEqual([m.verifiedTicks,m.pages,m.rulerPairsChecked],[704,4,56502])
+  assert.deepEqual(m.compatiblePerMaker,totalsPerMaker)
+}
+ok('Four-mark tests, incompatible continuations and two fixed-size paper keys')
 const crossover=report('crossover'),replication=report('crossover-check'),background=report('history')
 digestGroup(crossover.digests,false)
 digestGroup(background.digests,false)
@@ -287,6 +467,11 @@ assert.equal(inventory.version,JSON.parse(read('package.json')).version)
 assert.equal(firstUse.manifest,digest('reports/release.json'))
 assert.deepEqual(sorted(firstUse.pages.map(x=>x.file)),sorted(approvedFiles.map(f=>f+'.html')))
 assert.ok(firstUse.pages.every(p=>p.steps.length>0))
+for(const [name,steps] of [
+  ['BY FEEL.html',['replyboth','boardstart','boardview','boardside','foldreveal','foldspecial']],
+  ['One fold.html',['guidefold','guidehands']],
+  ['Two passes.html',['backbeat','passanswer','mirrored','mirrortest','mirrorback']]
+])assert.ok(steps.every(s=>firstUse.pages.find(p=>p.file===name).steps.includes(s)))
 for(const file of approvedFiles){
   const name=file+'.html'
   assert.equal(inventory.sha256[name],digest('dist/'+name),'Release changed '+name)
@@ -294,12 +479,16 @@ for(const file of approvedFiles){
 assert.equal(inventory.sha256['Start here.txt'],digest('docs/START.txt'))
 assert.equal(inventory.sha256['BY FEEL.html'],hash(plain))
 ok('First-use examples and approved standalone checksums')
+assert.equal(Object.keys(inventory.sha256).length,21)
+for(const name of ['A4','Letter'])assert.equal(inventory.sha256['Paper-folds-'+name+'.pdf'],forms.files[name].sha256)
 const dom=report('dom')
 assert.equal(dom.sha256,hash(plain),'Repeat tests/dom.mjs with the current build')
 assert.ok(dom.checks.length>=15)
 const engine=report('engine')
 assert.equal(engine.sha256,hash(plain),'Repeat tests/views.mjs with the current build')
 const names=read('tests/engine.m').match(/SCREENS"\] \?: @"([^"]+)"/)[1].split(',')
+for(const s of ['ownmark','pairproof','pairredact','freshblind','freshrevise','freshexception','boardview','edgecheck','edgedone','foldreveal','foldspecial','lineshare','linewithout','foldtest','foldfour','foldchange','foldcopy'])
+  assert.ok(names.includes(s))
 for(const w of [320,390,768,1024,1440]){
   const states=engine.runs[w]
   assert.deepEqual(states.map(v=>v.screen),names)
@@ -316,9 +505,11 @@ for(const c of media.cases){
   assert.ok(c.checks[1].result.picks&&c.checks[1].result.duration)
 }
 assert.equal(media.cases[1].checks.at(-1).name,'fastclean')
-for(const name of ['trytiming','tryresume','tryinside','midpoint','quarter','tryback'])assert.ok(media.cases[1].checks.some(t=>t.name===name))
+for(const name of ['phonebegin','phonedots','phoneproof','trytiming','tryresume','tryinside','midpoint','quarter','tryback'])assert.ok(media.cases[1].checks.some(t=>t.name===name))
 assert.equal(media.cases[2].checks.at(-1).name,'glassdone')
 assert.ok(media.cases[2].checks.some(t=>t.name==='markfirst'))
+assert.ok(media.cases[2].checks.some(t=>t.name==='soundcheck'))
+assert.match(media.cases[2].checks[1].result.scan,/Picture and sound/)
 if(existsSync('BY FEEL.html')){
   assert.equal(media.sha256,digest('BY FEEL.html'),'Repeat tests/movies.mjs with the current local installation')
   checkPolicy(read('BY FEEL.html'),true)

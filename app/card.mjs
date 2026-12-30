@@ -1,10 +1,12 @@
 import {cueNames,responseNames,judgmentNames,openTransfer,sampleMethod} from './book.mjs'
+import {placeRecord} from './place-view.mjs'
 import {esc,stamp,frames,caution} from './ui.mjs'
 import {situation} from './rules.mjs'
 import {audible} from './ear.mjs'
 import {showPalette} from './color.mjs'
 import {strokeView,surface} from './trace.mjs'
 import {twoGlasses,glassSummary,ruleText,checkWording} from './glass-view.mjs'
+import {passRecord,passStyle} from './pass-view.mjs'
 import {clipCredit} from './example.mjs'
 import {detailSummary} from './two-ways.mjs'
 import {callCss,callRecord} from './decision.mjs'
@@ -53,14 +55,16 @@ function illustratedRule(d){
     <p class="sub">The gold band marks the starting liquid. The changed glasses are imagined. Check your own glass with cool water.</p>
   </div>`
 }
-function cardMoment(m,i){
+function cardMoment(m,i,illustration=false){
   const row=(term,s)=>s?`<dt>${term}</dt><dd>${esc(s)}</dd>`:''
   return `<article>
     <div class="line"><h2>${i+1} · ${cueNames[m.sense]}</h2>${m.at===null?'':`<small>${stamp(m.at)} in the recording</small>`}</div>
     ${frames(m)}
-    ${m.sense==='show'&&!m.stills.length&&!m.replay?'<p class="sub">The pictures were left out. Ask the maker to show you the change.</p>':''}
+    ${m.sense==='show'&&!m.stills.length&&!m.replay&&!m.approach?'<p class="sub">The pictures were left out. Ask the maker to show you the change.</p>':''}
     ${m.replay?`<div class="tiles">${m.replay.images.map((src,j)=>`<figure class="${j===m.replay.mark?'mark':''}">
        <img alt="Silent replay frame ${j+1}" src="${esc(src)}"><figcaption>${j===m.replay.mark?'Cue':j+1}</figcaption></figure>`).join('')}</div>`:''}
+    ${m.approach?passRecord(m.approach,illustration):''}
+    ${m.place?placeRecord(m.place):''}
     ${m.replay?.calls?callRecord(m.replay,null,true):''}
     ${audible(m)}
     ${showPalette(m)}
@@ -85,7 +89,7 @@ export function kitchenCard(text){
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'unsafe-inline'; img-src data:; media-src data:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
-<title>${esc(l.title)} · BY FEEL</title><style>${paperStyle}${l.moments.some(m=>m.replay?.calls)?callCss:''}</style></head>
+<title>${esc(l.title)} · BY FEEL</title><style>${paperStyle}${l.moments.some(m=>m.approach)?passStyle:''}${l.moments.some(m=>m.replay?.calls)?callCss:''}</style></head>
 <body><header><strong>BY FEEL</strong><small>${status}</small></header>
 <main>
 <h1>${esc(l.title)}</h1>
@@ -93,7 +97,7 @@ ${l.by?`<p class="by">${esc(l.by)}’s way</p>`:''}
 <p>${esc(l.instruction)}</p>
 ${l.twoWays?`<section class="emphasis"><h2>Two versions of the same move</h2>
   <p>${l.moments.every(m=>m.moves)?esc(detailSummary(l.moments.map(m=>m.moves))):'This copy leaves out movement data.'}</p></section>`:''}
-${l.moments.map(cardMoment).join('')}
+${l.moments.map((m,i)=>cardMoment(m,i,!!l.credit)).join('')}
 ${l.kind==='yogurt'?`<section><h2>The spoon test</h2><p>${sampleMethod}</p>
   ${l.samples.map(t=>`<p>${t.a} × ${t.b} mm · <strong>${judgmentNames[t.y+1]}</strong></p>`).join('')}
   <p class="sub">${l.example?'These sample values are illustrative. ':''}${caution}</p></section>`:''}

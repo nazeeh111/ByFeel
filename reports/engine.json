@@ -1,5 +1,5 @@
 {
-  "sha256": "fd0056e466b68945ef809699754730cfd0a701790f97c7832d63ecbe7fd364b6",
+  "sha256": "5ea36d1d7e73be5320d8e4e349698913a1d94be818038c61b7643b634e3faba1",
   "engine": "macOS WebKit WebView, private offscreen view. No phone hardware.",
   "data": "Licensed corn images. Test-entered answers, words, pointer positions and spoon widths.",
   "checks": [
@@ -15,7 +15,7 @@
     "Synthetic viewport widths, not physical devices",
     "Actual sample frames and JPEG encoding. MP4 hardware decoding not exercised by this test."
   ],
-  "screenChecks": 780,
+  "screenChecks": 1180,
   "covers": {
     "320": {
       "colored": 464,
@@ -26,11 +26,11 @@
       "checked": 961
     },
     "768": {
-      "colored": 421,
+      "colored": 425,
       "checked": 961
     },
     "1024": {
-      "colored": 414,
+      "colored": 425,
       "checked": 961
     },
     "1440": {
@@ -612,13 +612,13 @@
       },
       {
         "screen": "unaided",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 320,
         "loadedImages": 0
       },
       {
         "screen": "firstmeasure",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 320,
         "loadedImages": 0
       },
@@ -986,6 +986,486 @@
       },
       {
         "screen": "replydone",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "twins",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "backbeat",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "passanswer",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrored",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "mirrortest",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrorback",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "myvideo",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownmark",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "owncheck",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "markoptions",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownresult",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 8
+      },
+      {
+        "screen": "passclose",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "twinvideo",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairbegin",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairdots",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "betweenframes",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairearly",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairreturn",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairlater",
+        "heading": "Review your lesson",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairproof",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairkept",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairredact",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairclear",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "freshstart",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshdots",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshearlier",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshother",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 8
+      },
+      {
+        "screen": "freshcheck",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 6
+      },
+      {
+        "screen": "freshblind",
+        "heading": "Two passes",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshrevise",
+        "heading": "Two passes · Revised",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshresult",
+        "heading": "Two passes · Revised",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshexception",
+        "heading": "Two passes · Revised",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshclear",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "boardstart",
+        "heading": "Which mark is closer?",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardview",
+        "heading": "Why mark 2 looked farther",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardside",
+        "heading": "Why mark 2 looked farther",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgevideo",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeopen",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgetap",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgelead",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeother",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgekeep",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeshare",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeattempt",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgemark",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgecheck",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 8
+      },
+      {
+        "screen": "edgefeedback",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgedone",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldbegin",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddrawing",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldmargin",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldblank",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldchoice",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldreveal",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldrepeat",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldproportion",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldspecial",
+        "heading": "Same words, different sauces",
+        "width": 320,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddone",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "linefilm",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linemark",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linecheck",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedeep",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linerule",
+        "heading": "Review your lesson",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linekept",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineshare",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linepractice",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineedit",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linewithout",
+        "heading": "Folding the corn",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedone",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldtest",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcap",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldready",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldone",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldtwo",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldthree",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfour",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldchange",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldretry",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcopy",
+        "heading": "Practice",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfinish",
         "heading": "What do you notice?",
         "width": 320,
         "loadedImages": 2
@@ -1564,13 +2044,13 @@
       },
       {
         "screen": "unaided",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 390,
         "loadedImages": 0
       },
       {
         "screen": "firstmeasure",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 390,
         "loadedImages": 0
       },
@@ -1938,6 +2418,486 @@
       },
       {
         "screen": "replydone",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "twins",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "backbeat",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "passanswer",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrored",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "mirrortest",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrorback",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "myvideo",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownmark",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "owncheck",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "markoptions",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownresult",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 8
+      },
+      {
+        "screen": "passclose",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "twinvideo",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairbegin",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairdots",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "betweenframes",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairearly",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairreturn",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairlater",
+        "heading": "Review your lesson",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairproof",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairkept",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairredact",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairclear",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "freshstart",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshdots",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshearlier",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshother",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 8
+      },
+      {
+        "screen": "freshcheck",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 6
+      },
+      {
+        "screen": "freshblind",
+        "heading": "Two passes",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshrevise",
+        "heading": "Two passes · Revised",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshresult",
+        "heading": "Two passes · Revised",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshexception",
+        "heading": "Two passes · Revised",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshclear",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "boardstart",
+        "heading": "Which mark is closer?",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardview",
+        "heading": "Why mark 2 looked farther",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardside",
+        "heading": "Why mark 2 looked farther",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgevideo",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeopen",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgetap",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgelead",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeother",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgekeep",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeshare",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeattempt",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgemark",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgecheck",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 8
+      },
+      {
+        "screen": "edgefeedback",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgedone",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldbegin",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddrawing",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldmargin",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldblank",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldchoice",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldreveal",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldrepeat",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldproportion",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldspecial",
+        "heading": "Same words, different sauces",
+        "width": 390,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddone",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "linefilm",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linemark",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linecheck",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedeep",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linerule",
+        "heading": "Review your lesson",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linekept",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineshare",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linepractice",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineedit",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linewithout",
+        "heading": "Folding the corn",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedone",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldtest",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcap",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldready",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldone",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldtwo",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldthree",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfour",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldchange",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldretry",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcopy",
+        "heading": "Practice",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfinish",
         "heading": "What do you notice?",
         "width": 390,
         "loadedImages": 2
@@ -2498,13 +3458,13 @@
       },
       {
         "screen": "helped",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 768,
         "loadedImages": 0
       },
       {
         "screen": "samplesigns",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 768,
         "loadedImages": 0
       },
@@ -2890,6 +3850,486 @@
       },
       {
         "screen": "replydone",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "twins",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "backbeat",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "passanswer",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrored",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "mirrortest",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrorback",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "myvideo",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownmark",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "owncheck",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "markoptions",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownresult",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 8
+      },
+      {
+        "screen": "passclose",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "twinvideo",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairbegin",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairdots",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "betweenframes",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairearly",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairreturn",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairlater",
+        "heading": "Review your lesson",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairproof",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairkept",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairredact",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairclear",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "freshstart",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshdots",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshearlier",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshother",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 8
+      },
+      {
+        "screen": "freshcheck",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 6
+      },
+      {
+        "screen": "freshblind",
+        "heading": "Two passes",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshrevise",
+        "heading": "Two passes · Revised",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshresult",
+        "heading": "Two passes · Revised",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshexception",
+        "heading": "Two passes · Revised",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshclear",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "boardstart",
+        "heading": "Which mark is closer?",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardview",
+        "heading": "Why mark 2 looked farther",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardside",
+        "heading": "Why mark 2 looked farther",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgevideo",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeopen",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgetap",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgelead",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeother",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgekeep",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeshare",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeattempt",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgemark",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgecheck",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 8
+      },
+      {
+        "screen": "edgefeedback",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgedone",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldbegin",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddrawing",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldmargin",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldblank",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldchoice",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldreveal",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldrepeat",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldproportion",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldspecial",
+        "heading": "Same words, different sauces",
+        "width": 768,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddone",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "linefilm",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linemark",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linecheck",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedeep",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linerule",
+        "heading": "Review your lesson",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linekept",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineshare",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linepractice",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineedit",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linewithout",
+        "heading": "Folding the corn",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedone",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldtest",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcap",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldready",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldone",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldtwo",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldthree",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfour",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldchange",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldretry",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcopy",
+        "heading": "Practice",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfinish",
         "heading": "What do you notice?",
         "width": 768,
         "loadedImages": 2
@@ -3468,13 +4908,13 @@
       },
       {
         "screen": "unaided",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 1024,
         "loadedImages": 0
       },
       {
         "screen": "firstmeasure",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 1024,
         "loadedImages": 0
       },
@@ -3842,6 +5282,486 @@
       },
       {
         "screen": "replydone",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "twins",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "backbeat",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "passanswer",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrored",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "mirrortest",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrorback",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "myvideo",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownmark",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "owncheck",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "markoptions",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownresult",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 8
+      },
+      {
+        "screen": "passclose",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "twinvideo",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairbegin",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairdots",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "betweenframes",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairearly",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairreturn",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairlater",
+        "heading": "Review your lesson",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairproof",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairkept",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairredact",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairclear",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "freshstart",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshdots",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshearlier",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshother",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 8
+      },
+      {
+        "screen": "freshcheck",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 6
+      },
+      {
+        "screen": "freshblind",
+        "heading": "Two passes",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshrevise",
+        "heading": "Two passes · Revised",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshresult",
+        "heading": "Two passes · Revised",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshexception",
+        "heading": "Two passes · Revised",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshclear",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "boardstart",
+        "heading": "Which mark is closer?",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardview",
+        "heading": "Why mark 2 looked farther",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardside",
+        "heading": "Why mark 2 looked farther",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgevideo",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeopen",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgetap",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgelead",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeother",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgekeep",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeshare",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeattempt",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgemark",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgecheck",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 8
+      },
+      {
+        "screen": "edgefeedback",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgedone",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldbegin",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddrawing",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldmargin",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldblank",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldchoice",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldreveal",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldrepeat",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldproportion",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldspecial",
+        "heading": "Same words, different sauces",
+        "width": 1024,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddone",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "linefilm",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linemark",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linecheck",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedeep",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linerule",
+        "heading": "Review your lesson",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linekept",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineshare",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linepractice",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineedit",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linewithout",
+        "heading": "Folding the corn",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedone",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldtest",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcap",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldready",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldone",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldtwo",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldthree",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfour",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldchange",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldretry",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcopy",
+        "heading": "Practice",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfinish",
         "heading": "What do you notice?",
         "width": 1024,
         "loadedImages": 2
@@ -4402,13 +6322,13 @@
       },
       {
         "screen": "helped",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 1440,
         "loadedImages": 0
       },
       {
         "screen": "samplesigns",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 1440,
         "loadedImages": 0
       },
@@ -4420,13 +6340,13 @@
       },
       {
         "screen": "unaided",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 1440,
         "loadedImages": 0
       },
       {
         "screen": "firstmeasure",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 1440,
         "loadedImages": 0
       },
@@ -4794,6 +6714,486 @@
       },
       {
         "screen": "replydone",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "twins",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "backbeat",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "passanswer",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrored",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "mirrortest",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "mirrorback",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "myvideo",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownmark",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "owncheck",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "markoptions",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "ownresult",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 8
+      },
+      {
+        "screen": "passclose",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "twinvideo",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairbegin",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairdots",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "betweenframes",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairearly",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairreturn",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairlater",
+        "heading": "Review your lesson",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairproof",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "pairkept",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairredact",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "pairclear",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "freshstart",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshdots",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshearlier",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshother",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 8
+      },
+      {
+        "screen": "freshcheck",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 6
+      },
+      {
+        "screen": "freshblind",
+        "heading": "Two passes",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshrevise",
+        "heading": "Two passes · Revised",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshresult",
+        "heading": "Two passes · Revised",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshexception",
+        "heading": "Two passes · Revised",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "freshclear",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "boardstart",
+        "heading": "Which mark is closer?",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardview",
+        "heading": "Why mark 2 looked farther",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "boardside",
+        "heading": "Why mark 2 looked farther",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgevideo",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeopen",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgetap",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgelead",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "edgeother",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgekeep",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeshare",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgeattempt",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgemark",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgecheck",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 8
+      },
+      {
+        "screen": "edgefeedback",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "edgedone",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldbegin",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddrawing",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldmargin",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldblank",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldchoice",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldreveal",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldrepeat",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldproportion",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "foldspecial",
+        "heading": "Same words, different sauces",
+        "width": 1440,
+        "loadedImages": 1
+      },
+      {
+        "screen": "folddone",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "linefilm",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linemark",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linecheck",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedeep",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linerule",
+        "heading": "Review your lesson",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linekept",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineshare",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linepractice",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lineedit",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linewithout",
+        "heading": "Folding the corn",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "linedone",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foldtest",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcap",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldready",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldone",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldtwo",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldthree",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfour",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldchange",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldretry",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldcopy",
+        "heading": "Practice",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "foldfinish",
         "heading": "What do you notice?",
         "width": 1440,
         "loadedImages": 2

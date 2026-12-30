@@ -1,0 +1,40 @@
+{
+  "scope": "Exact ruler and paired answer tables in digital PDF files. No physical printer or participant test.",
+  "files": {
+    "A4": {
+      "mm": [
+        210,
+        297
+      ],
+      "pages": 4,
+      "verifiedTicks": 704,
+      "rulerPairsChecked": 56502,
+      "compatiblePerMaker": [
+        40,
+        84
+      ],
+      "sha256": "2a4747ed6be133631888f65e5c7e4b6259dbc41d6533b084bc00830068ed3b2b"
+    },
+    "Letter": {
+      "mm": [
+        215.9,
+        279.4
+      ],
+      "pages": 4,
+      "verifiedTicks": 704,
+      "rulerPairsChecked": 56502,
+      "compatiblePerMaker": [
+        40,
+        84
+      ],
+      "sha256": "1d123a4850e5ca890f7a36fd9a13890d8cf0ce391fccb66c92c767a8adfd4a68"
+    }
+  },
+  "toleranceMm": 0.001,
+  "sha256": {
+    "paper/folds.mjs": "cf2791769bba0b8025ad05806b0bb6ecd0ee957296683d8a986a7da2857300b1",
+    "paper/render.py": "da72f2912b8fd9d83df0d5c4a12e7ad4f915483fdad256a7ebd1ee385d873d7b",
+    "paper/check.py": "2d20184160c8c1c27a70cf7fbfacb36f136974c3bc76925080d21a2b40c0be06",
+    "app/fold-test.mjs": "1c12d8b3d8ebc0c36d8f61e318a706fa3795db34226de8b3fe77e53cf9c13e78"
+  }
+}

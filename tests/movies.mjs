@@ -37,7 +37,7 @@ function exercise(sample,path,force,journey){
   delete env.CARD
   if(force)env.FORCE='1'
   else delete env.FORCE
-  const text=run(engine,['390'],{env,timeout:32*60*1000})
+  const text=run(engine,['390'],{env,timeout:80*60*1000})
   writeFileSync('work/accept-'+sample+'.log',text)
   const checks=text.split('\n').filter(s=>s.startsWith('TEST 390 ')).map(s=>JSON.parse(s.substring(9)))
   assert.equal(checks.map(t=>t.name).join(','),screens)
@@ -56,6 +56,7 @@ function exercise(sample,path,force,journey){
 }
 exercise('mp4',sampleCorn,false,['decision','pictures','kept'])
 exercise('phone',probe,true,[
+  'phonebegin','phonedots','phoneproof',
   'fastcrop','faststrip','trytiming','tryresume',
   'fastcrop','faststrip','tryinside','midpoint','quarter','tryback',
   'fastcrop','faststrip','fastask','oneturn','fastkeep','fastlesson','fasttest','fastclean'])

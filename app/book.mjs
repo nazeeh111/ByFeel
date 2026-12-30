@@ -1,3 +1,5 @@
+import {checkedPlace,sheetCue} from './placement.mjs'
+import {checkApproach} from './approach.mjs'
 import {checkedPour} from './glass.mjs'
 import {checkedRound} from './switch.mjs'
 import {checkCalls} from './calls.mjs'
@@ -47,7 +49,8 @@ function choice(s,options) {
   ensure(typeof s==='string' && Object.hasOwn(options,s))
   return s
 }
-export function frame(s) {
+export const frame=s=>readFrame(s)
+function readFrame(s,w,h) {
   ensure(typeof s==='string' && s.length<280000 && /^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]+=*$/.test(s))
   const bytes=atob(s.slice(23))
   const u16=i=>bytes.charCodeAt(i)*256+bytes.charCodeAt(i+1)
@@ -59,6 +62,7 @@ export function frame(s) {
     ensure(len>1 && p+len+2<bytes.length && tag!==225 && tag!==254)
     if(tag===192||tag===194){
       ensure(u16(p+5)>0 && u16(p+5)<=560 && u16(p+7)>0 && u16(p+7)<=560)
+      if(w!==undefined)ensure(w===u16(p+7)&&h===u16(p+5))
       return s
     }
     p+=len+2
@@ -71,13 +75,22 @@ export function checkedLesson(v) {
   ensure(['yogurt','open','water'].includes(v.kind) && typeof v.example==='boolean')
   ensure(Array.isArray(v.moments) && v.moments.length>0 && v.moments.length<=8)
   const moments=v.moments.map(m=>{
-    fields(m,['at','near','reason','sense','cue','action','early','late','change','adapt','stills','second','replies','rise','judged','moves','shade','priorShade','replay','sound','caption','glass'])
+    fields(m,['at','near','reason','sense','cue','action','early','late','change','adapt','stills','second','replies','rise','judged','moves','shade','priorShade','replay','sound','caption','glass','approach','place'])
     ensure(m.at===null || (Number.isFinite(m.at)&&m.at>=0&&m.at<86400))
     ensure(m.near===null || (m.at!==null && Number.isFinite(m.near)&&m.near>=0&&m.near<m.at))
     ensure(Array.isArray(m.stills)&&m.stills.length<=2)
     ensure(!m.stills.length || m.at!==null)
     ensure(m.stills.length<2 || m.near!==null)
     const extra={}
+    if(m.place!==undefined){
+      ensure(v.kind==='open'&&m.approach===undefined&&m.replay===undefined&&m.glass===undefined)
+      extra.place=checkedPlace(m.place,line)
+      ensure(m.cue===sheetCue(extra.place))
+    }
+    if(m.approach!==undefined){
+      ensure(m.at!==null&&m.replay===undefined&&m.glass===undefined)
+      extra.approach=checkApproach(m.approach,readFrame,line)
+    }
     if(m.glass!==undefined)extra.glass=checkedPour(m.glass)
     if(m.sound!==undefined||m.caption!==undefined){
       ensure(m.at!==null)
@@ -132,12 +145,14 @@ export function checkedLesson(v) {
   return {...(v.twoWays?{twoWays:true}:{}),...(v.credit?{credit:v.credit}:{}),title:line(v.title,90,true),by:line(v.by,60),kind:v.kind,instruction:line(v.instruction,900,true),
     example:v.example,moments,samples}
 }
-export function transfer(lesson,{pictures=false,author=false,movements=false,replays=false,audio=false,calls=false}={}) {
+export function transfer(lesson,{pictures=false,author=false,movements=false,replays=false,audio=false,calls=false,passes=false,placements=false}={}) {
   const {title,by,kind,instruction,moments,samples,example}=lesson
   const body=checkedLesson({credit:lesson.credit,twoWays:lesson.twoWays,title,by:author?by:'',kind,instruction,example,
     moments:moments.map(m=>{
       const copy={...m,stills:pictures?m.stills:[]}
       if(!audio){delete copy.sound;delete copy.caption}
+      if(!placements)delete copy.place
+      if(!passes)delete copy.approach
       if(!replays)delete copy.replay
       else if(copy.replay?.calls&&!calls){
         const {interval,mark,images}=copy.replay

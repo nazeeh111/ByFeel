@@ -1,5 +1,5 @@
 {
-  "sha256": "4eed83c286b3b50d45099c20b5f803b32bcb9c8ee42c8b4cb560293b0537218e",
+  "sha256": "cb124ebcd717d211e78213d20dd6cc5b9ceed4e9623f6969107bea32dd221237",
   "scope": "Private macOS WebKit view. Input via file control. Public recordings and a local transcode. Synthetic answers. No physical phone used.",
   "cases": [
     {
@@ -74,6 +74,25 @@
             "err": 0,
             "scan": "Picture only · about 0.1 s between frames. ",
             "message": ""
+          },
+          "errors": []
+        },
+        {
+          "name": "phonebegin",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "phonedots",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "phoneproof",
+          "pass": true,
+          "result": {
+            "width": 288,
+            "height": 166
           },
           "errors": []
         },

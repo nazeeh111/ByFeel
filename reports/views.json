@@ -1,0 +1,365 @@
+{
+  "scope": "Real CoMaD trajectories, simulated projections. Adjacent intervals and rotations reuse data. No action judgments or learners.",
+  "sha256": {
+    "research/view-inputs.txt": "ae041a633986bd123310920a454b94753daee15c00d9dd394e4952ba65a3656a",
+    "research/VIEWS-PLAN.md": "9428dba08cd30bceb4ef7db65a78cd59c5eb04b17473a64ebf26eb15c70f194d",
+    "research/VIEWS-SCHEMA.md": "5a11f22a6a838d52f34cd55c3698d5065c80e1664a7e4064420ebf59a8b4a999",
+    "research/view-inputs.py": "281d9cf2aae6086fdcf228abade08535b46e3ba7a842f24c786f6088b5917592",
+    "research/views.mjs": "df58cd394a629fd79b319925dff3b7b6c6728b14bd3db21d66145dc720b80826",
+    "app/view-angle.mjs": "9f5ec9fb578c80fe3bbbc16276d75fccb53cd88ed69de0c9c0f1c05dd6a15576",
+    "app/approach.mjs": "4e6a8ec9d3d042b3bc158c956fb1bfd1c03ed58b5515871f6e95124430452dd8"
+  },
+  "settings": {
+    "w": 288,
+    "e": 2.88,
+    "viewLimit": 1.25,
+    "projections": 8,
+    "step": 60
+  },
+  "panels": {
+    "HH": {
+      "reference": "chest",
+      "raw": 1008,
+      "count": 840,
+      "tasks": {
+        "cabinet": {
+          "segments": 200,
+          "eligible": 94,
+          "sharedCalls": 112,
+          "sharedWrong": 0
+        },
+        "cart": {
+          "segments": 232,
+          "eligible": 170,
+          "sharedCalls": 37,
+          "sharedWrong": 0
+        },
+        "handover": {
+          "segments": 412,
+          "eligible": 412,
+          "sharedCalls": 66,
+          "sharedWrong": 0
+        },
+        "tabletop": {
+          "segments": 164,
+          "eligible": 164,
+          "sharedCalls": 104,
+          "sharedWrong": 0
+        }
+      },
+      "summary": {
+        "flat": {
+          "projected": 6720,
+          "targetTies": 0,
+          "small": 6193,
+          "unclear": 2,
+          "reversible": 167,
+          "withoutShift": 0,
+          "policies": {
+            "seen": {
+              "correct": 5275,
+              "wrong": 1355,
+              "onTie": 0,
+              "open": 90
+            },
+            "taps": {
+              "correct": 527,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 6193
+            },
+            "lengths": {
+              "correct": 154,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 6566
+            },
+            "shared": {
+              "correct": 358,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 6362
+            }
+          }
+        },
+        "fifth": {
+          "projected": 6720,
+          "targetTies": 0,
+          "small": 6252,
+          "unclear": 0,
+          "reversible": 149,
+          "withoutShift": 0,
+          "policies": {
+            "seen": {
+              "correct": 5126,
+              "wrong": 1489,
+              "onTie": 0,
+              "open": 105
+            },
+            "taps": {
+              "correct": 468,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 6252
+            },
+            "lengths": {
+              "correct": 137,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 6583
+            },
+            "shared": {
+              "correct": 319,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 6401
+            }
+          }
+        },
+        "steep": {
+          "projected": 6720,
+          "targetTies": 0,
+          "small": 6246,
+          "unclear": 3,
+          "reversible": 146,
+          "withoutShift": 0,
+          "policies": {
+            "seen": {
+              "correct": 4778,
+              "wrong": 1834,
+              "onTie": 0,
+              "open": 108
+            },
+            "taps": {
+              "correct": 465,
+              "wrong": 9,
+              "onTie": 0,
+              "open": 6246
+            },
+            "lengths": {
+              "correct": 153,
+              "wrong": 1,
+              "onTie": 0,
+              "open": 6566
+            },
+            "shared": {
+              "correct": 323,
+              "wrong": 2,
+              "onTie": 0,
+              "open": 6395
+            }
+          }
+        },
+        "depth": {
+          "projected": 6720,
+          "targetTies": 0,
+          "small": 6252,
+          "unclear": 0,
+          "reversible": 149,
+          "withoutShift": 0,
+          "policies": {
+            "seen": {
+              "correct": 4243,
+              "wrong": 2372,
+              "onTie": 0,
+              "open": 105
+            },
+            "taps": {
+              "correct": 424,
+              "wrong": 44,
+              "onTie": 0,
+              "open": 6252
+            },
+            "lengths": {
+              "correct": 127,
+              "wrong": 10,
+              "onTie": 0,
+              "open": 6583
+            },
+            "shared": {
+              "correct": 296,
+              "wrong": 23,
+              "onTie": 0,
+              "open": 6401
+            }
+          }
+        }
+      }
+    },
+    "HR": {
+      "reference": "upper back",
+      "raw": 210,
+      "count": 210,
+      "tasks": {
+        "cabinet": {
+          "segments": 10,
+          "eligible": 10,
+          "sharedCalls": 33,
+          "sharedWrong": 0
+        },
+        "cart": {
+          "segments": 46,
+          "eligible": 46,
+          "sharedCalls": 0,
+          "sharedWrong": 0
+        },
+        "handover": {
+          "segments": 34,
+          "eligible": 34,
+          "sharedCalls": 0,
+          "sharedWrong": 0
+        },
+        "react": {
+          "segments": 74,
+          "eligible": 74,
+          "sharedCalls": 25,
+          "sharedWrong": 0
+        },
+        "tabletop": {
+          "segments": 46,
+          "eligible": 46,
+          "sharedCalls": 32,
+          "sharedWrong": 0
+        }
+      },
+      "summary": {
+        "flat": {
+          "projected": 1680,
+          "targetTies": 0,
+          "small": 1532,
+          "unclear": 1,
+          "reversible": 54,
+          "withoutShift": 2,
+          "policies": {
+            "seen": {
+              "correct": 1344,
+              "wrong": 319,
+              "onTie": 0,
+              "open": 17
+            },
+            "taps": {
+              "correct": 148,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 1532
+            },
+            "lengths": {
+              "correct": 32,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 1648
+            },
+            "shared": {
+              "correct": 93,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 1587
+            }
+          }
+        },
+        "fifth": {
+          "projected": 1680,
+          "targetTies": 0,
+          "small": 1542,
+          "unclear": 0,
+          "reversible": 48,
+          "withoutShift": 1,
+          "policies": {
+            "seen": {
+              "correct": 1312,
+              "wrong": 347,
+              "onTie": 0,
+              "open": 21
+            },
+            "taps": {
+              "correct": 138,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 1542
+            },
+            "lengths": {
+              "correct": 41,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 1639
+            },
+            "shared": {
+              "correct": 90,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 1590
+            }
+          }
+        },
+        "steep": {
+          "projected": 1680,
+          "targetTies": 0,
+          "small": 1542,
+          "unclear": 0,
+          "reversible": 41,
+          "withoutShift": 0,
+          "policies": {
+            "seen": {
+              "correct": 1215,
+              "wrong": 443,
+              "onTie": 0,
+              "open": 22
+            },
+            "taps": {
+              "correct": 133,
+              "wrong": 5,
+              "onTie": 0,
+              "open": 1542
+            },
+            "lengths": {
+              "correct": 48,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 1632
+            },
+            "shared": {
+              "correct": 97,
+              "wrong": 0,
+              "onTie": 0,
+              "open": 1583
+            }
+          }
+        },
+        "depth": {
+          "projected": 1680,
+          "targetTies": 0,
+          "small": 1542,
+          "unclear": 0,
+          "reversible": 48,
+          "withoutShift": 1,
+          "policies": {
+            "seen": {
+              "correct": 1102,
+              "wrong": 557,
+              "onTie": 0,
+              "open": 21
+            },
+            "taps": {
+              "correct": 115,
+              "wrong": 23,
+              "onTie": 0,
+              "open": 1542
+            },
+            "lengths": {
+              "correct": 40,
+              "wrong": 1,
+              "onTie": 0,
+              "open": 1639
+            },
+            "shared": {
+              "correct": 84,
+              "wrong": 6,
+              "onTie": 0,
+              "open": 1590
+            }
+          }
+        }
+      }
+    }
+  }
+}

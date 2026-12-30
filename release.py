@@ -1,4 +1,4 @@
-"""Make the portable application and the example collection in work/release.
+"""Make the portable application and the example collection in work/release-v0.4.0.
 
 Run node build.mjs first. Only named, checked, reproducible outputs are eligible.
 An existing release with different bytes is left intact.
@@ -11,15 +11,16 @@ import json
 import subprocess
 
 PAGES = (
-    'BY FEEL', 'Your moment', 'One pour', 'Two kitchens', 'Folding the corn',
-    'Just right', 'One spoon', 'Two rhythms', 'Mira’s dip', 'Toast', 'Corn kitchen card'
+    'BY FEEL', 'Your moment', 'One pour', 'One fold', 'Two kitchens', 'Folding the corn',
+    'Just right', 'One spoon', 'Two passes', 'Two rhythms', 'Mira’s dip', 'Toast', 'Corn kitchen card'
 )
+HANDOUTS = ('Paper-folds-A4.pdf', 'Paper-folds-Letter.pdf')
 NOTICES = (
     'app/assets/CaptainCook4D-LICENSE.txt', 'app/assets/glass-photo-LICENSE.txt',
     'app/assets/instrumentsans-OFL.txt', 'app/assets/instrumentserif-OFL.txt',
     'app/vendor/jpeg-js-LICENSE.txt',
 )
-OUT = Path('work/release')
+OUT = Path('work/release-v0.4.0')
 
 
 def digest(data):
@@ -52,6 +53,8 @@ def inventory():
         if len(data) > 4_500_000 or any(x in data for x in (b'id="localDecoder"', b'data:video/', b'file:///Users/')):
             raise ValueError('Unexpected content in ' + name)
         content[name] = data
+    for name in HANDOUTS:
+        content[name] = read('paper/' + name)
     for path in NOTICES:
         content['Notices/' + Path(path).name] = read(path)
     return content
@@ -76,7 +79,7 @@ def pack(content):
 
 
 def main():
-    if json.loads(read('package.json'))['version'] != '0.3.0':
+    if json.loads(read('package.json'))['version'] != '0.4.0':
         raise ValueError('Review release version first')
     subprocess.run(['node', 'tests/verify-release.mjs'], check=True)
     content = inventory()

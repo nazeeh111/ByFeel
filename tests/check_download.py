@@ -1,4 +1,4 @@
-"""Compare a portable BY FEEL ZIP or HTML file against a trusted checkout.
+"""Compare a portable BY FEEL ZIP, notebook or print file against a trusted checkout.
 
 No extraction, installation or network access. This checks contents, not
 the publisher's identity. Get the reference list from a trusted source.
@@ -11,7 +11,7 @@ import stat
 from zipfile import BadZipFile, ZipFile
 
 MANIFEST = Path(__file__).resolve().parents[1] / 'reports/release.json'
-ROOTS = ('BY FEEL', 'ByFeel-portable-v0.3.0')
+ROOTS = ('BY FEEL', 'ByFeel-portable-v0.4.0')
 
 
 def check(path):
@@ -21,6 +21,12 @@ def check(path):
     if path.suffix.lower() == '.html':
         if sha256(path.read_bytes()).hexdigest() != wanted['BY FEEL.html']:
             raise ValueError('Unexpected notebook content.')
+        return 1
+    if path.suffix.lower() == '.pdf':
+        if path.name not in ('Paper-folds-A4.pdf', 'Paper-folds-Letter.pdf'):
+            raise ValueError('Use the original paper exercise filename.')
+        if sha256(path.read_bytes()).hexdigest() != wanted[path.name]:
+            raise ValueError('Unexpected paper exercise.')
         return 1
     with ZipFile(path) as archive:
         entries = archive.infolist()

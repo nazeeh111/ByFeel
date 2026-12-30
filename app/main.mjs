@@ -13,7 +13,14 @@ import {spiral} from './move.mjs'
 import {decisionPage,callCss} from './decision.mjs'
 import {questionFromText} from './return.mjs'
 import {returnView,prepareReturn} from './return-view.mjs'
-import {clipSource,creditBlock,spoonExample,fleetingExample} from './example.mjs'
+import {passStyle} from './pass-view.mjs'
+import {foldDrill} from './fold-drill.mjs'
+import {tryLine,pastryPractice} from './place-view.mjs'
+import {boardPractice} from './board-example.mjs'
+import {scoopFrames} from './next-scoop.mjs'
+import {pauseDirection} from './pair-check.mjs'
+import {testPass} from './rewind.mjs'
+import {clipSource,creditBlock,spoonExample,fleetingExample,passesExample} from './example.mjs'
 import {wireReplays,compareReplay} from './replay.mjs'
 import {glassCard} from './glass-view.mjs'
 import {teachPour} from './glass-teach.mjs'
@@ -29,6 +36,10 @@ const portableSource=document.currentScript?.textContent
 const portablePolicy=document.querySelector('meta[http-equiv="Content-Security-Policy"]')?.getAttribute('content')
   ?.replace("worker-src blob:; script-src 'wasm-unsafe-eval' ","script-src ")
 const training=clipSource()
+if(typeof packedShell==='undefined'){
+  const style=document.createElement('style')
+  style.textContent=passStyle;document.head.append(style)
+}
 let pocket=null,unlockedId=null
 let book={snapshot:null,lessons:[],history:[],rounds:[]}
 let problem='',unsaved=false,disposeView=()=>{}
@@ -134,7 +145,7 @@ function home(){
       </div>
       ${btn('Compare both finishes','compare','link','practice')}
     </div></section>`
-  root.innerHTML=heading(n?'Your kitchen notebook':'What do you notice?',n?'Return to a lesson, or keep another moment.':'Film a familiar recipe. Keep the little decisions that make it theirs.',btn('Capture a skill','capture','primary','plus'))+
+  root.innerHTML=heading(n?'Your kitchen notebook':'What do you notice?',n?'Return to a lesson, or keep another moment.':'Film a familiar recipe. Keep the little decisions that make it theirs.',`<div class="actions">${btn('Capture a skill','capture','primary','plus')}${training?.passes?btn('Try two passes','passes','secondary','film'):''}</div>`)+
     (problem?`<p class="error">${esc(problem)}</p>`:'')+
     (pocket?`<div class="note row" style="margin-bottom:20px">${esc(pocket.title)} · Shared lesson ${btn('Reopen','pocket','secondary')}</div>`:'')+
     (n?saved+'<div style="height:32px"></div>'+feature:feature)+`
@@ -147,7 +158,7 @@ function home(){
     <div class="shelfSpace">${moveShelf()}</div>
     <section class="looks"><div><h3>Match a shade</h3><p class="small">Try a photo of your toast against a saved example.</p></div>
     ${shadeChip(toastExample.moments[0].shade,'Sample toast')}${btn('Compare a photo','color','secondary')}</section>`+(n?'':saved)
-  bind({glass:glassPage,tryCalls:()=>callPage({id:uid(),...spoonExample(training.lesson)},0),realLesson:()=>lessonPage({id:uid(),...training.lesson},true),tryClip:()=>capture(training),capture:()=>navigate('capture'),compare:()=>navigate('compare'),open:()=>navigate('open'),swirl:swirlPage,color:()=>tryColor(toastExample.moments[0]),newMove:()=>navigate('move'),pairMove:pairMoves,pocket:()=>lessonPage(pocket,true)})
+  bind({passes:()=>runPractice({id:uid(),...passesExample(training.passes)},'guided',scoopFrames(training.reel.images)),glass:glassPage,tryCalls:()=>callPage({id:uid(),...spoonExample(training.lesson)},0),realLesson:()=>lessonPage({id:uid(),...training.lesson},true),tryClip:()=>capture(training),capture:()=>navigate('capture'),compare:()=>navigate('compare'),open:()=>navigate('open'),swirl:swirlPage,color:()=>tryColor(toastExample.moments[0]),newMove:()=>navigate('move'),pairMove:pairMoves,pocket:()=>lessonPage(pocket,true)})
   entryActions(root,l=>lessonPage(l))
 }
 function callPage(l,i){
@@ -202,6 +213,14 @@ function compare(){
     root.append(span)
     bind({windows:()=>callPage({id:uid(),...fleetingExample(training.lesson)},0)},span)
   }
+  const board=document.createElement('section')
+  board.className='looks'
+  board.innerHTML=`<div><h2>Can a phone get it backwards?</h2><p class="small">Keep a fold while the size and angle change. Or see why a gap can appear to grow as it shrinks.</p></div>
+    <div class="actions">${btn('Try a pastry fold','pastry','primary','edit')}${btn('Try the tilted board','board','secondary','practice')}</div>`
+  const firstTool=$('section.looks',root)
+  if(firstTool)root.insertBefore(board,firstTool)
+  else root.append(board)
+  bind({pastry:pastryPractice,board:()=>boardPractice(page('compare','A tilted board',true),compare,()=>capture())},board)
   const test=document.createElement('section')
   test.className='looks'
   test.innerHTML=`<div><h2>Can you switch cooks?</h2><p class="small">Make both sauces before seeing how your two spoonfuls compare.</p></div>
@@ -232,10 +251,12 @@ function edit(l){
   editLesson(root,l,edited=>{dirty(true);lessonPage(edited)},()=>{dirty(wasDirty);lessonPage(l)})
 }
 function extraPictures(m){
-  return m.replay?.calls?.sets[0]?.closer?.length||0
+  return (m.approach?4:0)+(m.replay?.calls?.sets[0]?.closer?.length||0)
 }
 function share(l){
-  const extras=l.moments.reduce((n,m)=>n+extraPictures(m),0)
+  const extras=l.moments.reduce((n,m)=>n+(m.replay?.calls?.sets[0]?.closer?.length||0),0)
+  const places=l.moments.filter(m=>m.place).length
+  const pairs=l.moments.filter(m=>m.approach).length
   const moves=l.moments.reduce((n,m)=>n+(m.moves?.length||0),0)
   const sounds=l.moments.filter(m=>m.sound).length
   const clips=l.moments.filter(m=>m.replay).length
@@ -245,6 +266,8 @@ function share(l){
     <p>Choose what to include. The same choices apply to every copy below.</p>
     ${l.by?`<label class="check"><input type="checkbox" id="withName">Include maker’s name (${esc(l.by)})</label>`:''}
     ${moves?`<label class="check"><input type="checkbox" id="withMoves">Include movement paths and their timing. A distinctive gesture can identify someone.</label>`:''}
+    ${places?`<label class="check"><input type="checkbox" id="withLines">Include the maker’s line measurements and choice on a different size. The written cue and any numbers in it travel in every copy.</label>`:''}
+    ${pairs?`<label class="check"><input type="checkbox" id="withPasses">I have permission to include ${pairs*4} pictures of paired passes with marks and choices. The written cue travels in every copy.</label>`:''}
     ${sounds?`<label class="check"><input type="checkbox" id="withSounds">I have permission to share ${sounds} sound ${sounds===1?'selection':'selections'} with captions, including any voices.</label>`:''}
     ${clips?`<label class="check"><input type="checkbox" id="withReplay">I have permission to include ${clips} silent ${clips===1?'replay':'replays'} of twelve pictures each.</label>`:''}
     ${choices?`<label class="check"><input type="checkbox" id="withCalls" disabled>Everyone agrees to include their picture choices, marks and words${extras?', including '+extras+' extra '+(extras===1?'picture':'pictures')+' from closer views':''}. Choose silent replays first.</label>`:''}
@@ -261,7 +284,7 @@ function share(l){
     ${btn('Download lesson','download','secondary','import')}
     <p class="small">A smaller JSON file for importing into a notebook. The words, measurements and chosen media can be read by anyone with the file.</p>
   </div><div id="lockPanel" hidden></div>`)
-  const packageText=()=>transfer(l,{calls:!!$('#withCalls')?.checked,audio:!!$('#withSounds')?.checked,replays:!!$('#withReplay')?.checked,pictures:!!$('#withImages')?.checked,movements:!!$('#withMoves')?.checked,author:!!$('#withName')?.checked})
+  const packageText=()=>transfer(l,{placements:!!$('#withLines')?.checked,passes:!!$('#withPasses')?.checked,calls:!!$('#withCalls')?.checked,audio:!!$('#withSounds')?.checked,replays:!!$('#withReplay')?.checked,pictures:!!$('#withImages')?.checked,movements:!!$('#withMoves')?.checked,author:!!$('#withName')?.checked})
   function preview(){
     if(choices){
       const calls=$('#withCalls',d)
@@ -281,8 +304,8 @@ function share(l){
     $$('[data-act=download],[data-act=playable],[data-act=paper],[data-act=lock]',d).forEach(b=>b.disabled=false)
     const n=next.moments.reduce((s,m)=>s+m.stills.length+extraPictures(m),0)
     const count=(qty,word)=>qty+' '+word+(qty===1?'':'s')
-    const missing=next.moments.some(m=>m.sense==='show'&&!m.stills.length&&!m.replay)
-    $('#sharing').textContent=[count(next.moments.length,'moment'),count(next.samples.length,'spoon test'),count(n,'picture'),count(next.moments.filter(m=>m.sound).length,'sound'),count(next.moments.filter(m=>m.replay).length,'replay'),...(choices?[count(next.moments.reduce((s,m)=>s+(m.replay?.calls?.sets.length||0),0),'picture response set')]:[]),count(next.moments.reduce((s,m)=>s+(m.moves?.length||0),0),'path'),next.by?'Name included':'Name withheld'].join(' · ')+(missing?'. A visual demonstration is missing its pictures. Add a description or include the pictures with permission.':'')
+    const missing=next.moments.some(m=>m.sense==='show'&&!m.stills.length&&!m.replay&&!m.approach)
+    $('#sharing').textContent=[count(next.moments.length,'moment'),count(next.samples.length,'spoon test'),count(n,'picture'),...(places?[count(next.moments.filter(m=>m.place).length,'line guide')]:[]),count(next.moments.filter(m=>m.sound).length,'sound'),count(next.moments.filter(m=>m.replay).length,'replay'),...(choices?[count(next.moments.reduce((s,m)=>s+(m.replay?.calls?.sets.length||0),0),'picture response set')]:[]),count(next.moments.reduce((s,m)=>s+(m.moves?.length||0),0),'path'),next.by?'Name included':'Name withheld'].join(' · ')+(missing?'. A visual demonstration is missing its pictures. Add a description or include the pictures with permission.':'')
     $('#jsonView').textContent=JSON.stringify(next,(k,v)=>k==='sound'?'(selected sound)':k==='photo'?'(closer view)':k==='stills'||k==='images'?v.map(()=>'(selected JPEG)'):v,2)
   }
   $$('input',d).forEach(el=>el.onchange=preview)
@@ -344,7 +367,7 @@ function historyBlock(l){
     ${h.note?`<p class="small preserve">${esc(h.note)}</p>`:''}</div>`).join('')}
     ${btn('Erase these notes','clearNotes','link')}</section>`
 }
-function lessonPage(l,imported=false){
+function lessonPage(l,imported=false,previous=null){
   const example=builtIn(l),stored=kept(l)
   const attached=l===pocket || !stored&&!example&&!unsaved
   const root=page('home',example?'Example lesson':unsaved?'Review lesson':'Saved lesson',true)
@@ -356,11 +379,12 @@ function lessonPage(l,imported=false){
   <div class="stack loose">
     <p id="saveWarning" class="error" role="alert" hidden></p>
     ${l.id===unlockedId&&!stored?'<p class="note">Unlocked preview. Saving on this device will create a readable copy. The original locked file will stay intact.</p>':''}
+    ${previous?`<p class="note">Review this revision before keeping it. ${btn('Back to the original','restoreOriginal','link')}</p>`:''}
     ${unsaved?`<p class="note">${imported?'Preview only. Check the source before using these instructions.':'This lesson is still in memory.'} Save it in this browser or download a copy before leaving.</p>`:''}
     <section class="stack tight"><h2>The written instruction</h2><p class="preserve">${esc(l.instruction)}</p></section>
     ${l.twoWays?`<section class="note stack tight"><h2>Two versions of the same move</h2>
       ${l.moments.every(m=>m.moves)?btn('Compare and practice','tryWays','primary','practice'):'This copy is missing movement paths. Ask for a demonstration to compare.'}</section>`:''}
-    ${l.moments.map((m,i)=>momentView(m,i)+`<div class="actions noPrint">
+    ${l.moments.map((m,i)=>momentView(m,i,!!l.credit)+`<div class="actions noPrint">
       ${m.replay?btn(m.replay.calls?'Make my call':'Teach this decision','pictureCall'+i,m.replay.calls?'primary':'secondary','film'):''}
       ${m.shade?btn('Compare a photo','shade'+i,'secondary'):''}
       ${m.moves?.length?btn('Practice this move','move'+i,'primary','practice'):''}
@@ -385,6 +409,8 @@ function lessonPage(l,imported=false){
   wireReplays(root,l.moments)
   bind({
     ...Object.fromEntries(l.moments.flatMap((m,i)=>[
+      ['tryLine'+i,()=>tryLine(m)],
+      ['testPass'+i,()=>testPass(m,words=>reviseDirection(l,i,words))],
       ['pictureCall'+i,()=>callPage(l,i)],
       ['signs'+i,()=>compareSigns(m)],
       ['adaptGlass'+i,()=>adaptPour(m.glass)],
@@ -397,6 +423,11 @@ function lessonPage(l,imported=false){
       }],
       ['pour'+i,()=>{const r=page('practice','Compare your pour',true);disposeView=waterPractice(r,m,()=>lessonPage(l))}]
     ])),
+    restoreOriginal:()=>{
+      if(!previous)return
+      const {original,locked,dirtyBefore}=previous
+      unlockedId=locked;dirty(dirtyBefore);lessonPage(original)
+    },
     save:()=>l.id===unlockedId&&!stored?confirmAction('Save a readable copy?','Anyone with this browser profile can read it. Your protected file stays as it is.','Save readable copy',()=>saveLesson(l,root)):saveLesson(l,root),start:()=>runPractice(l,'guided'),recall:()=>runPractice(l,'recall'),
     compare,tryWays:()=>pairPractice(l),edit:()=>edit(l),share:()=>share(l),print:()=>window.print(),
     adapt:()=>{const p=page('practice','Adapt a spoonful',true);portionCoach(p,l,()=>lessonPage(l))},
@@ -412,13 +443,20 @@ function lessonPage(l,imported=false){
     })
   },root)
 }
-function runPractice(l,mode){
+function reviseDirection(l,index,words){
+  const copy=pauseDirection(l,index,words)
+  const id=uid(),previous={original:l,locked:unlockedId,dirtyBefore:unsaved}
+  if(l.id===unlockedId)unlockedId=id
+  dirty(true)
+  lessonPage({id,...copy},false,previous)
+}
+function runPractice(l,mode,more=null){
   if(l.twoWays&&l.moments.every(m=>m.moves))return pairPractice(l,mode==='recall')
   const root=page('practice',mode==='guided'?'Guided practice':'From memory',true)
   practice(root,l,mode,()=>lessonPage(l),row=>{
     if(unsaved||(!kept(l)&&!builtIn(l)))throw Error('Save the lesson first to keep private notes. You can finish without saving.')
     storeChange({history:[...book.history,row]})
-  })
+  },(index,words)=>reviseDirection(l,index,words),more)
 }
 function twoKitchens(){
   const root=page('practice','Two kitchens',true)
@@ -444,6 +482,9 @@ function practiceList(){
     <div class="stack"><div class="tabs">${btn('Guided','guided')}${btn('From memory','recall')}</div>
       <p id="mode" class="note"></p>
       ${book.lessons.length?`<section><h2>Yours</h2>${book.lessons.map(l=>entry(l,'practice')).join('')}</section>`:''}
+      <section class="sheet stack tight"><h2>Which fold would they make?</h2>
+        <p>Two people start in the same place. Try both ways on different sizes of paper before you look back.</p>
+        ${btn('Test two makers','foldTest','primary','practice')}</section>
       <section class="note stack tight"><h2>Can you switch cooks?</h2><p>Two yogurt sauces. One instruction. Keep both results hidden until you finish.</p>
       ${btn('Try both ways','round','secondary','practice')}${book.rounds.length?`<span class="small">${book.rounds.length} private ${book.rounds.length===1?'round':'rounds'} saved</span>`:''}</section>
       <section class="sheet stack tight"><h2>Would they have waited?</h2>
@@ -451,6 +492,7 @@ function practiceList(){
         <div class="actions">${btn('Check my timing','checkTiming','secondary','film')}
           ${training?btn('Try the sample','timingExample','plain'):''}</div>
         ${btn('Open a question file','readQuestion','link')}</section>
+      ${training?.passes?`<section class="sheet stack tight"><h2>The spoon passes twice</h2><p>Two similar positions. Go back a beat to see the difference. Real footage, illustrative choice.</p>${btn('Try two passes','passes','secondary','film')}</section>`:''}
       <section><h2>Fictional examples</h2>${examples.map(l=>entry(l,'practice')).join('')}</section>
     </div>`
   let mode
@@ -460,7 +502,7 @@ function practiceList(){
     $('#mode').textContent=mode==='guided'?'See one moment at a time. Try it, then compare.':'Make the attempt without hints. Come back to reveal the lesson.'
   }
   choose('guided')
-  bind({guided:()=>choose('guided'),recall:()=>choose('recall'),round:twoKitchens,checkTiming:()=>capture(null,true),timingExample,readQuestion:openFile},root)
+  bind({foldTest:()=>foldDrill(book.lessons,mode==='recall'),passes:()=>runPractice({id:uid(),...passesExample(training.passes)},mode,scoopFrames(training.reel.images)),guided:()=>choose('guided'),recall:()=>choose('recall'),round:twoKitchens,checkTiming:()=>capture(null,true),timingExample,readQuestion:openFile},root)
   entryActions(root,l=>runPractice(l,mode))
 }
 function privacy(){
@@ -471,13 +513,13 @@ function privacy(){
     <section class="sheet stack"><h2>What this browser keeps</h2>
       ${problem?`<p class="error">${esc(problem)}</p>`:`<p>${book.lessons.length} saved lessons · ${count} selected pictures · ${sounds} selected sounds · ${book.history.length} practice notes · ${book.rounds.length} two-cook rounds</p>`}
       ${readerInstalled()?'<p>The local edition includes an offline video reader for short MP4 and MOV clips. It runs in a temporary worker and stops after reading the excerpt. The reader is left out of shared lessons.</p>':''}
-      <p>Only saving a lesson, a practice round or a practice note writes to the notebook. The app reads selected clips and photos in memory. With permission, it can keep selected stills, a silent replay of twelve cropped pictures and up to eight seconds of sound per moment.</p>
+      <p>Only saving a lesson, a practice round or a practice note writes to the notebook. The app reads selected clips and photos in memory. With permission, it can keep selected stills, four pictures of paired passes, a silent replay of twelve cropped pictures and up to eight seconds of sound per moment.</p>
       <p>Text, widths, movement paths, timing, private rounds and any saved pictures are readable by others with access to this browser profile. The notebook is not encrypted. Avoid shared devices for private lessons.</p>
       ${panelError}
       ${!problem&&book.snapshot!==null?btn('Erase this notebook','erase','danger','trash'):''}
     </section>
     <section class="stack tight"><h2>Before you record</h2><p>Ask everyone first. Frame just the hands and the task. Get separate permission to keep or share pictures. Your phone may save original media in its own library or backup.</p></section>
-    <section class="stack tight"><h2>Passing it on</h2><p>Downloads omit the maker’s name field, movement paths, pictures, replays, visual choice records, sound and captions unless you choose them. Measurements, glass dimensions, what-if answers, selected times and written cues travel with the lesson. Check the words for names or private details. Printing includes the visible attribution and saved pictures. Copies you have shared or downloaded need to be deleted separately.</p>
+    <section class="stack tight"><h2>Passing it on</h2><p>Downloads omit the maker’s name field, movement paths, pictures, paired passes and marks, replays, visual choice records, sound and captions unless you choose them. Measurements, glass dimensions, what-if answers, selected times and written cues travel with the lesson. Check the words for names or private details. Printing includes the visible attribution and saved pictures. Copies you have shared or downloaded need to be deleted separately.</p>
     <p>Practice questions work differently. The question file contains the approved pictures and action, without sound or the learner’s choice. Reply numbers can disclose the maker’s judgments. The app does not keep these checks in the notebook. Files and numbers you keep elsewhere will remain there.</p>
     <p>Only “Lock a copy with a passphrase” encrypts a file. Protect the passphrase separately. A protected file can be read by anyone with the file and passphrase. This feature cannot recover lost passphrases.</p>
     <p>Storage depends on this browser and location. Moving the app, clearing data or using a private window may lose your notebook. Download a copy of each lesson you want to keep.</p></section>
@@ -493,6 +535,11 @@ function help(){
   root.innerHTML=heading('A moment worth keeping','Start with a change of mind. What made someone act a little earlier, or wait a little longer?')+`<div class="stack loose">
     <section class="stack tight"><h2>Watch together</h2><p>Pick a clip with a few seconds on either side of a decision. The app samples pictures and, when supported, sound. It suggests up to three moments. Any of them could be a camera bump. Use your own marker if it missed the change.</p><p>For a long take, move the playhead near a decision and choose “Scan around here.” For sound, use a clip under three minutes and 48 MB.</p></section>
     <section class="stack tight"><h2>Ask for a contrast</h2><p>“Would you have stopped here?” is easier to answer than “How do you do it?” Use a frame from just before the change. Ask what the hand felt or the ear heard. Choose “I can show it better” to narrow the gap by answering yes or no. If words fail, save a pair of pictures with permission.</p></section>
+    <section class="stack tight"><h2>Where a fold belongs</h2>
+      <p>Use a flat rectangle, like a sheet of pastry or fabric. In Capture, choose “Mark a line in a photo” or pause a recording and choose “Mark a line.” Tap around all four corners, starting with one edge. Tap where you would fold. On a deeper sheet, what changes? Confirm a guide only if the proposed reason fits.</p>
+      <p>In a new setting, choose “Check my line.” Mark a new picture or use a ruler. Overlapping ranges leave the comparison open. A crooked edge, a lifted surface or a wide-angle lens can fool it.</p>
+      <div class="actions">${btn('Try a pastry fold','pastry','secondary','edit')}</div></section>
+    <section class="stack tight"><h2>When a tool passes twice</h2><p>Film from a steady position. Choose a moment in Capture, then “Find another pass.” Mark the moving part and a fixed point. For a straight edge, mark two points on it. In an angled view, mark both opposite edges of a flat board. They must be parallel in real life. Check each proposed mark. If the direction matters, a learner can test it on their own recording. Keep the action in one plane and use a similar view. Distance on screen can be misleading if the camera zooms or the tool moves toward the lens.</p></section>
     <section class="stack tight"><h2>Find the moment you see differently</h2><p>Keep a short, silent replay around one change. Open the lesson and choose “Teach this decision.” Choose “When it’s just right” for a brief opportunity. For a starting point, each cook makes up to five private choices, then can mark the detail that matters. Keep one person’s choices for later, or pass the phone before you compare. A learner can try a saved decision without seeing the answers first.</p></section>
     <section class="stack tight"><h2>Check a new attempt</h2><p>In Practice, choose “Check my timing.” Make your own recording. Pick a passage, crop the pictures, then mark the moment you chose. Pass the screen or save a question file. The maker judges the pictures independently. Compare actual answers first. A cue that comes and goes can fool a guess about an unasked picture.</p></section>
     <section class="stack tight"><h2>Change one thing</h2><p>For plain yogurt, the app can choose a new spoon test and adapt to a different yogurt with small trial portions. Compare the sign as well as the measurement. This experiment does not establish flavor, safety or a correct recipe.</p></section>
@@ -509,7 +556,7 @@ function help(){
     <section class="stack tight"><h2>Beyond the kitchen</h2><p>Try a watercolor wash or a stitch. Film the instant the sheen leaves the paper or the fabric begins to pucker. Use the general capture option. The spoon test applies only to yogurt.</p>
     <p class="small">Avoid hazardous procedures. These lessons reflect a person’s judgment. The app cannot verify safety or teach a dangerous repair.</p></section>
     <div class="actions">${btn('Capture a skill','capture','primary','plus')}${btn('See the comparison','compare')}</div></div>`
-  bind({glass:glassPage,capture:()=>navigate('capture'),compare})
+  bind({pastry:pastryPractice,glass:glassPage,capture:()=>navigate('capture'),compare})
 }
 try{
   const gift=envelopeFromPage(document)
@@ -517,10 +564,12 @@ try{
     pocket={id:uid(),...gift}
     const first=pocket.moments.findIndex(m=>m.replay?.calls)
     if(pocket.twoWays&&pocket.moments.every(m=>m.moves))pairPractice(pocket)
+    else if(pocket.moments[0]?.approach)runPractice(pocket,'guided',JSON.parse(document.getElementById('laterScoop')?.textContent||'null'))
     else if(first>=0)callPage(pocket,first)
     else lessonPage(pocket,true)
   }else if(document.getElementById('startRound'))twoKitchens()
   else if(document.getElementById('startCheck'))timingExample()
+  else if(document.getElementById('startFold')){home();pastryPractice()}
   else if(document.getElementById('startPour'))glassPage()
   else home()
 }catch(err){

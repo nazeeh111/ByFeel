@@ -10,20 +10,27 @@ import {measure} from './gauge.mjs'
 import {situation} from './rules.mjs'
 import {showPalette,tryColor} from './color.mjs'
 import {movePreview} from './trace.mjs'
+import {rehearseScoop} from './next-scoop.mjs'
+import {canCoachPass} from './approach.mjs'
+import {passRecord,passQuiz} from './pass-view.mjs'
+import {placeRecord,tryLine} from './place-view.mjs'
+import {testPass} from './rewind.mjs'
 import {decisionPage} from './decision.mjs'
 import {compareSigns} from './contrast.mjs'
 
-export function momentView(m,i) {
+export function momentView(m,i,illustration=false) {
   return `<article class="sheet stack">
     <div class="row"><h2>Moment ${i+1} · ${cueNames[m.sense]}</h2>
     ${m.at!==null?`<span class="small">${stamp(m.at)} · ${observations[m.reason]}</span>`:''}</div>
+    ${m.place?placeRecord(m.place)+btn('Check my line','tryLine'+i,'primary noPrint','edit'):''}
+    ${m.approach?passRecord(m.approach,illustration===true)+(canCoachPass(m.approach)?btn('Check my direction','testPass'+i,'secondary noPrint','film'):''):''}
     ${m.replay?replayBlock(m.replay,m.cue):''}
     ${m.replay&&m.stills.length?`<details><summary>Compare stills</summary>${frames(m)}</details>`:frames(m)}
     ${audible(m)}
     ${m.glass?glassRecord(m.glass)+(!m.glass.confirmed?'':btn('Try another glass','adaptGlass'+i,'primary')):''}
     ${showPalette(m)}
     ${m.moves?`<div class="actions">${m.moves.map(movePreview).join('')}<span class="small">Solid dot to open circle</span></div>`:''}
-    ${m.sense==='show'&&!m.stills.length&&!m.replay?'<p class="note">The maker chose a visual comparison, but the pictures were left out of this copy. Ask for a demonstration.</p>':''}
+    ${m.sense==='show'&&!m.stills.length&&!m.replay&&!m.approach?'<p class="note">The maker chose a visual comparison, but the pictures were left out of this copy. Ask for a demonstration.</p>':''}
     <blockquote class="preserve">${esc(m.cue)}</blockquote>
     <dl>
       <dt>When you notice it</dt><dd class="preserve">${esc(m.action)}</dd>
@@ -132,7 +139,8 @@ export function differenceLab(root,open) {
   draw()
 }
 
-export function practice(root,lesson,mode,exit,log){
+export function practice(root,lesson,mode,exit,log,revise=null,more=null){
+  const test=(m,i)=>testPass(m,revise?words=>revise(i,words):null)
   const recall=mode==='recall'
   let index=0,own=''
   const header=`<div class="heading"><div><h1>${esc(lesson.title)}</h1><p>${lesson.by?attribution(lesson)+' · ':''}${recall?'From memory':'Guided practice'}${lesson.credit?' · Illustrative cues':lesson.example?' · Example':''}</p></div>
@@ -146,6 +154,28 @@ export function practice(root,lesson,mode,exit,log){
   function next(){
     if(index>=lesson.moments.length)return outcome()
     const m=lesson.moments[index]
+    if(m.place){
+      paint(`<section class="sheet stack">
+        <h2>Where would the line go?</h2>
+        <p>${esc(m.action)} Start at ${esc(m.place.edge)}.</p>
+        <p>Try it from memory before you look. You can check a photo of your work or simply picture the line.</p>
+        ${btn('Try on my photo','privateLine','primary','edit')}${btn('Show the cue','seeLine','secondary')}</section>`)
+      bind({privateLine:()=>tryLine(m),seeLine:()=>reveal()},root)
+      return
+    }
+    if(m.approach?.rule==='paused'){
+      paint(`<section class="sheet stack">
+        <h2>This move has an exception</h2>
+        <p class="preserve">${esc(m.action)}</p>
+        <p>The direction was misleading in a later attempt. What else would you check?</p>
+        ${btn('Review the exception','reviewException','primary')}</section>`)
+      bind({reviewException:()=>reveal()},root)
+      return
+    }
+    if(m.approach){
+      paint('')
+      return passQuiz($('#session'),m,reveal,!!lesson.credit)
+    }
     if(m.replay?.calls){
       return decisionPage(root,m.replay,{example:!!lesson.credit,onExit:exit,afterPractice:()=>reveal()})
     }
@@ -172,22 +202,27 @@ export function practice(root,lesson,mode,exit,log){
       speak:()=>speak(text||'Compare the picture with the moment you remember.'),
       test:()=>portionCoach($('#session'),lesson,next)},root)
   }
-  function reveal(right){
+  function reveal(right,answer=''){
     const m=lesson.moments[index]
-    paint(`${right!==undefined?`<p class="note">${right?'That matches the maker’s choice.':'The maker chose differently. Compare the two signs.'}</p>`:''}
-      ${momentView(m,index)}
+    const response=lesson.credit?'The example uses a different pass. ':'The maker chose differently. '
+    paint(`${answer?`<p class="note" role="status">${right===true?'That matches. ':right===false?response:''}${lesson.credit?'Illustrative choice':'Recorded choice'} · <strong>${esc(answer)}</strong></p>`:right!==undefined?`<p class="note">${right?'That matches the maker’s choice.':'The maker chose differently. Compare the two signs.'}</p>`:''}
+      ${more&&m.approach?`<div class="stack tight"><p>${esc(m.cue)} Watch what happens if the view flips.</p>${btn('Try a later scoop','anotherScoop','primary','practice')}</div>`:''}
+      ${momentView(m,index,!!lesson.credit)}
       <div class="actions">${btn('Read aloud','speak','plain','speaker')}
       ${m.shade?btn('Compare a photo','color'):''}
       ${lesson.kind==='yogurt'&&accepted(lesson.samples).length?btn('Adapt a spoonful','test'):''}</div>
       <p>Try this with your own materials. If the sign is missing, follow the maker’s check or pause.</p>
       ${btn(index+1<lesson.moments.length?'Next moment':'Compare my attempt','next','primary','arrow')}`)
     wireReplays(root,[m])
-    bind({['adaptGlass'+index]:()=>adaptPour(m.glass),['sync'+index]:()=>compareReplay(m),color:()=>tryColor(m),['signs'+index]:()=>compareSigns(m),speak:()=>speak([m.cue,m.action,m.adapt].join('. ')),test:()=>portionCoach($('#session'),lesson,()=>reveal(right)),
+    bind({anotherScoop:()=>{
+      paint('')
+      rehearseScoop($('#session',root),m,more,()=>reveal(right,answer))
+    },['tryLine'+index]:()=>tryLine(m),['testPass'+index]:()=>test(m,index),['adaptGlass'+index]:()=>adaptPour(m.glass),['sync'+index]:()=>compareReplay(m),color:()=>tryColor(m),['signs'+index]:()=>compareSigns(m),speak:()=>speak([m.cue,m.action,m.adapt].join('. ')),test:()=>portionCoach($('#session'),lesson,()=>reveal(right)),
       next:()=>{index++;next()}},root)
   }
   function outcome(){
     paint(`${recall?`<h2>Compare with the maker</h2>${own?`<p class="note">You noticed “${esc(own)}”</p>`:''}
-      ${lesson.moments.map(momentView).join('')}`:''}
+      ${lesson.moments.map((m,i)=>momentView(m,i,!!lesson.credit)).join('')}`:''}
       <form id="reflection" class="stack">
         <fieldset><legend>How close was your attempt?</legend>
           ${[['close','Close to the maker’s result'],['different','Something was different'],['unsure','I’m not sure yet']].map(([v,s])=>`<label class="check"><input type="radio" name="result" required value="${v}">${s}</label>`).join('')}
@@ -198,7 +233,7 @@ export function practice(root,lesson,mode,exit,log){
         <div class="actions"><button class="primary">Save practice note</button>${btn('Finish without saving','exit','link')}</div>
       </form>`)
     if(recall)wireReplays(root,lesson.moments)
-    lesson.moments.forEach((m,i)=>bind({['adaptGlass'+i]:()=>adaptPour(m.glass),['sync'+i]:()=>compareReplay(m),['signs'+i]:()=>compareSigns(m)},root))
+    lesson.moments.forEach((m,i)=>bind({['tryLine'+i]:()=>tryLine(m),['testPass'+i]:()=>test(m,i),['adaptGlass'+i]:()=>adaptPour(m.glass),['sync'+i]:()=>compareReplay(m),['signs'+i]:()=>compareSigns(m)},root))
     $('#reflection').onsubmit=e=>{
       e.preventDefault()
       const form=new FormData(e.target)
@@ -216,6 +251,8 @@ export function practice(root,lesson,mode,exit,log){
       ${btn('Reveal the lesson','reveal','primary')}`)
       bind({reveal:()=>{own=$('[name=noticed]',root).value.trim();outcome()}},root)
     }},root)
+  }else if(lesson.example&&lesson.moments.length===1&&lesson.moments[0].approach){
+    next()
   }else{
     paint(`<div class="sheet stack"><h2>The written instruction</h2><blockquote>${esc(lesson.instruction)}</blockquote>
       <p>Make your own call before you reveal the maker’s response. Compare the result in your kitchen.</p>

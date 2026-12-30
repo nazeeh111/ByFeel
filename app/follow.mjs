@@ -6,7 +6,7 @@ export function luminance(rgba) {
   for(let i=0;i<result.length;i++)result[i]=(rgba[i*4]*77+rgba[i*4+1]*150+rgba[i*4+2]*29)>>8
   return result
 }
-function template(img,w,h,x,y,r=8){
+export function template(img,w,h,x,y,r=8){
   x=Math.round(x);y=Math.round(y)
   if(x<r||y<r||x>=w-r||y>=h-r)return null
   let total=0,total2=0
@@ -19,7 +19,7 @@ function template(img,w,h,x,y,r=8){
   if(sigma<5*Math.sqrt(values.length))return null
   return {weights:Float32Array.from(values,v=>(v-avg)/sigma),offsets,r}
 }
-function normalized(patch,pixels,center){
+export function normalized(patch,pixels,center){
   const {weights,offsets}=patch
   let a=0,b=0,res=0
   for(let k=0;k<weights.length;k++){

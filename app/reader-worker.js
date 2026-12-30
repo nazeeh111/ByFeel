@@ -59,8 +59,16 @@
     // An absent or incompatible audio stream never blocks a visual lesson.
     try{
       core.reset()
-      core.setProgress(()=>{})
-      core.setTimeout(120000)
+      // Use the same bounded decode budget as the video. The visual pass
+      // may already have used several minutes on a low-power device.
+      // Keep the parent watchdog informed while audio is still progressing.
+      let second=-1
+      core.setProgress(({time})=>{
+        if(!Number.isFinite(time))return
+        const now=Math.min(20,Math.floor(time/1e6))
+        if(now>second){second=now;stageReader('frames')}
+      })
+      core.setTimeout(1200000)
       const code=await core.exec(...input,'-map','0:a:0','-t',String(files.length/8),
         '-vn','-sn','-dn','-ac','1','-ar','16000','-f','s16le','/cue.pcm')
       if(code===0){

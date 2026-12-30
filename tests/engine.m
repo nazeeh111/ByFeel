@@ -64,8 +64,8 @@ int main(int argc,const char **argv){
     NSString *path=card?@"dist/Corn kitchen card.html":runtime?@"BY FEEL.html":@"dist/BY FEEL.html";
     NSString *starter=NSProcessInfo.processInfo.environment[@"STARTER"];
     if(starter){
-      NSArray *pages=@[@"BY FEEL",@"Your moment",@"One pour",@"Two kitchens",@"Folding the corn",
-        @"Just right",@"One spoon",@"Two rhythms",@"Mira’s dip",@"Toast",@"Corn kitchen card"];
+      NSArray *pages=@[@"BY FEEL",@"Your moment",@"One pour",@"One fold",@"Two kitchens",@"Folding the corn",
+        @"Just right",@"One spoon",@"Two passes",@"Two rhythms",@"Mira’s dip",@"Toast",@"Corn kitchen card"];
       if(![pages containsObject:starter]||runtime||card!=[starter isEqualToString:@"Corn kitchen card"])return 14;
       path=[NSString stringWithFormat:@"dist/%@.html",starter];
     }
@@ -126,6 +126,21 @@ int main(int argc,const char **argv){
         }
         NSString *tests=[NSString stringWithContentsOfFile:@"tests/screens.js" encoding:NSUTF8StringEncoding error:NULL];
         js(view,tests);
+        if(NSProcessInfo.processInfo.environment[@"BOARD_PHOTOS"]){
+          NSDictionary *pictures=@{@"left02":@"work/boards/left02.jpg",@"right04":@"work/boards/right04.jpg",
+            @"cover":@"app/assets/spoon.jpg"};
+          js(view,@"window.photoExamples={}");
+          for(NSString *k in pictures){
+            NSData *item=[NSData dataWithContentsOfFile:pictures[k]];
+            if(!item.length||item.length>2000000)return 22;
+            js(view,[NSString stringWithFormat:@"window.photoExamples.%@='%@'",k,[item base64EncodedStringWithOptions:0]]);
+          }
+          NSData *boardData=[NSData dataWithContentsOfFile:@"reports/board-points.json"];
+          NSArray *points=[NSJSONSerialization JSONObjectWithData:boardData options:0 error:NULL][@"right04"];
+          if(points.count!=54)return 23;
+          NSString *coords=[[NSString alloc] initWithData:[NSJSONSerialization dataWithJSONObject:points options:0 error:NULL] encoding:NSUTF8StringEncoding];
+          js(view,[NSString stringWithFormat:@"window.testPoints=%@",coords]);
+        }
         if(sample){
           NSData *bytes=[NSData dataWithContentsOfFile:allowed[sample]];
           if(!bytes.length||bytes.length>9000000)return 8;
@@ -133,14 +148,20 @@ int main(int argc,const char **argv){
           if(NSProcessInfo.processInfo.environment[@"FORCE"])js(view,@"window.forceCompatibility=true");
           js(view,[NSString stringWithFormat:@"window.uploadBytes='%@';window.formatForTest='%@';window.signalTest=%@",[bytes base64EncodedStringWithOptions:0],ext,([sample isEqualToString:@"signal"]||[sample isEqualToString:@"pour"])?@"true":@"false"]);
         }
-        NSString *suite=NSProcessInfo.processInfo.environment[@"SCREENS"] ?: @"home,glass,line,secondglass,blindline,matched,story,mylesson,demo,measureglass,savedglass,rehearsal,without,clearglass,falseguess,offtarget,keepdifference,learnexception,leaveexception,lesson,share,privacy,compare,yogurt,spoonmeasure,calibration,recall,reflect,swirl,correction,noguide,capture,memory,interview,save,edit,erase,video,media,decision,pictures,kept,point,before,middle,after,end,pair,crop,preview,replay,finish,resend,clean,spoon,choosecall,tellcalls,tryrecord,firstcall,firstlook,passphone,secondcall,secondlook,bothcalls,checkcalls,keepcalls,sendcalls,removechoices,clearcalls,askvideo,fastcrop,faststrip,fastask,oneturn,fastkeep,fastlesson,fasttest,fastclean,rhythms,tryrhythm,switchrhythm,checkrhythm,blindrhythm,buildways,firstpath,secondpath,paired,pairfile,clearpair,rounds,samecook,helped,samplesigns,dipprobe,unaided,firstmeasure,nextcook,latercheck,roundresult,logging,crossed,noscore,wipe,assigned,revealchoice,lockprobe,protect,makelock,importlock,passwrong,passright,readable,lockclear,momentdemo,readytest,readnow,windowsetup,windowask,ingap,checkearly,earlyanswer,contradict,certainly,keepwindow,reopenwindow,erasewindow,closervideo,closercrop,closerstrip,closerask,midpoint,quarter,onehit,insidereview,insidekeep,insideprint,insideclean,returnstart,returnmake,rechoose,returnpass,returnjudge,returnreview,returnmore,returnfirst,returnsecond,returnpair,returnopen,replyfile,replydigits,replyrepeat,replyincorrect,replycorrect,replyanother,replyboth,replydone";
+        NSString *suite=NSProcessInfo.processInfo.environment[@"SCREENS"] ?: @"home,glass,line,secondglass,blindline,matched,story,mylesson,demo,measureglass,savedglass,rehearsal,without,clearglass,falseguess,offtarget,keepdifference,learnexception,leaveexception,lesson,share,privacy,compare,yogurt,spoonmeasure,calibration,recall,reflect,swirl,correction,noguide,capture,memory,interview,save,edit,erase,video,media,decision,pictures,kept,point,before,middle,after,end,pair,crop,preview,replay,finish,resend,clean,spoon,choosecall,tellcalls,tryrecord,firstcall,firstlook,passphone,secondcall,secondlook,bothcalls,checkcalls,keepcalls,sendcalls,removechoices,clearcalls,askvideo,fastcrop,faststrip,fastask,oneturn,fastkeep,fastlesson,fasttest,fastclean,rhythms,tryrhythm,switchrhythm,checkrhythm,blindrhythm,buildways,firstpath,secondpath,paired,pairfile,clearpair,rounds,samecook,helped,samplesigns,dipprobe,unaided,firstmeasure,nextcook,latercheck,roundresult,logging,crossed,noscore,wipe,assigned,revealchoice,lockprobe,protect,makelock,importlock,passwrong,passright,readable,lockclear,momentdemo,readytest,readnow,windowsetup,windowask,ingap,checkearly,earlyanswer,contradict,certainly,keepwindow,reopenwindow,erasewindow,closervideo,closercrop,closerstrip,closerask,midpoint,quarter,onehit,insidereview,insidekeep,insideprint,insideclean,returnstart,returnmake,rechoose,returnpass,returnjudge,returnreview,returnmore,returnfirst,returnsecond,returnpair,returnopen,replyfile,replydigits,replyrepeat,replyincorrect,replycorrect,replyanother,replyboth,replydone,twins,backbeat,passanswer,mirrored,mirrortest,mirrorback,myvideo,ownmark,owncheck,markoptions,ownresult,passclose,twinvideo,pairbegin,pairdots,betweenframes,pairearly,pairreturn,pairlater,pairproof,pairkept,pairredact,pairclear,freshstart,freshdots,freshearlier,freshother,freshcheck,freshblind,freshrevise,freshresult,freshexception,freshclear,boardstart,boardview,boardside,edgevideo,edgeopen,edgetap,edgelead,edgeother,edgekeep,edgeshare,edgeattempt,edgemark,edgecheck,edgefeedback,edgedone,foldbegin,folddrawing,foldmargin,foldblank,foldchoice,foldreveal,foldrepeat,foldproportion,foldspecial,folddone,linefilm,linemark,linecheck,linedeep,linerule,linekept,lineshare,linepractice,lineedit,linewithout,linedone,foldtest,foldcap,foldready,foldone,foldtwo,foldthree,foldfour,foldchange,foldretry,foldcopy,foldfinish";
         for (NSString *label in [suite componentsSeparatedByString:@","]){
           if([label rangeOfCharacterFromSet:[[NSCharacterSet lowercaseLetterCharacterSet] invertedSet]].location!=NSNotFound)return 10;
           NSString *result=js(view,[NSString stringWithFormat:@"window.checkScreen('%@')",label]);
           printf("TEST %d %s\n",width,result.UTF8String);
           fflush(stdout);
           if(![result containsString:@"\"pass\":true"]){shot(view,width,@"failed");errors++;break;}
-          if([label isEqualToString:@"video"]||[label isEqualToString:@"askvideo"]||[label isEqualToString:@"closervideo"]||[label isEqualToString:@"pictures"]||[label isEqualToString:@"upload"]){
+          if([@[@"lineupload",@"linesave",@"linezoom",@"pairphotos"] containsObject:label]){
+            for(int n=0;n<160;n++){
+              if([js(view,@"String(!!document.querySelector('#sheetFrame,dialog [name=depth],dialog .error:not([hidden])'))") isEqualToString:@"true"])break;
+              spin(.05);
+            }
+          }
+          if([label isEqualToString:@"linefilm"]||[label isEqualToString:@"twinvideo"]||[label isEqualToString:@"edgevideo"]||[label isEqualToString:@"video"]||[label isEqualToString:@"askvideo"]||[label isEqualToString:@"closervideo"]||[label isEqualToString:@"pictures"]||[label isEqualToString:@"upload"]){
             NSString *prior=nil;
             for(int n=0;n<(runtime?13800:140);n++){
               if(runtime&&n%12==0){
@@ -149,6 +170,14 @@ int main(int argc,const char **argv){
               }
               if([js(view,@"String(!!document.querySelector('[data-act=mark], [data-act=finish], #mediaError:not([hidden]), #describe .error:not([hidden]), #reading ~ .error:not([hidden])'))") isEqualToString:@"true"])break;
               spin(.1);
+            }
+          }
+          if([@[@"myvideo",@"owncheck",@"pairdots",@"pairearly",@"freshstart",@"freshdots",@"freshearlier",@"phonedots",@"edgetap",@"edgelead",@"edgeattempt",@"edgemark"] containsObject:label]){
+            NSString *watch=([label isEqualToString:@"myvideo"]||[label isEqualToString:@"freshstart"]||[label isEqualToString:@"edgeattempt"])?@"!!document.querySelector('#passFrame')":
+              ([label isEqualToString:@"pairearly"]||[label isEqualToString:@"freshearlier"]||[label isEqualToString:@"edgelead"])?@"!!document.querySelector('#landingTime, [data-act=byHand]')":@"!!document.querySelector('#leadTime')";
+            for(int n=0;n<180;n++){
+              if([js(view,[NSString stringWithFormat:@"String(%@||!!document.querySelector('dialog .error:not([hidden])'))",watch]) isEqualToString:@"true"])break;
+              spin(.05);
             }
           }
           if([@[@"makelock",@"importlock",@"passwrong",@"passright"] containsObject:label]){

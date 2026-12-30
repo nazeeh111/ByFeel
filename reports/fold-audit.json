@@ -1,0 +1,10 @@
+{
+  "scope": "Conditional arithmetic check. Every integer pair in both answer bands against both alternative quantities for the proposed sizes.",
+  "sha256": {
+    "reports/fold-replay.json": "89ab5c82801d070432f79a4c4af44e23fccfb3fd5d501a36487ff4ecb981c976",
+    "reports/placement-audit.json": "d2019a2b0edf4ff321b3c758508e85aaa570853ff8c112f275861585523fb215",
+    "research/check-folds.py": "e9d85ad07a8d8d42ea712cd05745db557a711d65b35bc1e40fb8d39710aa2d62"
+  },
+  "plans": 7451,
+  "integerComparisons": 35071062
+}

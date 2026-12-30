@@ -1,0 +1,561 @@
+{
+  "scope": "Assistant annotations of four object motions in public CoMaD human-human video. Repeated pictures, no intent or skill ratings.",
+  "sha256": {
+    "app/follow.mjs": "becf127f202cd89db9044f59e729b59ec827cf7ad5501821b475207efbc96e9c",
+    "app/pass-search.mjs": "15ffbaf816d1928b9377347a900a47846c22aa1db450416825d42c3b73746ab6",
+    "app/other-pass.mjs": "bdc55db450598399ebb77a68248c307eafbd7b1deea2496f5fd3bb324a129789",
+    "app/reacquire.mjs": "9185db2e202ee41f8c6fc585c69f5e693a2d8467ac070e32ba550f3f20b1c89c",
+    "app/spot-color.mjs": "d591cc1ecbdbe3a882f70101b5991b87826beb1b8c96328643c7e57788a2d6db",
+    "app/approach.mjs": "4e6a8ec9d3d042b3bc158c956fb1bfd1c03ed58b5515871f6e95124430452dd8",
+    "app/view-angle.mjs": "9f5ec9fb578c80fe3bbbc16276d75fccb53cd88ed69de0c9c0f1c05dd6a15576",
+    "research/objects-inputs.py": "b2e113b1fa3ac2adc7e0a8efaee2673373b52ef91d1925384c817e5622ac0b38",
+    "research/objects-inputs.txt": "7109d5797d97c57f15d9ed9c68da09daa855b2cca81b815104ee93b5138e7faa",
+    "research/object-labels.mjs": "d646831e021bb590b0283028ac3c3d80d51e0f7a903fe3c19ca618cca6409f20",
+    "research/OBJECTS-PLAN.md": "902dd0a9630c97447c604b1239af45d2d04e28968c5de1bb2a1f5d6c4f3fe138",
+    "research/OBJECTS-EXTRA.md": "b34cc91871339ef20ee85da07c742ac2e1180bcb5e97f9da2e320ea8a0035d4c",
+    "research/objects.mjs": "62c984166b91039f9b55cd2c210333bc8c44782a1d81c56f381592222abc4007"
+  },
+  "tasks": {
+    "cabinet": {
+      "frames": 150,
+      "cropSHA256": "a9758e174281b62a74fd702c811922950b93f43072d68acbbd9d4f05f92eee23",
+      "marked": 16,
+      "eligible": 12,
+      "rows": {
+        "earlier": {
+          "suggested": 3,
+          "unmarked": 0,
+          "sign": 3,
+          "within9": 1,
+          "joint6": 1,
+          "joint9": 1,
+          "joint12": 2
+        },
+        "still": {
+          "suggested": 3,
+          "unmarked": 0,
+          "sign": 0,
+          "within9": 0,
+          "joint6": 0,
+          "joint9": 0,
+          "joint12": 0
+        },
+        "fixed": {
+          "suggested": 8,
+          "unmarked": 0,
+          "sign": 2,
+          "within9": 1,
+          "joint6": 0,
+          "joint9": 0,
+          "joint12": 0
+        }
+      },
+      "cases": [
+        {
+          "frame": 117,
+          "via": "shape",
+          "prediction": {
+            "lead": 1,
+            "sign": true,
+            "distance": 5.83
+          },
+          "fixed": null
+        },
+        {
+          "frame": 118,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 48.27
+          }
+        },
+        {
+          "frame": 119,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 41.59
+          }
+        },
+        {
+          "frame": 120,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 14.32
+          }
+        },
+        {
+          "frame": 121,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 122,
+          "via": "shape",
+          "prediction": {
+            "lead": 2,
+            "sign": true,
+            "distance": 10.63
+          },
+          "fixed": null
+        },
+        {
+          "frame": 123,
+          "via": "shape",
+          "prediction": {
+            "lead": 3,
+            "sign": true,
+            "distance": 22.02
+          },
+          "fixed": {
+            "lead": 3,
+            "sign": true,
+            "distance": 22.02
+          }
+        },
+        {
+          "frame": 124,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": true,
+            "distance": 14.87
+          }
+        },
+        {
+          "frame": 125,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 126,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 15.13
+          }
+        },
+        {
+          "frame": 127,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 11.18
+          }
+        },
+        {
+          "frame": 128,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 8.54
+          }
+        }
+      ],
+      "exploratory": {
+        "eligible": 12,
+        "proposals": 0,
+        "complete": 0,
+        "events": [
+          {
+            "frame": 117,
+            "first": true
+          },
+          {
+            "frame": 118,
+            "first": false
+          },
+          {
+            "frame": 119,
+            "first": false
+          },
+          {
+            "frame": 120,
+            "first": false
+          },
+          {
+            "frame": 121,
+            "first": false
+          },
+          {
+            "frame": 122,
+            "first": false
+          },
+          {
+            "frame": 123,
+            "first": false
+          },
+          {
+            "frame": 124,
+            "first": false
+          },
+          {
+            "frame": 125,
+            "first": false
+          },
+          {
+            "frame": 126,
+            "first": false
+          },
+          {
+            "frame": 127,
+            "first": false
+          },
+          {
+            "frame": 128,
+            "first": false
+          }
+        ]
+      }
+    },
+    "cart": {
+      "frames": 174,
+      "cropSHA256": "fd2704798577e9b9ec5f744ab55bd52b33ddecccc2d958ce38630965246ada02",
+      "marked": 16,
+      "eligible": 6,
+      "rows": {
+        "earlier": {
+          "suggested": 0,
+          "unmarked": 0,
+          "sign": 0,
+          "within9": 0,
+          "joint6": 0,
+          "joint9": 0,
+          "joint12": 0
+        },
+        "still": {
+          "suggested": 0,
+          "unmarked": 0,
+          "sign": 0,
+          "within9": 0,
+          "joint6": 0,
+          "joint9": 0,
+          "joint12": 0
+        },
+        "fixed": {
+          "suggested": 3,
+          "unmarked": 0,
+          "sign": 0,
+          "within9": 1,
+          "joint6": 0,
+          "joint9": 0,
+          "joint12": 0
+        }
+      },
+      "cases": [
+        {
+          "frame": 97,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 98,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 99,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 66.37
+          }
+        },
+        {
+          "frame": 100,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 39.92
+          }
+        },
+        {
+          "frame": 101,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 102,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 1.41
+          }
+        }
+      ]
+    },
+    "handover": {
+      "frames": 300,
+      "cropSHA256": "7e8115cbe47f831b99a85e754bd4a864e0877215cf24db23c25b5fcfd247aaa8",
+      "marked": 13,
+      "eligible": 10,
+      "rows": {
+        "earlier": {
+          "suggested": 4,
+          "unmarked": 0,
+          "sign": 4,
+          "within9": 4,
+          "joint6": 3,
+          "joint9": 4,
+          "joint12": 4
+        },
+        "still": {
+          "suggested": 4,
+          "unmarked": 0,
+          "sign": 0,
+          "within9": 0,
+          "joint6": 0,
+          "joint9": 0,
+          "joint12": 0
+        },
+        "fixed": {
+          "suggested": 3,
+          "unmarked": 0,
+          "sign": 2,
+          "within9": 2,
+          "joint6": 2,
+          "joint9": 2,
+          "joint12": 2
+        }
+      },
+      "cases": [
+        {
+          "frame": 43,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 31.62
+          }
+        },
+        {
+          "frame": 44,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 45,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 46,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 47,
+          "via": "local texture",
+          "prediction": {
+            "lead": 1,
+            "sign": true,
+            "distance": 6.32
+          },
+          "fixed": null
+        },
+        {
+          "frame": 48,
+          "via": "shape",
+          "prediction": {
+            "lead": 2,
+            "sign": true,
+            "distance": 5.66
+          },
+          "fixed": null
+        },
+        {
+          "frame": 49,
+          "via": "local texture",
+          "prediction": {
+            "lead": 3,
+            "sign": true,
+            "distance": 4.47
+          },
+          "fixed": {
+            "lead": 3,
+            "sign": true,
+            "distance": 5.39
+          }
+        },
+        {
+          "frame": 50,
+          "via": "local texture",
+          "prediction": {
+            "lead": 3,
+            "sign": true,
+            "distance": 2
+          },
+          "fixed": {
+            "lead": 3,
+            "sign": true,
+            "distance": 2
+          }
+        },
+        {
+          "frame": 51,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        },
+        {
+          "frame": 52,
+          "via": "ask",
+          "prediction": null,
+          "fixed": null
+        }
+      ]
+    },
+    "tabletop": {
+      "frames": 114,
+      "cropSHA256": "dce0f6ebf955b9eb9c2809548963ee239b290f3926a266df4d4a0a7cd43fcdff",
+      "marked": 11,
+      "eligible": 7,
+      "rows": {
+        "earlier": {
+          "suggested": 6,
+          "unmarked": 0,
+          "sign": 6,
+          "within9": 4,
+          "joint6": 2,
+          "joint9": 4,
+          "joint12": 5
+        },
+        "still": {
+          "suggested": 6,
+          "unmarked": 0,
+          "sign": 0,
+          "within9": 0,
+          "joint6": 0,
+          "joint9": 0,
+          "joint12": 0
+        },
+        "fixed": {
+          "suggested": 5,
+          "unmarked": 0,
+          "sign": 3,
+          "within9": 5,
+          "joint6": 3,
+          "joint9": 3,
+          "joint12": 3
+        }
+      },
+      "cases": [
+        {
+          "frame": 77,
+          "via": "local texture",
+          "prediction": {
+            "lead": 1,
+            "sign": true,
+            "distance": 3
+          },
+          "fixed": null
+        },
+        {
+          "frame": 78,
+          "via": "local texture",
+          "prediction": {
+            "lead": 1,
+            "sign": true,
+            "distance": 9.06
+          },
+          "fixed": {
+            "lead": 3,
+            "sign": true,
+            "distance": 3.16
+          }
+        },
+        {
+          "frame": 79,
+          "via": "local texture",
+          "prediction": {
+            "lead": 2,
+            "sign": true,
+            "distance": 15
+          },
+          "fixed": null
+        },
+        {
+          "frame": 80,
+          "via": "shape",
+          "prediction": {
+            "lead": 2,
+            "sign": true,
+            "distance": 8.06
+          },
+          "fixed": {
+            "lead": 3,
+            "sign": true,
+            "distance": 1
+          }
+        },
+        {
+          "frame": 81,
+          "via": "shape",
+          "prediction": {
+            "lead": 3,
+            "sign": true,
+            "distance": 4
+          },
+          "fixed": {
+            "lead": 3,
+            "sign": true,
+            "distance": 4
+          }
+        },
+        {
+          "frame": 82,
+          "via": "shape",
+          "prediction": {
+            "lead": 4,
+            "sign": true,
+            "distance": 6.32
+          },
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 4.12
+          }
+        },
+        {
+          "frame": 83,
+          "via": "ask",
+          "prediction": null,
+          "fixed": {
+            "lead": 3,
+            "sign": false,
+            "distance": 6
+          }
+        }
+      ]
+    }
+  }
+}

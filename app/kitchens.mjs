@@ -4,6 +4,7 @@ import {widthPair} from './model.mjs'
 import {examples} from './book.mjs'
 import {eligibleSpoons,pairFit,switchScore,earlierRound} from './switch.mjs'
 import {portionCoach,momentView} from './practice.mjs'
+import {testPass} from './rewind.mjs'
 import {wireReplays,compareReplay} from './replay.mjs'
 import {compareSigns} from './contrast.mjs'
 import {adaptPour} from './glass-adapt.mjs'
@@ -139,7 +140,7 @@ export function kitchenRound(root,book,actions){
     layout('What the maker noticed',`<div class="actions">${btn('Back to the counter','backToWay','primary','back')}</div>
       ${l.moments.map(momentView).join('')}${btn('Back to the counter','backToWay','secondary')}`,{backToWay:task})
     wireReplays(root,l.moments)
-    l.moments.forEach((m,i)=>bind({['signs'+i]:()=>compareSigns(m),['sync'+i]:()=>compareReplay(m),['adaptGlass'+i]:()=>adaptPour(m.glass)},root))
+    l.moments.forEach((m,i)=>bind({['testPass'+i]:()=>testPass(m),['signs'+i]:()=>compareSigns(m),['sync'+i]:()=>compareReplay(m),['adaptGlass'+i]:()=>adaptPour(m.glass)},root))
   }
   function take(){
     const k=order[index]

@@ -30,7 +30,626 @@
   console.warn=(...args)=>{if(String(args[0]).startsWith('Local video reader'))readerMessages.push(args.join(' '));else note(...args)}
   window.addEventListener('error',e=>errorsForTest.push(e.message||'error'))
   window.addEventListener('unhandledrejection',e=>errorsForTest.push(String(e.reason)))
+  const dot=(name,x,y)=>{
+    const c=$(name),b=c.getBoundingClientRect()
+    c.dispatchEvent(new MouseEvent('click',{bubbles:true,clientX:b.left+b.width*x/c.width,clientY:b.top+b.height*y/c.height}))
+  }
+  const inDialog=s=>ok($('#dialog').innerText.includes(s),'Missing '+s+' in '+$('#dialog').innerText.slice(0,300))
+  const markOnSheet=(x,y)=>dot('#sheetFrame',3*x,3*y)
+  const putSheet=key=>{
+    const file=$('#sheetFile')
+    ok(file.disabled&&!$('#sheetPermission').checked,'no photo permission')
+    btn('#sheetPermission')
+    const data=new DataTransfer()
+    data.items.add(new File([Uint8Array.from(atob(window.photoExamples[key]),c=>c.charCodeAt(0))],key+'.jpg',{type:'image/jpeg'}))
+    file.files=data.files;file.dispatchEvent(new Event('change'))
+  }
+  const submitFold=(mode='truth')=>{
+    const root=$('.foldSession')
+    const next=root.innerText
+    ok(!next.includes('kept')&&!next.includes('Guide')&&!/8 cm|40%|proportion|fit one consistent|matched/.test(next.replace(/Mark \d of 4 · \d+ cm/i,'')),'premature evaluation')
+    const who=$('h3',root).textContent.includes('Sam')
+    const depth=Number($('.kicker',root).textContent.match(/(\d+) cm/)[1])
+    const share=mode==='truth'||mode==='adjust'?who:mode==='swap'?!who:false
+    const ticks=mode==='copy'?70:share?4*depth:80
+    if($('#paperMark',root)){
+      ok(!$('[name=foldDistance]',root).value,'paper response persisted')
+      fill('[name=foldDistance]',ticks/10,root);submit('#paperMark')
+    }else{
+      if(mode!=='adjust')ok(!$('#foldLine',root).getAttribute('d'),'previous mark visible')
+      fill('#foldRuler',ticks,root)
+      ok($('#foldLine',root).getAttribute('d'),'missing paper mark')
+      act('commitFold',root)
+    }
+  }
   window.cases={
+    foldtest(){
+      nav('practice');act('foldTest')
+      inDialog('Can you keep both ways distinct?')
+      inDialog('32 cm and 51 cm')
+      act('chooseFolds')
+      inDialog('two saved lessons');act('sampleFolds')
+    },
+    foldcap(){
+      $('#foldLimit').closest('details').open=true
+      fill('#foldLimit',30);ok($('#foldModes').hidden,'unfair comparison')
+      inDialog('leave room to copy')
+      fill('#foldLimit',120);inDialog('whole number')
+      fill('#foldUnit','in');inDialog('13 in and 22 in')
+      fill('#foldUnit','cm');inDialog('32 cm and 51 cm')
+      $('#foldLimit').closest('details').open=false
+    },
+    foldready(){
+      act('drawFolds');inDialog('Mark 1 of 4')
+      ok($('dialog').classList.contains('passPrivate'),'trials must cover background')
+      act('commitFold');inDialog('Tap the sheet or move')
+      window.notesBefore=localStorage.getItem('byfeel.notebook.1')
+    },
+    foldone(){
+      ok(!$('#foldLine').getAttribute('d'),'first mark visible')
+      const svg=$('.foldPaper'),p=svg.createSVGPoint()
+      p.x=111;p.y=103
+      const pos=p.matrixTransform(svg.getScreenCTM())
+      svg.dispatchEvent(new MouseEvent('click',{bubbles:true,clientX:pos.x,clientY:pos.y}))
+      ok($('#foldLine').hasAttribute('d'),'picture tap missed')
+      submitFold('adjust');inDialog('Mark 2 of 4')
+    },
+    foldtwo(){submitFold();inDialog('Mark 3 of 4')},
+    foldthree(){submitFold();inDialog('Mark 4 of 4')},
+    foldfour(){
+      submitFold();inDialog('Both ways stayed distinct')
+      ok(all('.foldSession h4').length===2,'no comparisons')
+      inDialog('20.4 cm');ok(all('.foldScale i').length===4,'missing estimates')
+    },
+    foldchange(){
+      act('newFolds')
+      const s=$('.foldSession .kicker').textContent
+      ok(!/32 cm|51 cm/.test(s),'reused test size')
+      for(let i=0;i<4;i++)submitFold('swap')
+      inDialog('The two ways changed places')
+    },
+    foldretry(){
+      act('reviewFolds')
+      act('makeFolds')
+      inDialog('Put the screen away')
+      ok(!$('#foldRuler')&&!$('.foldPaper'),'paper hint')
+    },
+    foldcopy(){
+      for(let i=0;i<4;i++)submitFold('copy')
+      inDialog('One mark for both makers')
+      ok(localStorage.getItem('byfeel.notebook.1')===window.notesBefore,'practice answers persisted')
+    },
+    foldfinish(){
+      act('endFolds');delete window.notesBefore
+      ok(!$('dialog').open,'answers remained open')
+      act('recall');act('foldTest')
+      ok(!$('#dialog').innerText.includes('8 cm')&&!$('#dialog').innerText.includes('Review both ways'),'hints before recall')
+      btn('#close');nav('home')
+    },
+    pairphotos(){
+      act('closeSheet');nav('capture')
+      fill('[name=by]','Sam')
+      act('photoLine')
+      putSheet('right04')
+    },
+    pairmarking(){
+      for(const i of [0,8,53,45,22])markOnSheet(...window.testPoints[i])
+      act('useSheet');fill('#depthSlider',40);act('checkDepth')
+      inDialog('Keep the same proportion')
+    },
+    pairrule(){
+      fill('[name=sheetEdge]','the left edge')
+      fill('[name=sheetAction]','Press a fold here.')
+      btn('#lineConsent');act('saveLine')
+      check('Review your lesson');act('finish');act('save')
+    },
+    pairborn(){
+      window.notesBefore=localStorage.getItem('byfeel.notebook.1')
+      nav('practice');act('foldTest')
+      ok($('#foldFirst').options.length===2,'unrelated line record')
+      fill('#foldSecond',0);act('useMakers')
+      inDialog('Use two different lessons')
+      fill('#foldSecond',1);act('useMakers')
+      inDialog('Check the task')
+    },
+    pairnames(){
+      btn('#foldSame');act('useMakers')
+      inDialog('Sam and Mira');inDialog('Try ')
+      ok(!$('.foldSession details').open,'personal review exposed by default')
+      act('makeFolds')
+    },
+    pairpaper(){
+      submitFold();submitFold()
+      inDialog('Mark 3 of 4')
+    },
+    pairwrites(){
+      submitFold();submitFold()
+      inDialog('Both ways stayed distinct')
+      ok(localStorage.getItem('byfeel.notebook.1')===window.notesBefore,'answers went into notebook')
+    },
+    pairreads(){
+      const checks=all('.foldSession h4').map(el=>el.textContent).sort()
+      ok(checks.join(' ')==='Mira Sam','maker labels shifted')
+      act('reviewFolds');act('drawFolds')
+      for(let i=0;i<4;i++)submitFold('start')
+      inDialog('One mark for both makers')
+    },
+    pairpaperend(){
+      act('endFolds');delete window.notesBefore;nav('home')
+      for(let j=0;j<2;j++){
+        const saved=JSON.parse(localStorage.getItem('byfeel.notebook.1')).lessons[0]
+        btn('[data-id="'+saved.id+'"]')
+        act('delete');act('ok',$('dialog'))
+      }
+      check('Your notebook is empty')
+    },
+    guidehands(){
+      act('duoFolds')
+      inDialog('32 cm and 51 cm');act('drawFolds')
+      for(let i=0;i<4;i++)submitFold()
+      inDialog('Both ways stayed distinct')
+      ok(all('.foldScale i').every(s=>s.offsetWidth>0),'missing bands')
+      act('endFolds')
+    },
+    guidefold(){inDialog('One fold, three ways');ok($('#startFold')&&$('#dialog').open,'missing example')},
+    foldbegin(){
+      nav('compare');act('pastry')
+      inDialog('One fold, three ways')
+      ok(!$('#depthSlider'),'second choice leaked')
+    },
+    folddrawing(){
+      act('deeper');inDialog('twice as deep')
+      ok(!$('#newDepth').getAttribute('d'),'first guess set')
+      act('checkDepth');inDialog('Mark the deeper sheet')
+      fill('#depthSlider',20)
+      ok(!$('#dialog').innerText.includes('same gap'),'suggestion leaked')
+    },
+    foldmargin(){
+      act('checkDepth');inDialog('Keep the same gap from the starting edge')
+      inDialog('40 cm');inDialog('20%')
+    },
+    foldblank(){
+      act('newAngle');inDialog('30 cm')
+      ok($('[data-act=useSheet]').disabled,'line already chosen')
+      ok(!$('#dialog').innerText.includes('27%'),'target leaked')
+    },
+    foldchoice(){
+      markOnSheet(140,116)
+      ok(!$('[data-act=useSheet]').disabled,'placed mark missing')
+      inDialog('Your choice is still private')
+    },
+    foldreveal(){
+      act('useSheet');inDialog('farther from the starting edge');inDialog('about 27%')
+      ok(!$('#sheetFrame').hasAttribute('tabindex'),'active after reveal')
+    },
+    foldrepeat(){
+      act('changeRecipe');fill('#depthSlider',40);act('checkDepth')
+      inDialog('Keep the same proportion');act('newAngle')
+      markOnSheet(140,81)
+    },
+    foldproportion(){
+      act('useSheet');inDialog('too close to tell apart');inDialog('about 40%')
+    },
+    foldspecial(){
+      act('changeRecipe');fill('#depthSlider',92);act('checkDepth')
+      inDialog('This line changed differently');act('againDepth')
+      fill('#depthSlider',70);act('checkDepth')
+      inDialog('Keep the same gap from the opposite edge');act('newAngle')
+      markOnSheet(140,54);act('useSheet')
+      inDialog('nearer the starting edge');inDialog('about 60%')
+    },
+    folddone(){act('closeSheet');nav('home')},
+    linefilm(){this.askvideo()},
+    linemark(){
+      act('filmLine');inDialog('Tap a corner')
+      markOnSheet(14,13);markOnSheet(270,13);markOnSheet(270,145)
+      markOnSheet(14,145);markOnSheet(5,10)
+      inDialog('Check the corner order')
+      ok($('[data-act=useSheet]').disabled,'accepted outside tap')
+    },
+    linecheck(){
+      act('undoSheet')
+      const frame=$('#sheetFrame')
+      for(const key of ['ArrowDown','Enter'])frame.dispatchEvent(new KeyboardEvent('keydown',{key,bubbles:true}))
+      ok(!$('[data-act=useSheet]').disabled,'keyboard control')
+      markOnSheet(136,66);inDialog('Allowing for small slips')
+    },
+    linedeep(){
+      act('useSheet');fill('#depthSlider',40);act('checkDepth')
+      inDialog('Keep the same proportion');ok(!$('[name=depth]'),'unnecessary measurements')
+      fill('[name=sheetEdge]','the green edge');fill('[name=sheetAction]','Make a crease.')
+      act('saveLine');inDialog('Check with the maker')
+    },
+    linerule(){
+      btn('#lineConsent');act('saveLine')
+      check('Review your lesson');check('Where the line goes')
+      ok(!$('dialog').open,'line dialog remained')
+    },
+    linekept(){act('finish');act('save');check('Check my line')},
+    lineshare(){
+      act('share')
+      const l=()=>JSON.parse($('#jsonView').textContent).moments[0]
+      ok(!$('#withLines').checked&&!l().place,'placement permission')
+      ok(l().cue.includes('green edge'),'words did not travel')
+      btn('#withLines')
+      const p=l().place
+      ok(p.rule==='share'&&p.answer===40&&!p.corners&&!p.image&&!p.marks,'extra metadata')
+      ok(!$('#jsonView').textContent.includes('data:image'),'frame included')
+      btn('#close')
+    },
+    linepractice(){
+      act('start');check('The written instruction');act('start')
+      check('Where would the line go?')
+      ok(!story().includes('about 40%'),'showed memory cue')
+      act('privateLine');inDialog('whole sheet')
+      act('byHand');fill('[name=depth]',30);act('measureLine')
+      inDialog('30.0 cm sheet');act('doneMeasure')
+      act('seeLine');check('Where the line goes');act('exit')
+      act('recall');check('Put the screen away')
+      ok(!story().includes('Make a crease'),'reveal before attempt')
+      act('return');act('reveal');act('tryLine0');inDialog('whole sheet');btn('#close');act('exit')
+    },
+    lineedit(){
+      act('edit')
+      ok(!!$('[name=removePlace]'),'cannot remove line')
+      fill('[name=action]','Do this instead.')
+      submit('#edit')
+    },
+    linewithout(){
+      ok(!$('[data-act=tryLine0]'),'kept stale automatic advice')
+      act('save');act('share')
+      ok(!$('#withLines'),'kept a removed guide');btn('#close')
+    },
+    linedone(){this.fastclean()},
+    lineupload(){
+      nav('capture');fill('[name=by]','Mira');act('photoLine');putSheet('left02')
+    },
+    linephoto(){
+      inDialog('Tap a corner')
+      markOnSheet(115,160);markOnSheet(113,35);markOnSheet(243,60)
+      markOnSheet(197,178);markOnSheet(154,120)
+      inDialog('Allowing for small slips')
+    },
+    linepermit(){
+      act('useSheet');inDialog('twice as deep')
+      fill('#depthSlider',20);act('checkDepth')
+      inDialog('same gap from the starting edge')
+      fill('[name=sheetEdge]','the left edge');fill('[name=sheetAction]','Press a fold here.')
+      btn('#lineConsent');act('saveLine');inDialog('Enter the distance')
+    },
+    linedepth(){
+      fill('[name=depth]',20);act('saveLine');check('Review your lesson')
+      check('20 cm');check('same gap from the starting edge')
+      act('finish');act('save');act('share');btn('#withLines')
+      const text=$('#jsonView').textContent
+      ok(text.includes('"tenths": 200')&&!text.includes('left02')&&!text.includes('data:image'),'record')
+      const {low,mark,high,rule,answer,scale}=JSON.parse(text).moments[0].place
+      btn('#close')
+      return {low,mark,high,rule,answer,scale}
+    },
+    placeruler(){
+      act('tryLine0');act('byHand')
+      fill('[name=depth]',5);act('measureLine');inDialog('may not fit')
+      fill('[name=depthUnit]','in');fill('[name=depth]',18);act('measureLine')
+      inDialog('from the left edge');inDialog('18.0 in sheet')
+      const s=$('#dialog h3').textContent
+      ok(/^About 3[.][012] in/.test(s),'inch conversion')
+      act('doneMeasure')
+      return {ruler:s.split(' ')[1]}
+    },
+    linesave(){
+      act('tryLine0');inDialog('Where would you put the line?')
+      putSheet('right04')
+    },
+    linefile(){
+      inDialog('How deep is your sheet?')
+      fill('[name=depth]',5);act('myDepth');inDialog('might not fit')
+      fill('[name=depth]',30);act('myDepth')
+      inDialog('Tap a corner')
+      for(const i of [0,8,53,45,40])markOnSheet(...window.testPoints[i])
+      inDialog('Your choice is still private')
+    },
+    linetry(){
+      act('useSheet')
+      inDialog('farther from the starting edge')
+      inDialog('Try moving toward')
+      return {guide:$('#dialog').innerText.match(/guide is about (\d+)%/)[1]}
+    },
+    linecompare(){
+      act('againPlace');ok(!$('#dialog').innerText.includes('guide is about'),'answer retained')
+      for(const i of [0,8,53,45,13])markOnSheet(...window.testPoints[i])
+      act('useSheet');inDialog('too close to tell apart')
+    },
+    linephotoend(){act('closeSheet');this.fastclean()},
+    linezoom(){nav('capture');act('photoLine');putSheet('cover')},
+    linefine(){
+      const h=$('#sheetFrame').height/3
+      for(const p of [[22,19],[262,19],[262,h-20],[22,h-20],[142,Math.round(h*.5)]])markOnSheet(...p)
+      ok(!$('[data-act=fineSheet]').hidden,'no magnified request')
+      act('fineSheet');inDialog('Closer look · your line')
+      ok($('[data-act=useFine]').disabled,'zoom complete before new mark')
+      markOnSheet(144,h/2)
+    },
+    lineexact(){
+      act('useFine');inDialog('Allowing for small slips')
+      act('fineSheet');inDialog('corner')
+      act('cancelFine');inDialog('Check the marks')
+    },
+    linezoomend(){btn('#close');nav('home')},
+    twins(){nav('practice');act('passes');check('Which pass would you choose?');ok(!story().includes('closer to the left edge'),'leaked answer')},
+    backbeat(){act('wind');check('A moment earlier');ok(all('#choices img').length===2,'need both passes')},
+    passanswer(){
+      act('wind');check('At the decision')
+      act('passBoth');check('The example uses a different pass')
+      check('the spoon came closer to the left edge')
+      ok(all('.passRecord img').length===4,'expected four')
+    },
+    mirrored(){
+      act('anotherScoop');check('The bowl is mirrored')
+      check('the right edge')
+      ok(getComputedStyle($('#choices img')).transform!=='none','exercise still faces the same way')
+      const rightReference=all('#choices rect').every(el=>+el.getAttribute('x')>220)
+      ok(rightReference,'reference did not move to other side')
+    },
+    mirrortest(){
+      act('wind');check('A moment earlier')
+      const dots=()=>all('#choices circle').map(el=>+el.getAttribute('cx'))
+      const before=dots()
+      act('wind')
+      const later=dots()
+      ok((before[0]-later[0])*(before[1]-later[1])<0,'two strokes need opposite motion')
+      act(later[0]>before[0]?'passA':'passB')
+      check('You followed the change')
+      check('rule picks')
+    },
+    mirrorback(){act('backScoop');check('the spoon came closer to the left edge')},
+    freshstart(){if(!$("[data-act=testPass0]")){this.twins();this.backbeat();this.passanswer()}this.myvideo(true)},
+    freshdots(){
+      inDialog('Tap the spoon')
+      dot('#passFrame',124,133);dot('#passFrame',37,110)
+    },
+    freshearlier(){
+      fill('#leadTime',19);dot('#earlier',173,102)
+      act('verifyPass',$('dialog'))
+    },
+    freshother(){
+      if($('[data-act=byHand]'))act('byHand',$('dialog'))
+      fill('#landingTime',26);dot('#landing',140,117)
+      fill('#leadTime',25);dot('#earlier',94,158)
+      act('verifyPass',$('dialog'))
+      inDialog('Before you pass the phone')
+      ok(!$('#showPair').checked,'prechecked permission')
+      act('hideMyPass',$('dialog'));inDialog('Check permission')
+    },
+    freshcheck(){
+      btn('#showPair');act('hideMyPass',$('dialog'));inDialog('Pass the phone')
+      ok($('dialog').classList.contains('passPrivate'),'original page uncovered')
+      act('makerReady',$('dialog'))
+      inDialog('Which pass')
+      ok(!$('dialog').innerText.includes('closer to')&&!$('dialog').innerText.includes('predicted'),'prediction shown')
+      ok(all('#choices img',$('dialog')).length===2,'passes missing')
+    },
+    freshblind(){
+      act('wind',$('dialog'));act('passBoth',$('dialog'))
+      inDialog('old rule missed');inDialog('Both passes')
+      ok(!$('#pauseAgree').checked,'prechecked revision')
+      act('pauseRule',$('dialog'));inDialog('Check with the maker')
+    },
+    freshrevise(){
+      fill('[name=changeCue]','Feel the weight on the spoon first.',$('dialog'))
+      btn('#pauseAgree');act('pauseRule',$('dialog'))
+      check('A later example');check('Feel the weight');check('Revised');check('Back to the original')
+      ok(!$('[data-act=testPass0]'),'withdrawn direction still coaches')
+      ok(all('.passRecord img').length===4,'new photos leaked')
+    },
+    freshresult(){
+      act('save');act('share')
+      ok(!$('#withPasses').checked,'prechecked share')
+      const outgoing=()=>$('#jsonView').textContent
+      ok(!outgoing().includes('approach')&&outgoing().includes('A later example'),'text lost warning')
+      btn('#withPasses')
+      ok(outgoing().includes('paused')&&outgoing().includes('Feel the weight'),'pause lost')
+      ok(!outgoing().includes('attempt.byfeelclip')&&!outgoing().includes('Both passes'),'attempt leaked')
+      btn('#close')
+    },
+    freshexception(){
+      act('start')
+      check('This move has an exception')
+      ok(!$('#choices')&&!$('[data-act=testPass0]'),'paused rule tested')
+      act('reviewException');check('Feel the weight')
+      act('exit')
+    },
+    freshclear(){this.fastclean()},
+    myvideo(together=false){
+      act('testPass0')
+      if(together)btn('#withMaker')
+      ok(!$('#passConsent').checked&&$('#passFile').disabled,'skipped permission')
+      btn('#passConsent')
+      const data=new DataTransfer()
+      const {reel}=JSON.parse($('#kitchenExample').textContent)
+      data.items.add(new File([JSON.stringify(reel)],'attempt.byfeelclip',{type:'application/json'}))
+      const file=$('#passFile')
+      file.files=data.files;file.dispatchEvent(new Event('change'))
+    },
+    ownmark(){
+      inDialog('Tap the spoon')
+      fill('#passAt',3.25)
+    },
+    owncheck(){
+      dot('#passFrame',140,117);inDialog('Tap the left edge');dot('#passFrame',37,110)
+    },
+    markoptions(){
+      $('#otherInstants').open=true
+      ok(!$('#otherInstants').hidden,'manual options withheld')
+      const pictures=all('#timeChoices canvas')
+      ok(pictures.length===3,'missing earlier views')
+      dot('#timeChoices figure:last-child canvas',94,158)
+      ok(!$('#otherInstants').open&&+$('#leadTime').value===25,'tap not applied')
+      inDialog('Check the marks before seeing the direction')
+    },
+    ownresult(){
+      fill('#leadTime',25)
+      ok($('[data-act=verifyPass]').disabled,'filled a missing point')
+      dot('#earlier',94,158)
+      inDialog('Check the marks before seeing the direction')
+      act('verifyPass',$('dialog'));inDialog('The direction is reversed')
+      ok(!!$('[data-act=findReturn]'),'missing recheck')
+    },
+    passclose(){act('done',$('dialog'));act('exit');check('Two passes')},
+    twinvideo(){this.askvideo()},
+    phonebegin(){
+      ok($('#take').videoWidth>0,'no phone reader')
+      fill('#scrub',2.5);act('passes')
+    },
+    phonedots(){
+      const canvas=$('#passFrame')
+      ok(canvas&&canvas.width>=32,'missing camera canvas')
+      dot('#passFrame',canvas.width*.47,canvas.height*.60)
+      dot('#passFrame',canvas.width*.14,canvas.height*.50)
+    },
+    phoneproof(){
+      ok($('#leadTime')&&$('#landing').width>0&&$('#earlier').width>0,'failed to read a movie pair')
+      const data={width:$('#landing').width,height:$('#landing').height}
+      btn('#close')
+      return data
+    },
+    pairbegin(){
+      ok($('#take').duration===5,'sample input')
+      fill('#scrub',2.5)
+      act('passes')
+    },
+    pairdots(){
+      inDialog('Tap the moving part')
+      dot('#passFrame',124,133);inDialog('Tap a fixed')
+      act('untap',$('dialog'))
+      const c=$('#passFrame')
+      c.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowLeft'}))
+      c.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter'}))
+      inDialog('Tap a fixed');act('untap',$('dialog'))
+      dot('#passFrame',124,133);dot('#passFrame',37,110)
+    },
+    betweenframes(){
+      fill('#leadTime',16)
+      ok(!$('#seePass').hidden,'missing intervening pictures')
+      $('#seePass').open=true
+      fill('#betweenPass',18)
+      act('selectBefore',$('dialog'))
+      ok(+$('#leadTime').value===18&&$('[data-act=verifyPass]').disabled,'earlier mark was retained')
+    },
+    pairearly(){
+      fill('#leadTime',19);dot('#earlier',124,133)
+      ok($('[data-act=verifyPass]').disabled,'no change accepted')
+      inDialog('barely changes')
+      dot('#earlier',173,102);inDialog('closer to')
+      act('verifyPass',$('dialog'))
+    },
+    pairreturn(){
+      if($('[data-act=byHand]')){
+        const c=$('#otherChoices canvas')
+        ok(c,'no visual alternatives')
+        act('checkArrival',$('dialog'));inDialog('Return to the landing')
+        act('checkArrival',$('dialog'))
+        dot('#otherChoices canvas',138,117)
+      }
+      inDialog('Other pass')
+      fill('#landingTime',26);dot('#landing',140,117)
+      fill('#leadTime',25);dot('#earlier',94,158)
+      inDialog('farther');act('verifyPass',$('dialog'))
+      ok(!$('#passAgree').checked,'photo permission')
+      ok(all('.passEditor img').length===4,'all four photos')
+    },
+    pairlater(){
+      fill('[name=move]','Lift the spoon.')
+      fill('[name=part]','the spoon')
+      fill('[name=landmark]','the left edge')
+      btn('[name=rule][value=direction]')
+      submit('#passForm');ok($('#dialog').open,'accepted without permission')
+      btn('#passAgree');submit('#passForm')
+      check('Review your lesson')
+    },
+    pairproof(){
+      act('finish');act('save');act('share')
+      ok(!$('#withPasses').checked&&!$('#jsonView').textContent.includes('approach'),'paired marks exposed')
+      btn('#withPasses')
+      ok($('#sharing').innerText.includes('4 pictures'),'wrong count')
+      ok($('#jsonView').textContent.includes('approach'),'marks withheld')
+      btn('#close')
+    },
+    pairkept(){act('edit');ok(!!$('[name=removePass]'),'missing pass removal');fill('[name=action]','A different move.');submit('#edit')},
+    pairredact(){ok(!$('.passRecord')&&!$('[data-act=testPass0]'),'stale approval');act('save');act('share');ok(!$('#withPasses'),'still included');btn('#close')},
+    pairclear(){this.fastclean()},
+    boardstart(){
+      nav('compare');act('board');check('Which mark is closer?')
+      ok($('.edgeBoard')&&!$('#boardRow')&&!story().includes('three rows'),'grid answer visible')
+    },
+    boardview(){
+      act('leftDot');check('Mark 1 appears 65 pixels')
+      check('4 and 3 rows')
+      act('tilted');check('65 and 78 pixels');check('gap closing')
+    },
+    boardside(){
+      fill('#boardRow',4)
+      check('65 and 104 pixels');check('leaves this open')
+      act('flat');check('4 and 4 rows')
+    },
+    edgevideo(){act('closeBoard');this.askvideo()},
+    edgeopen(){
+      this.pairbegin()
+    },
+    edgetap(){
+      fill('#passKind',3);inDialog('parallel in real life')
+      dot('#passFrame',124,133);inDialog('Tap one end of the edge')
+      dot('#passFrame',37,22);dot('#passFrame',40,27)
+      inDialog('farther apart')
+      dot('#passFrame',37,190);inDialog('opposite edge')
+      dot('#passFrame',232,25);inDialog('Finish the opposite')
+      dot('#passFrame',28,180);inDialog('lines overlap')
+      dot('#passFrame',232,191)
+    },
+    edgelead(){
+      fill('#leadTime',19);dot('#earlier',236,126)
+      ok($('[data-act=verifyPass]').disabled,'outside edge accepted')
+      dot('#earlier',173,102);inDialog('closer to the solid line')
+      act('verifyPass',$('dialog'))
+    },
+    edgeother(){
+      if($('[data-act=byHand]'))act('byHand',$('dialog'))
+      fill('#landingTime',26);dot('#landing',140,117)
+      fill('#leadTime',25);dot('#earlier',94,158)
+      inDialog('farther away from the solid line')
+      act('verifyPass',$('dialog'))
+      ok(all('.passEditor .passPhoto svg [stroke-dasharray]').length===4,'missing edges')
+    },
+    edgekeep(){
+      fill('[name=move]','Lift the spoon.')
+      fill('[name=part]','the spoon')
+      fill('[name=landmark]','the left guide')
+      btn('[name=rule][value=direction]')
+      btn('#passAgree');submit('#passForm');check('Review your lesson')
+      check('parallel edges');act('finish');act('save')
+    },
+    edgeshare(){
+      act('share')
+      ok(!$('#withPasses').checked&&!$('#jsonView').textContent.includes('"far"'),'edge data shared by default')
+      btn('#withPasses')
+      ok($('#jsonView').textContent.includes('"far"'),'no edge data')
+      btn('#close')
+    },
+    edgeattempt(){this.myvideo()},
+    edgemark(){
+      ok($('#passKind').value==='3'&&$('#passKind').options.length===2,'edge became point')
+      fill('#passKind',2);dot('#passFrame',124,133)
+      dot('#passFrame',36,18);dot('#passFrame',36,186)
+    },
+    edgecheck(){
+      fill('#leadTime',19);dot('#earlier',173,102)
+      act('verifyPass',$('dialog'));inDialog('The direction matches')
+    },
+    edgefeedback(){
+      ok(all('.passEditor .passPhoto').length===4,'no visible comparison')
+      act('done',$('dialog'))
+    },
+    edgedone(){this.fastclean()},
     guidepick(){nav('practice');act('timingExample')},
     guideenter(){check('When would you do it?');btn('[data-position="8"]');act('setChoice');act('typeReturn')},
     guidefirst(){fill('[name=number]','267 561 918');submit('#readReply')},

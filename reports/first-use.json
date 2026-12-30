@@ -10,7 +10,20 @@
         "guidefirst",
         "replyanother",
         "replyboth",
-        "replydone"
+        "replydone",
+        "boardstart",
+        "boardview",
+        "boardside",
+        "foldbegin",
+        "folddrawing",
+        "foldmargin",
+        "foldblank",
+        "foldchoice",
+        "foldreveal",
+        "foldrepeat",
+        "foldproportion",
+        "foldspecial",
+        "folddone"
       ]
     },
     {
@@ -29,6 +42,13 @@
         "guidepour",
         "guideheight",
         "guidefail"
+      ]
+    },
+    {
+      "file": "One fold.html",
+      "steps": [
+        "guidefold",
+        "guidehands"
       ]
     },
     {
@@ -57,6 +77,16 @@
       ]
     },
     {
+      "file": "Two passes.html",
+      "steps": [
+        "backbeat",
+        "passanswer",
+        "mirrored",
+        "mirrortest",
+        "mirrorback"
+      ]
+    },
+    {
       "file": "Two rhythms.html",
       "steps": [
         "guiderhythm",
@@ -82,5 +112,5 @@
       ]
     }
   ],
-  "manifest": "da122834efd79ac18eb772919f9956801a582241589e8cb8af391868bd3fb4f4"
+  "manifest": "997076061e082bff8e48a4d5bd55e3115d5aaf406cd5ccb2fd32e090164918fd"
 }

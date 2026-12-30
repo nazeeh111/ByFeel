@@ -52,6 +52,14 @@ The underlying idea is to preserve examples on which a better future explanation
 
 The [observational learning study by Crone and colleagues](https://pubmed.ncbi.nlm.nih.gov/33639354/) separated assisted practice from an unassisted dance performance. That distinction motivates a separate endpoint here. No data from that study are included in our scores. A person doing well while the app is present can still fail to transfer the skill another day.
 
+## Preserve the reference, then invite a disagreement
+
+A dot on a spoon conveys little without a reference. A cook might watch the gap to one fixed landmark or to an entire straight edge. Under a tilted camera those can recommend different actions. [Single-view metrology](https://www.robots.ox.ac.uk/~vgg/publications/1999/Criminisi99/) provides a useful starting point. Ask for just enough geometry to decide whether the gap closed. With [two physically parallel edges](EDGE.md) there is an order comparison that requires no real-world dimensions. A stronger camera model will not decide **which gap this person cares about**.
+
+A different question is where to put a line when the material changes size. [One fold](PLACE.md) asks for the four actual corners. The repeated appearance of each corner in a projective measurement makes a simple extreme-point check inadequate. A grouped positive expansion gives a conditional range. Changing the sheet’s depth then tests what the maker preserves. A photographic measurement, an imagined second choice and a confirmed rule are three different kinds of evidence.
+
+[Two passes](PASSES.md) looks for an alternative the maker might decline even though the tool appears to be in the same place. A revised lesson can stop endorsing a direction after one contradictory example. The original examples remain available. A learner can try a new pair from the same film before making a real attempt. None of this establishes that an observed sign caused the result. A persuasive test would change that sign while holding competing explanations as steady as possible and measure the outcome on fresh attempts.
+
 ## What could disprove the approach?
 
 1. **The maker is inconsistent in the original setting.** Record a repeat before assuming a stable habit. If repeated choices differ, preserve examples and context. Do not average them into an invented gesture.

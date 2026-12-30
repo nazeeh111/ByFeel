@@ -8,6 +8,10 @@ import {openReel} from './film.mjs'
 import {editColor,showPalette} from './color.mjs'
 import {audible,offerAudio} from './ear.mjs'
 import {decisionPage,callRecord,callCss} from './decision.mjs'
+import {keepLine} from './keep-line.mjs'
+import {placeRecord} from './place-view.mjs'
+import {teachPass} from './rewind.mjs'
+import {passRecord} from './pass-view.mjs'
 import {replayEditor,replayBlock,wireReplays,chooseReplay} from './replay.mjs'
 import {creditBlock} from './example.mjs'
 import {motionEditor} from './rehearsal.mjs'
@@ -75,14 +79,16 @@ export function editLesson(root,source,finish,cancel){
         ${frames(m)}${m.replay?replayBlock(m.replay,m.cue)+'<label class="check"><input name="removeReplay" type="checkbox">Remove the replay'+(m.replay.calls?' and its picture answers':'')+'</label>':''}${m.stills.length?'<label class="check"><input name="remove" type="checkbox">Remove these pictures</label>':''}
         ${m.replay?.calls?'<label class="check"><input name="removeCalls" type="checkbox">Remove the picture answers, notes, marks and any closer views</label>':''}
         ${m.sound?audible(m)+'<label class="check"><input name="removeSound" type="checkbox">Remove sound and caption</label>':''}
+        ${m.place?placeRecord(m.place)+'<label class="check"><input name="removePlace" type="checkbox">Remove this line comparison</label><p class="small">Changing the cue or action also removes the guide. Check the words if you want to remove measurements.</p>':''}
+        ${m.approach?passRecord(m.approach)+'<label class="check"><input name="removePass" type="checkbox">Remove these four pictures, marks and choices</label><p class="small">Changing the cue or action also removes the comparison. Check the written cue for any details you want to remove.</p>':''}
         ${momentFields(m)}<details><summary>Movement</summary><div class="editMotion"></div></details><details><summary>Color</summary><div class="editColor"></div></details>
-        <details><summary>Fill level</summary><div class="editGlass"></div></details>
+        ${m.place||m.approach?'':'<details><summary>Fill level</summary><div class="editGlass"></div></details>'}
         ${m.second||m.replies?.length?'<p class="small">Changing the sign, action or timing rule will clear the related what-if answers. You can ask again on the lesson page.</p>':''}
         ${m.rise!==undefined?`<label class="check"><input name="removeRise" type="checkbox">Remove the sound estimate (${m.rise}%)</label>`:''}</section>`).join('')}
       <div id="editSamples" ${l.kind==='open'?'hidden':''}></div>
       ${panelError}<div class="actions"><button class="primary">Apply edits</button>${btn('Cancel','cancel')}</div>
     </form>`
-  $$('.editMoment',root).forEach((node,i)=>{wireMoment(node);motionEditor($('.editMotion',node),l.moments[i],null);editColor($('.editColor',node),l.moments[i]);glassEditor($('.editGlass',node),l.moments[i])})
+  $$('.editMoment',root).forEach((node,i)=>{wireMoment(node);motionEditor($('.editMotion',node),l.moments[i],null);editColor($('.editColor',node),l.moments[i]);if($('.editGlass',node))glassEditor($('.editGlass',node),l.moments[i])})
   wireReplays(root,l.moments)
   if(l.kind==='yogurt')sampleEditor($('#editSamples'),l)
   bind({cancel},root)
@@ -94,6 +100,8 @@ export function editLesson(root,source,finish,cancel){
       if(['cue','action','change','sense','adapt'].some(k=>m[k]!==source[k])){delete m.replies;delete m.second}
       if($('[name=remove]',el)?.checked)delete m.judged
       if($('[name=removeRise]',el)?.checked)delete m.rise
+      if($('[name=removePlace]',el)?.checked||m.cue!==source.cue||m.action!==source.action)delete m.place
+      if($('[name=removePass]',el)?.checked||m.cue!==source.cue||m.action!==source.action)delete m.approach
       if($('[name=removeSound]',el)?.checked){delete m.sound;delete m.caption}
       if($('[name=removeReplay]',el)?.checked)delete m.replay
       else if($('[name=removeCalls]',el)?.checked)delete m.replay.calls
@@ -140,6 +148,7 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
               <p class="small">If the browser can’t scan your movie, BY FEEL can read up to 20 seconds here. The excerpt starts at zero unless you choose a different start.</p>
             </div>`:''}${btn('Remove video','unpick','link')}</div>
         </div>
+        ${checking?'':btn('Mark a line in a photo','photoLine','secondary','edit')}
         <label>What are you preserving?<select name="kind"><option value="open">Any cooking or craft skill</option><option value="yogurt">Yogurt sauce with a spoon test</option><option value="water">Cool water pour with a sound check</option></select></label>
         ${lessonFields(draft,true)}
         <p class="small" id="waterHelp" hidden>${waterGuide} Choose a video with clear sound for the optional estimate.</p>
@@ -149,7 +158,12 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       </form>`
     const setup=$('#setup'),clip=$('#clip'),consent=$('#consent')
     setup.oninput=()=>guard(true)
+    const photoOption=()=>{
+      const b=$('[data-act=photoLine]',root)
+      if(b)b.hidden=!!clip.files[0]||setup.elements.kind.value!=='open'
+    }
     function clipChanged(){
+      photoOption()
       const added=!!clip.files[0]
       $('#clipInfo').hidden=!added
       consent.checked=false;consent.required=added
@@ -166,8 +180,17 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       $('#startButton').innerHTML=(added||checking?'Find moments':'Describe a moment')+' '+icon('arrow')
     }
     clip.onchange=clipChanged
-    bind({unpick:()=>{clip.value='';clipChanged()}},root)
+    bind({unpick:()=>{clip.value='';clipChanged()},photoLine:()=>keepLine(null,m=>{
+      if(!alive)return
+      const info=readFields(root)
+      if(!info.title)info.title='A kitchen moment'
+      if(!info.instruction)info.instruction='Show where the line goes on a different sheet.'
+      const lesson=checkedLesson({...draft,...info,kind:'open',moments:[m]})
+      guard(true);Object.assign(draft,lesson)
+      stage(null,0,true)
+    })},root)
     setup.elements.kind.onchange=()=>{
+      photoOption()
       const category=setup.elements.kind.value
       $('#yogurtHelp').hidden=category!=='yogurt'
       $('#waterHelp').hidden=category!=='water'
@@ -224,7 +247,7 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     $('#setup').elements.kind.onchange()
     top()
   }
-  async function stage(excerpt=null,offset=0){
+  async function stage(excerpt=null,offset=0,readyLesson=false){
     root.className=file?'page':'page narrow'
     root.innerHTML=`<div id="stageTitle"></div><div class="${file?'grid work':''}"><div class="six stack" id="footage" ${file?'':'hidden'}>
       <video id="take" controls playsinline muted preload="auto" aria-label="Your private recording"></video>
@@ -242,7 +265,7 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       </div><section class="six stack" id="questions"></section></div>`
     $('#stageTitle').innerHTML=subtitle('Find the change','Which moment deserves a closer look?')
     top()
-    if(!file){describe();return}
+    if(!file){if(readyLesson)review();else describe();return}
     const fromReel=!!excerpt||!!training||file.name?.toLowerCase().endsWith('.byfeelclip')
     video=$('#take')
     const initial=video
@@ -379,6 +402,10 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       <p class="small">Show a difference or put it into words. You can keep up to eight decisions.</p>
       ${video.duration>=.5?`<hr>${btn(checking?'Check my timing':'Ask with pictures','askClip',checking?'primary':'secondary','film')}
       <p class="small">Choose one move and crop a short sequence. Preserve a maker’s judgment or let someone check your attempt without seeing your choice.</p>`:''}
+      ${!checking&&video.duration>=.5?`${btn('Find another pass','passes','secondary','film')}
+      <p class="small">Does a tool cross the same spot twice? Mark one pass and look for the other.</p>`:''}
+      ${!checking&&draft.kind==='open'?`${btn('Mark a line','filmLine','secondary','edit')}
+      <p class="small">Keep a crease or filling line. Show how it moves when the sheet changes size.</p>`:''}
       ${training?creditBlock():''}
     </div>`
     let selected=null
@@ -388,7 +415,15 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       video.pause();video.currentTime=selected.time
       $$('[data-pick]',q).forEach(k=>k.setAttribute('aria-pressed',String(k===b)))
     })
-    bind({askClip:()=>{
+    const addMark=editor=>{
+      video.pause()
+      editor(video,m=>{
+        if(!alive)return
+        const result=checkedLesson({...draft,moments:[m]})
+        draft.moments.push(result.moments[0]);guard(true);review();top()
+      })
+    }
+    bind({passes:()=>addMark(teachPass),filmLine:()=>addMark(keepLine),askClip:()=>{
       video.pause()
       const at=video.currentTime
       chooseReplay(video,at,(replay,probe)=>{
@@ -543,6 +578,8 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       ${frames(m)}<p>${esc(m.cue)}</p><p>${esc(m.action)}</p>
       ${m.replay?replayBlock(m.replay,m.cue)+btn('Remove replay','unclip'+i,'link'):''}
       ${m.replay?.calls?`<details><summary>View picture choices</summary><style>${callCss}</style>${callRecord(m.replay)}</details>${btn('Remove picture answers','uncalls'+i,'link')}`:''}
+      ${m.place?placeRecord(m.place)+btn('Remove line comparison','stripPlace'+i,'link'):''}
+      ${m.approach?passRecord(m.approach)+btn('Remove paired passes','stripPass'+i,'link'):''}
       ${m.sound?audible(m)+btn('Remove sound','mute'+i,'link'):''}
       ${showPalette(m)}
       ${m.glass?glassRecord(m.glass)+btn('Remove comparison','stripGlass'+i,'link'):''}
@@ -580,6 +617,8 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     }}
     draft.moments.forEach((m,i)=>{
       actions['interview'+i]=()=>interview(m,review)
+      actions['stripPlace'+i]=()=>{delete m.place;review()}
+      actions['stripPass'+i]=()=>{delete m.approach;review()}
       actions['stripGlass'+i]=()=>{delete m.glass;review()}
       actions['mute'+i]=()=>{delete m.sound;delete m.caption;review()}
       actions['uncalls'+i]=()=>{delete m.replay.calls;review()}

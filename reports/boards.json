@@ -1,0 +1,4323 @@
+{
+  "scope": "Static board intersections in 26 photographs and four calculated camera controls. No motion judgments, tracking or learner data.",
+  "sha256": {
+    "research/board-corners.py": "2a408917fa31bad0ffc2d4ba15a12a0d7ea60dff6de4c8b7faf68a944df59af1",
+    "research/board-inputs.py": "4d06dcf6ec7d85d1fb2fa0fe7c4d6e0b63a55ff270d6aac3fe02dff7c0bb777e",
+    "research/boards.txt": "c4947de5618eb5702e546c1e690cddd4ba8ef3c761e32c73ba633fb6e1892158",
+    "research/board-score.mjs": "c253680e7fff6caa3beeed2f0d48466129b8a9f3f3d7e392d26ef87ea1b189dd",
+    "research/BOARD-PLAN.md": "839395e25e5b2eb5248990672bc2a100459e4c82671d54ecab318ae63df62134",
+    "research/TWO-EDGES-PLAN.md": "d6b21053ca101f5bdac07b6befe83f9c4b61e97074f9b0abd8e52f9fd91a2472",
+    "app/approach.mjs": "4e6a8ec9d3d042b3bc158c956fb1bfd1c03ed58b5515871f6e95124430452dd8",
+    "app/straight-edge.mjs": "43e79654dc085da36b3a3304bb8c64ae7c5f5b4f741ecdc6da1e27cf2e6b2239",
+    "app/parallel.mjs": "c58b2a11ebf6d27d40a1ca94654b438603d2d5bbfd406f753846453350ee5bd5",
+    "app/view-angle.mjs": "9f5ec9fb578c80fe3bbbc16276d75fccb53cd88ed69de0c9c0f1c05dd6a15576"
+  },
+  "settings": {
+    "w": 288,
+    "h": 216,
+    "e": 2.88
+  },
+  "photos": {
+    "left01": {
+      "residual": 2.261,
+      "low": 175.56,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 323,
+          "open": 175
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2316,
+          "wrong": 329,
+          "open": 991
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3569,
+          "wrong": 0,
+          "open": 67
+        },
+        "edge": {
+          "right": 3607,
+          "wrong": 0,
+          "open": 29
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 363,
+          "wrong": 0,
+          "open": 153
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1514,
+          "wrong": 255,
+          "open": 715
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2452,
+          "wrong": 0,
+          "open": 32
+        },
+        "edge": {
+          "right": 2471,
+          "wrong": 0,
+          "open": 13
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 837,
+          "wrong": 300,
+          "open": 375
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1447,
+          "wrong": 0,
+          "open": 65
+        },
+        "edge": {
+          "right": 1483,
+          "wrong": 0,
+          "open": 29
+        }
+      }
+    },
+    "left02": {
+      "residual": 4.25,
+      "low": 118.89,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 369,
+          "open": 129
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 497,
+          "open": 1
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 96,
+          "open": 402
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 136,
+          "open": 362
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2258,
+          "wrong": 328,
+          "open": 1050
+        },
+        "plain": {
+          "right": 3589,
+          "wrong": 47,
+          "open": 0
+        },
+        "wide": {
+          "right": 3402,
+          "wrong": 11,
+          "open": 223
+        },
+        "edge": {
+          "right": 3383,
+          "wrong": 13,
+          "open": 240
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 383,
+          "wrong": 0,
+          "open": 133
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 502,
+          "wrong": 0,
+          "open": 14
+        },
+        "edge": {
+          "right": 495,
+          "wrong": 0,
+          "open": 21
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1451,
+          "wrong": 280,
+          "open": 753
+        },
+        "plain": {
+          "right": 2464,
+          "wrong": 20,
+          "open": 0
+        },
+        "wide": {
+          "right": 2344,
+          "wrong": 2,
+          "open": 138
+        },
+        "edge": {
+          "right": 2302,
+          "wrong": 2,
+          "open": 180
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2454,
+          "wrong": 0,
+          "open": 30
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 801,
+          "wrong": 291,
+          "open": 420
+        },
+        "plain": {
+          "right": 1465,
+          "wrong": 47,
+          "open": 0
+        },
+        "wide": {
+          "right": 1351,
+          "wrong": 11,
+          "open": 150
+        },
+        "edge": {
+          "right": 1343,
+          "wrong": 13,
+          "open": 156
+        }
+      }
+    },
+    "left03": {
+      "residual": 4.849,
+      "low": 179.67,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 377,
+          "open": 121
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 11,
+          "open": 487
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 20,
+          "open": 478
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2421,
+          "wrong": 384,
+          "open": 831
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3588,
+          "wrong": 0,
+          "open": 48
+        },
+        "edge": {
+          "right": 3607,
+          "wrong": 0,
+          "open": 29
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 412,
+          "wrong": 0,
+          "open": 104
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1598,
+          "wrong": 283,
+          "open": 603
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2460,
+          "wrong": 0,
+          "open": 24
+        },
+        "edge": {
+          "right": 2470,
+          "wrong": 0,
+          "open": 14
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 856,
+          "wrong": 341,
+          "open": 315
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1468,
+          "wrong": 0,
+          "open": 44
+        },
+        "edge": {
+          "right": 1483,
+          "wrong": 0,
+          "open": 29
+        }
+      }
+    },
+    "left04": {
+      "residual": 3.888,
+      "low": 192.56,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 369,
+          "open": 129
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 2,
+          "open": 496
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 3,
+          "open": 495
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2397,
+          "wrong": 368,
+          "open": 871
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3596,
+          "wrong": 0,
+          "open": 40
+        },
+        "edge": {
+          "right": 3612,
+          "wrong": 0,
+          "open": 24
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 408,
+          "wrong": 0,
+          "open": 108
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1576,
+          "wrong": 280,
+          "open": 628
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2471,
+          "wrong": 0,
+          "open": 13
+        },
+        "edge": {
+          "right": 2477,
+          "wrong": 0,
+          "open": 7
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 842,
+          "wrong": 329,
+          "open": 341
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1472,
+          "wrong": 0,
+          "open": 40
+        },
+        "edge": {
+          "right": 1488,
+          "wrong": 0,
+          "open": 24
+        }
+      }
+    },
+    "left05": {
+      "residual": 5.561,
+      "low": 165.67,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 370,
+          "open": 128
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 497,
+          "open": 1
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 59,
+          "open": 439
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 93,
+          "open": 405
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2354,
+          "wrong": 273,
+          "open": 1009
+        },
+        "plain": {
+          "right": 3621,
+          "wrong": 15,
+          "open": 0
+        },
+        "wide": {
+          "right": 3545,
+          "wrong": 0,
+          "open": 91
+        },
+        "edge": {
+          "right": 3571,
+          "wrong": 0,
+          "open": 65
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 410,
+          "wrong": 0,
+          "open": 106
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1533,
+          "wrong": 249,
+          "open": 702
+        },
+        "plain": {
+          "right": 2481,
+          "wrong": 3,
+          "open": 0
+        },
+        "wide": {
+          "right": 2436,
+          "wrong": 0,
+          "open": 48
+        },
+        "edge": {
+          "right": 2449,
+          "wrong": 0,
+          "open": 35
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2482,
+          "wrong": 0,
+          "open": 2
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 816,
+          "wrong": 249,
+          "open": 447
+        },
+        "plain": {
+          "right": 1497,
+          "wrong": 15,
+          "open": 0
+        },
+        "wide": {
+          "right": 1422,
+          "wrong": 0,
+          "open": 90
+        },
+        "edge": {
+          "right": 1447,
+          "wrong": 0,
+          "open": 65
+        }
+      }
+    },
+    "left06": {
+      "residual": 3.822,
+      "low": 132.22,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 338,
+          "open": 160
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 497,
+          "open": 1
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2306,
+          "wrong": 335,
+          "open": 995
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3567,
+          "wrong": 0,
+          "open": 69
+        },
+        "edge": {
+          "right": 3600,
+          "wrong": 0,
+          "open": 36
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 368,
+          "wrong": 0,
+          "open": 148
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1510,
+          "wrong": 258,
+          "open": 716
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2442,
+          "wrong": 0,
+          "open": 42
+        },
+        "edge": {
+          "right": 2461,
+          "wrong": 0,
+          "open": 23
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 830,
+          "wrong": 307,
+          "open": 375
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1454,
+          "wrong": 0,
+          "open": 58
+        },
+        "edge": {
+          "right": 1476,
+          "wrong": 0,
+          "open": 36
+        }
+      }
+    },
+    "left07": {
+      "residual": 2.254,
+      "low": 199.44,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 308,
+          "open": 190
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 2,
+          "open": 496
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 3,
+          "open": 495
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2327,
+          "wrong": 353,
+          "open": 956
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3473,
+          "wrong": 0,
+          "open": 163
+        },
+        "edge": {
+          "right": 3549,
+          "wrong": 0,
+          "open": 87
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 351,
+          "wrong": 0,
+          "open": 165
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 509,
+          "wrong": 0,
+          "open": 7
+        },
+        "edge": {
+          "right": 512,
+          "wrong": 0,
+          "open": 4
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1539,
+          "wrong": 260,
+          "open": 685
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2391,
+          "wrong": 0,
+          "open": 93
+        },
+        "edge": {
+          "right": 2419,
+          "wrong": 0,
+          "open": 65
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2408,
+          "wrong": 0,
+          "open": 76
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 857,
+          "wrong": 323,
+          "open": 332
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1413,
+          "wrong": 0,
+          "open": 99
+        },
+        "edge": {
+          "right": 1438,
+          "wrong": 0,
+          "open": 74
+        }
+      }
+    },
+    "left08": {
+      "residual": 3.804,
+      "low": 150.44,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 367,
+          "open": 131
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 13,
+          "open": 485
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 23,
+          "open": 475
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2380,
+          "wrong": 339,
+          "open": 917
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3538,
+          "wrong": 0,
+          "open": 98
+        },
+        "edge": {
+          "right": 3573,
+          "wrong": 0,
+          "open": 63
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 400,
+          "wrong": 0,
+          "open": 116
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1567,
+          "wrong": 273,
+          "open": 644
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2435,
+          "wrong": 0,
+          "open": 49
+        },
+        "edge": {
+          "right": 2451,
+          "wrong": 0,
+          "open": 33
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 842,
+          "wrong": 308,
+          "open": 362
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1423,
+          "wrong": 0,
+          "open": 89
+        },
+        "edge": {
+          "right": 1449,
+          "wrong": 0,
+          "open": 63
+        }
+      }
+    },
+    "left09": {
+      "residual": 2.903,
+      "low": 133.22,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 337,
+          "open": 161
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 497,
+          "open": 1
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 19,
+          "open": 479
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 36,
+          "open": 462
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2318,
+          "wrong": 264,
+          "open": 1054
+        },
+        "plain": {
+          "right": 3632,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 3510,
+          "wrong": 0,
+          "open": 126
+        },
+        "edge": {
+          "right": 3566,
+          "wrong": 0,
+          "open": 70
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 384,
+          "wrong": 0,
+          "open": 132
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1513,
+          "wrong": 236,
+          "open": 735
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2415,
+          "wrong": 0,
+          "open": 69
+        },
+        "edge": {
+          "right": 2448,
+          "wrong": 0,
+          "open": 36
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2480,
+          "wrong": 0,
+          "open": 4
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 820,
+          "wrong": 244,
+          "open": 448
+        },
+        "plain": {
+          "right": 1508,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 1401,
+          "wrong": 0,
+          "open": 111
+        },
+        "edge": {
+          "right": 1442,
+          "wrong": 0,
+          "open": 70
+        }
+      }
+    },
+    "left11": {
+      "residual": 3.207,
+      "low": 123.56,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 326,
+          "open": 172
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 491,
+          "open": 7
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 45,
+          "open": 453
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 67,
+          "open": 431
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2487,
+          "wrong": 408,
+          "open": 741
+        },
+        "plain": {
+          "right": 3617,
+          "wrong": 19,
+          "open": 0
+        },
+        "wide": {
+          "right": 3505,
+          "wrong": 1,
+          "open": 130
+        },
+        "edge": {
+          "right": 3557,
+          "wrong": 1,
+          "open": 78
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 393,
+          "wrong": 0,
+          "open": 123
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1666,
+          "wrong": 285,
+          "open": 533
+        },
+        "plain": {
+          "right": 2473,
+          "wrong": 11,
+          "open": 0
+        },
+        "wide": {
+          "right": 2401,
+          "wrong": 0,
+          "open": 83
+        },
+        "edge": {
+          "right": 2431,
+          "wrong": 0,
+          "open": 53
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2482,
+          "wrong": 0,
+          "open": 2
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 907,
+          "wrong": 353,
+          "open": 252
+        },
+        "plain": {
+          "right": 1493,
+          "wrong": 19,
+          "open": 0
+        },
+        "wide": {
+          "right": 1419,
+          "wrong": 1,
+          "open": 92
+        },
+        "edge": {
+          "right": 1448,
+          "wrong": 1,
+          "open": 63
+        }
+      }
+    },
+    "left12": {
+      "residual": 4.519,
+      "low": 187.44,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 368,
+          "open": 130
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 30,
+          "open": 468
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 51,
+          "open": 447
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2367,
+          "wrong": 299,
+          "open": 970
+        },
+        "plain": {
+          "right": 3632,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 3559,
+          "wrong": 0,
+          "open": 77
+        },
+        "edge": {
+          "right": 3584,
+          "wrong": 0,
+          "open": 52
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 405,
+          "wrong": 0,
+          "open": 111
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1551,
+          "wrong": 255,
+          "open": 678
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2448,
+          "wrong": 0,
+          "open": 36
+        },
+        "edge": {
+          "right": 2460,
+          "wrong": 0,
+          "open": 24
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 826,
+          "wrong": 274,
+          "open": 412
+        },
+        "plain": {
+          "right": 1508,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 1436,
+          "wrong": 0,
+          "open": 76
+        },
+        "edge": {
+          "right": 1460,
+          "wrong": 0,
+          "open": 52
+        }
+      }
+    },
+    "left13": {
+      "residual": 2.274,
+      "low": 137.67,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 348,
+          "open": 150
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 16,
+          "open": 482
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 29,
+          "open": 469
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2285,
+          "wrong": 328,
+          "open": 1023
+        },
+        "plain": {
+          "right": 3632,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 3469,
+          "wrong": 0,
+          "open": 167
+        },
+        "edge": {
+          "right": 3507,
+          "wrong": 0,
+          "open": 129
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 377,
+          "wrong": 0,
+          "open": 139
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 513,
+          "wrong": 0,
+          "open": 3
+        },
+        "edge": {
+          "right": 509,
+          "wrong": 0,
+          "open": 7
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1485,
+          "wrong": 263,
+          "open": 736
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2384,
+          "wrong": 0,
+          "open": 100
+        },
+        "edge": {
+          "right": 2399,
+          "wrong": 0,
+          "open": 85
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2468,
+          "wrong": 0,
+          "open": 16
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 813,
+          "wrong": 297,
+          "open": 402
+        },
+        "plain": {
+          "right": 1508,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 1379,
+          "wrong": 0,
+          "open": 133
+        },
+        "edge": {
+          "right": 1404,
+          "wrong": 0,
+          "open": 108
+        }
+      }
+    },
+    "left14": {
+      "residual": 3.228,
+      "low": 123.56,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 338,
+          "open": 160
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 494,
+          "open": 4
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 22,
+          "open": 476
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 36,
+          "open": 462
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2429,
+          "wrong": 372,
+          "open": 835
+        },
+        "plain": {
+          "right": 3632,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 3518,
+          "wrong": 0,
+          "open": 118
+        },
+        "edge": {
+          "right": 3560,
+          "wrong": 0,
+          "open": 76
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 399,
+          "wrong": 0,
+          "open": 117
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1605,
+          "wrong": 272,
+          "open": 607
+        },
+        "plain": {
+          "right": 2483,
+          "wrong": 1,
+          "open": 0
+        },
+        "wide": {
+          "right": 2413,
+          "wrong": 0,
+          "open": 71
+        },
+        "edge": {
+          "right": 2438,
+          "wrong": 0,
+          "open": 46
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 870,
+          "wrong": 332,
+          "open": 310
+        },
+        "plain": {
+          "right": 1508,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 1410,
+          "wrong": 0,
+          "open": 102
+        },
+        "edge": {
+          "right": 1440,
+          "wrong": 0,
+          "open": 72
+        }
+      }
+    },
+    "right01": {
+      "residual": 2.528,
+      "low": 162.11,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 318,
+          "open": 180
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 463,
+          "open": 35
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 496,
+          "open": 2
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2267,
+          "wrong": 301,
+          "open": 1068
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3502,
+          "wrong": 0,
+          "open": 134
+        },
+        "edge": {
+          "right": 3537,
+          "wrong": 0,
+          "open": 99
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 360,
+          "wrong": 0,
+          "open": 156
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 512,
+          "wrong": 0,
+          "open": 4
+        },
+        "edge": {
+          "right": 509,
+          "wrong": 0,
+          "open": 7
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1476,
+          "wrong": 239,
+          "open": 769
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2414,
+          "wrong": 0,
+          "open": 70
+        },
+        "edge": {
+          "right": 2418,
+          "wrong": 0,
+          "open": 66
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2480,
+          "wrong": 0,
+          "open": 4
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 817,
+          "wrong": 278,
+          "open": 417
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1399,
+          "wrong": 0,
+          "open": 113
+        },
+        "edge": {
+          "right": 1434,
+          "wrong": 0,
+          "open": 78
+        }
+      }
+    },
+    "right02": {
+      "residual": 6.877,
+      "low": 107,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 354,
+          "open": 144
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 78,
+          "open": 420
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 116,
+          "open": 382
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2282,
+          "wrong": 361,
+          "open": 993
+        },
+        "plain": {
+          "right": 3595,
+          "wrong": 41,
+          "open": 0
+        },
+        "wide": {
+          "right": 3328,
+          "wrong": 7,
+          "open": 301
+        },
+        "edge": {
+          "right": 3390,
+          "wrong": 9,
+          "open": 237
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 384,
+          "wrong": 0,
+          "open": 132
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 494,
+          "wrong": 0,
+          "open": 22
+        },
+        "edge": {
+          "right": 502,
+          "wrong": 0,
+          "open": 14
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1461,
+          "wrong": 297,
+          "open": 726
+        },
+        "plain": {
+          "right": 2468,
+          "wrong": 16,
+          "open": 0
+        },
+        "wide": {
+          "right": 2269,
+          "wrong": 1,
+          "open": 214
+        },
+        "edge": {
+          "right": 2310,
+          "wrong": 1,
+          "open": 173
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2430,
+          "wrong": 0,
+          "open": 54
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 812,
+          "wrong": 316,
+          "open": 384
+        },
+        "plain": {
+          "right": 1471,
+          "wrong": 41,
+          "open": 0
+        },
+        "wide": {
+          "right": 1316,
+          "wrong": 7,
+          "open": 189
+        },
+        "edge": {
+          "right": 1322,
+          "wrong": 9,
+          "open": 181
+        }
+      }
+    },
+    "right03": {
+      "residual": 4.697,
+      "low": 166.89,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 373,
+          "open": 125
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 22,
+          "open": 476
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 38,
+          "open": 460
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2382,
+          "wrong": 367,
+          "open": 887
+        },
+        "plain": {
+          "right": 3635,
+          "wrong": 1,
+          "open": 0
+        },
+        "wide": {
+          "right": 3548,
+          "wrong": 0,
+          "open": 88
+        },
+        "edge": {
+          "right": 3582,
+          "wrong": 0,
+          "open": 54
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 410,
+          "wrong": 0,
+          "open": 106
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1555,
+          "wrong": 285,
+          "open": 644
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2440,
+          "wrong": 0,
+          "open": 44
+        },
+        "edge": {
+          "right": 2456,
+          "wrong": 0,
+          "open": 28
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2482,
+          "wrong": 0,
+          "open": 2
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 829,
+          "wrong": 325,
+          "open": 358
+        },
+        "plain": {
+          "right": 1511,
+          "wrong": 1,
+          "open": 0
+        },
+        "wide": {
+          "right": 1430,
+          "wrong": 0,
+          "open": 82
+        },
+        "edge": {
+          "right": 1458,
+          "wrong": 0,
+          "open": 54
+        }
+      }
+    },
+    "right04": {
+      "residual": 4.146,
+      "low": 149.44,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 360,
+          "open": 138
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 483,
+          "open": 15
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 22,
+          "open": 476
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 38,
+          "open": 460
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2338,
+          "wrong": 338,
+          "open": 960
+        },
+        "plain": {
+          "right": 3632,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 3543,
+          "wrong": 0,
+          "open": 93
+        },
+        "edge": {
+          "right": 3584,
+          "wrong": 0,
+          "open": 52
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 398,
+          "wrong": 0,
+          "open": 118
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1517,
+          "wrong": 271,
+          "open": 696
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2437,
+          "wrong": 0,
+          "open": 47
+        },
+        "edge": {
+          "right": 2460,
+          "wrong": 0,
+          "open": 24
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 819,
+          "wrong": 302,
+          "open": 391
+        },
+        "plain": {
+          "right": 1508,
+          "wrong": 4,
+          "open": 0
+        },
+        "wide": {
+          "right": 1424,
+          "wrong": 0,
+          "open": 88
+        },
+        "edge": {
+          "right": 1460,
+          "wrong": 0,
+          "open": 52
+        }
+      }
+    },
+    "right05": {
+      "residual": 7.522,
+      "low": 159.33,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 366,
+          "open": 132
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 487,
+          "open": 11
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 57,
+          "open": 441
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 94,
+          "open": 404
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2349,
+          "wrong": 287,
+          "open": 1000
+        },
+        "plain": {
+          "right": 3616,
+          "wrong": 19,
+          "open": 1
+        },
+        "wide": {
+          "right": 3501,
+          "wrong": 0,
+          "open": 135
+        },
+        "edge": {
+          "right": 3546,
+          "wrong": 0,
+          "open": 90
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 401,
+          "wrong": 0,
+          "open": 115
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1528,
+          "wrong": 264,
+          "open": 692
+        },
+        "plain": {
+          "right": 2479,
+          "wrong": 5,
+          "open": 0
+        },
+        "wide": {
+          "right": 2409,
+          "wrong": 0,
+          "open": 75
+        },
+        "edge": {
+          "right": 2435,
+          "wrong": 0,
+          "open": 49
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2476,
+          "wrong": 0,
+          "open": 8
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 823,
+          "wrong": 260,
+          "open": 429
+        },
+        "plain": {
+          "right": 1492,
+          "wrong": 19,
+          "open": 1
+        },
+        "wide": {
+          "right": 1393,
+          "wrong": 0,
+          "open": 119
+        },
+        "edge": {
+          "right": 1422,
+          "wrong": 0,
+          "open": 90
+        }
+      }
+    },
+    "right06": {
+      "residual": 2.408,
+      "low": 150.67,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 335,
+          "open": 163
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 5,
+          "open": 493
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 7,
+          "open": 491
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2345,
+          "wrong": 360,
+          "open": 931
+        },
+        "plain": {
+          "right": 3635,
+          "wrong": 1,
+          "open": 0
+        },
+        "wide": {
+          "right": 3529,
+          "wrong": 0,
+          "open": 107
+        },
+        "edge": {
+          "right": 3580,
+          "wrong": 0,
+          "open": 56
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 371,
+          "wrong": 0,
+          "open": 145
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1545,
+          "wrong": 267,
+          "open": 672
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2419,
+          "wrong": 0,
+          "open": 65
+        },
+        "edge": {
+          "right": 2445,
+          "wrong": 0,
+          "open": 39
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2480,
+          "wrong": 0,
+          "open": 4
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 848,
+          "wrong": 324,
+          "open": 340
+        },
+        "plain": {
+          "right": 1511,
+          "wrong": 1,
+          "open": 0
+        },
+        "wide": {
+          "right": 1428,
+          "wrong": 0,
+          "open": 84
+        },
+        "edge": {
+          "right": 1456,
+          "wrong": 0,
+          "open": 56
+        }
+      }
+    },
+    "right07": {
+      "residual": 3.222,
+      "low": 156.89,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 293,
+          "open": 205
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 5,
+          "open": 493
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 9,
+          "open": 489
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2331,
+          "wrong": 377,
+          "open": 928
+        },
+        "plain": {
+          "right": 3633,
+          "wrong": 2,
+          "open": 1
+        },
+        "wide": {
+          "right": 3124,
+          "wrong": 0,
+          "open": 512
+        },
+        "edge": {
+          "right": 3386,
+          "wrong": 0,
+          "open": 250
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 337,
+          "wrong": 0,
+          "open": 179
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 469,
+          "wrong": 0,
+          "open": 47
+        },
+        "edge": {
+          "right": 500,
+          "wrong": 0,
+          "open": 16
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1551,
+          "wrong": 263,
+          "open": 670
+        },
+        "plain": {
+          "right": 2483,
+          "wrong": 0,
+          "open": 1
+        },
+        "wide": {
+          "right": 2080,
+          "wrong": 0,
+          "open": 404
+        },
+        "edge": {
+          "right": 2298,
+          "wrong": 0,
+          "open": 186
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2318,
+          "wrong": 0,
+          "open": 166
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 873,
+          "wrong": 338,
+          "open": 301
+        },
+        "plain": {
+          "right": 1509,
+          "wrong": 2,
+          "open": 1
+        },
+        "wide": {
+          "right": 1247,
+          "wrong": 0,
+          "open": 265
+        },
+        "edge": {
+          "right": 1338,
+          "wrong": 0,
+          "open": 174
+        }
+      }
+    },
+    "right08": {
+      "residual": 4.94,
+      "low": 148.56,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 348,
+          "open": 150
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 24,
+          "open": 474
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 47,
+          "open": 451
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2404,
+          "wrong": 389,
+          "open": 843
+        },
+        "plain": {
+          "right": 3631,
+          "wrong": 5,
+          "open": 0
+        },
+        "wide": {
+          "right": 3487,
+          "wrong": 0,
+          "open": 149
+        },
+        "edge": {
+          "right": 3546,
+          "wrong": 0,
+          "open": 90
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 394,
+          "wrong": 0,
+          "open": 122
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1597,
+          "wrong": 285,
+          "open": 602
+        },
+        "plain": {
+          "right": 2483,
+          "wrong": 1,
+          "open": 0
+        },
+        "wide": {
+          "right": 2395,
+          "wrong": 0,
+          "open": 89
+        },
+        "edge": {
+          "right": 2428,
+          "wrong": 0,
+          "open": 56
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2476,
+          "wrong": 0,
+          "open": 8
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 866,
+          "wrong": 348,
+          "open": 298
+        },
+        "plain": {
+          "right": 1507,
+          "wrong": 5,
+          "open": 0
+        },
+        "wide": {
+          "right": 1393,
+          "wrong": 0,
+          "open": 119
+        },
+        "edge": {
+          "right": 1426,
+          "wrong": 0,
+          "open": 86
+        }
+      }
+    },
+    "right09": {
+      "residual": 3.21,
+      "low": 110.56,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 341,
+          "open": 157
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 2,
+          "open": 496
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 4,
+          "open": 494
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2385,
+          "wrong": 315,
+          "open": 936
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3560,
+          "wrong": 0,
+          "open": 76
+        },
+        "edge": {
+          "right": 3590,
+          "wrong": 0,
+          "open": 46
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 398,
+          "wrong": 0,
+          "open": 118
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1563,
+          "wrong": 253,
+          "open": 668
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2450,
+          "wrong": 0,
+          "open": 34
+        },
+        "edge": {
+          "right": 2462,
+          "wrong": 0,
+          "open": 22
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 844,
+          "wrong": 290,
+          "open": 378
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1439,
+          "wrong": 0,
+          "open": 73
+        },
+        "edge": {
+          "right": 1466,
+          "wrong": 0,
+          "open": 46
+        }
+      }
+    },
+    "right11": {
+      "residual": 5.236,
+      "low": 90.78,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 338,
+          "open": 160
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 25,
+          "open": 473
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 41,
+          "open": 457
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2448,
+          "wrong": 370,
+          "open": 818
+        },
+        "plain": {
+          "right": 3629,
+          "wrong": 7,
+          "open": 0
+        },
+        "wide": {
+          "right": 3563,
+          "wrong": 0,
+          "open": 73
+        },
+        "edge": {
+          "right": 3586,
+          "wrong": 0,
+          "open": 50
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 400,
+          "wrong": 0,
+          "open": 116
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1622,
+          "wrong": 274,
+          "open": 588
+        },
+        "plain": {
+          "right": 2482,
+          "wrong": 2,
+          "open": 0
+        },
+        "wide": {
+          "right": 2432,
+          "wrong": 0,
+          "open": 52
+        },
+        "edge": {
+          "right": 2447,
+          "wrong": 0,
+          "open": 37
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 878,
+          "wrong": 330,
+          "open": 304
+        },
+        "plain": {
+          "right": 1505,
+          "wrong": 7,
+          "open": 0
+        },
+        "wide": {
+          "right": 1456,
+          "wrong": 0,
+          "open": 56
+        },
+        "edge": {
+          "right": 1463,
+          "wrong": 0,
+          "open": 49
+        }
+      }
+    },
+    "right12": {
+      "residual": 6.573,
+      "low": 172.89,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 359,
+          "open": 139
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 18,
+          "open": 480
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 32,
+          "open": 466
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2393,
+          "wrong": 337,
+          "open": 906
+        },
+        "plain": {
+          "right": 3634,
+          "wrong": 2,
+          "open": 0
+        },
+        "wide": {
+          "right": 3519,
+          "wrong": 0,
+          "open": 117
+        },
+        "edge": {
+          "right": 3563,
+          "wrong": 0,
+          "open": 73
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 402,
+          "wrong": 0,
+          "open": 114
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1576,
+          "wrong": 270,
+          "open": 638
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2419,
+          "wrong": 0,
+          "open": 65
+        },
+        "edge": {
+          "right": 2444,
+          "wrong": 0,
+          "open": 40
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 850,
+          "wrong": 308,
+          "open": 354
+        },
+        "plain": {
+          "right": 1510,
+          "wrong": 2,
+          "open": 0
+        },
+        "wide": {
+          "right": 1409,
+          "wrong": 0,
+          "open": 103
+        },
+        "edge": {
+          "right": 1439,
+          "wrong": 0,
+          "open": 73
+        }
+      }
+    },
+    "right13": {
+      "residual": 3.594,
+      "low": 113.22,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 336,
+          "open": 162
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 7,
+          "open": 491
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 12,
+          "open": 486
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2314,
+          "wrong": 360,
+          "open": 962
+        },
+        "plain": {
+          "right": 3635,
+          "wrong": 1,
+          "open": 0
+        },
+        "wide": {
+          "right": 3425,
+          "wrong": 0,
+          "open": 211
+        },
+        "edge": {
+          "right": 3523,
+          "wrong": 0,
+          "open": 113
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 369,
+          "wrong": 0,
+          "open": 147
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1515,
+          "wrong": 270,
+          "open": 699
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2345,
+          "wrong": 0,
+          "open": 139
+        },
+        "edge": {
+          "right": 2411,
+          "wrong": 0,
+          "open": 73
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2460,
+          "wrong": 0,
+          "open": 24
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 838,
+          "wrong": 324,
+          "open": 350
+        },
+        "plain": {
+          "right": 1511,
+          "wrong": 1,
+          "open": 0
+        },
+        "wide": {
+          "right": 1338,
+          "wrong": 0,
+          "open": 174
+        },
+        "edge": {
+          "right": 1399,
+          "wrong": 0,
+          "open": 113
+        }
+      }
+    },
+    "right14": {
+      "residual": 5.171,
+      "low": 90.22,
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 345,
+          "open": 153
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 2,
+          "open": 496
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 2,
+          "open": 496
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 498,
+          "open": 0
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2418,
+          "wrong": 356,
+          "open": 862
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3579,
+          "wrong": 0,
+          "open": 57
+        },
+        "edge": {
+          "right": 3604,
+          "wrong": 0,
+          "open": 32
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 404,
+          "wrong": 0,
+          "open": 112
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1589,
+          "wrong": 267,
+          "open": 628
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2459,
+          "wrong": 0,
+          "open": 25
+        },
+        "edge": {
+          "right": 2469,
+          "wrong": 0,
+          "open": 15
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 861,
+          "wrong": 320,
+          "open": 331
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1459,
+          "wrong": 0,
+          "open": 53
+        },
+        "edge": {
+          "right": 1480,
+          "wrong": 0,
+          "open": 32
+        }
+      }
+    }
+  },
+  "totals": {
+    "same": {
+      "n": 12948,
+      "point": {
+        "right": 0,
+        "wrong": 9004,
+        "open": 3944
+      },
+      "plain": {
+        "right": 0,
+        "wrong": 12872,
+        "open": 76
+      },
+      "wide": {
+        "right": 0,
+        "wrong": 582,
+        "open": 12366
+      },
+      "edge": {
+        "right": 0,
+        "wrong": 937,
+        "open": 12011
+      },
+      "ratio": {
+        "right": 0,
+        "wrong": 12946,
+        "open": 2
+      },
+      "parallel": {
+        "right": 0,
+        "wrong": 0,
+        "open": 12948
+      }
+    },
+    "all": {
+      "n": 94536,
+      "point": {
+        "right": 61301,
+        "wrong": 8898,
+        "open": 24337
+      },
+      "plain": {
+        "right": 94354,
+        "wrong": 180,
+        "open": 2
+      },
+      "wide": {
+        "right": 91047,
+        "wrong": 19,
+        "open": 3470
+      },
+      "edge": {
+        "right": 92293,
+        "wrong": 23,
+        "open": 2220
+      }
+    },
+    "straight": {
+      "n": 13416,
+      "point": {
+        "right": 10081,
+        "wrong": 0,
+        "open": 3335
+      },
+      "plain": {
+        "right": 13416,
+        "wrong": 0,
+        "open": 0
+      },
+      "wide": {
+        "right": 13319,
+        "wrong": 0,
+        "open": 97
+      },
+      "edge": {
+        "right": 13347,
+        "wrong": 0,
+        "open": 69
+      }
+    },
+    "between": {
+      "n": 64584,
+      "point": {
+        "right": 40203,
+        "wrong": 6954,
+        "open": 17427
+      },
+      "plain": {
+        "right": 64524,
+        "wrong": 59,
+        "open": 1
+      },
+      "wide": {
+        "right": 62460,
+        "wrong": 3,
+        "open": 2121
+      },
+      "edge": {
+        "right": 63159,
+        "wrong": 3,
+        "open": 1422
+      },
+      "ratio": {
+        "right": 64584,
+        "wrong": 0,
+        "open": 0
+      },
+      "parallel": {
+        "right": 64184,
+        "wrong": 0,
+        "open": 400
+      }
+    },
+    "sideways": {
+      "n": 39312,
+      "point": {
+        "right": 21875,
+        "wrong": 8011,
+        "open": 9426
+      },
+      "plain": {
+        "right": 39130,
+        "wrong": 180,
+        "open": 2
+      },
+      "wide": {
+        "right": 36626,
+        "wrong": 19,
+        "open": 2667
+      },
+      "edge": {
+        "right": 37364,
+        "wrong": 23,
+        "open": 1925
+      }
+    }
+  },
+  "controls": {
+    "flat": {
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 396,
+          "open": 102
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2492,
+          "wrong": 386,
+          "open": 758
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 446,
+          "wrong": 0,
+          "open": 70
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1642,
+          "wrong": 292,
+          "open": 550
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 864,
+          "wrong": 338,
+          "open": 310
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        }
+      }
+    },
+    "shear": {
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 317,
+          "open": 181
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2613,
+          "wrong": 600,
+          "open": 423
+        },
+        "plain": {
+          "right": 3636,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 2988,
+          "wrong": 0,
+          "open": 648
+        },
+        "edge": {
+          "right": 3336,
+          "wrong": 0,
+          "open": 300
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 369,
+          "wrong": 0,
+          "open": 147
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 444,
+          "wrong": 0,
+          "open": 72
+        },
+        "edge": {
+          "right": 492,
+          "wrong": 0,
+          "open": 24
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1817,
+          "wrong": 377,
+          "open": 290
+        },
+        "plain": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1998,
+          "wrong": 0,
+          "open": 486
+        },
+        "edge": {
+          "right": 2262,
+          "wrong": 0,
+          "open": 222
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2334,
+          "wrong": 0,
+          "open": 150
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 997,
+          "wrong": 415,
+          "open": 100
+        },
+        "plain": {
+          "right": 1512,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 1176,
+          "wrong": 0,
+          "open": 336
+        },
+        "edge": {
+          "right": 1308,
+          "wrong": 0,
+          "open": 204
+        }
+      }
+    },
+    "perspective": {
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 385,
+          "open": 113
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 288,
+          "open": 210
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 140,
+          "open": 358
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 187,
+          "open": 311
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 288,
+          "open": 210
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2444,
+          "wrong": 312,
+          "open": 880
+        },
+        "plain": {
+          "right": 3553,
+          "wrong": 83,
+          "open": 0
+        },
+        "wide": {
+          "right": 3439,
+          "wrong": 37,
+          "open": 160
+        },
+        "edge": {
+          "right": 3480,
+          "wrong": 43,
+          "open": 113
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 420,
+          "wrong": 0,
+          "open": 96
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1611,
+          "wrong": 270,
+          "open": 603
+        },
+        "plain": {
+          "right": 2443,
+          "wrong": 41,
+          "open": 0
+        },
+        "wide": {
+          "right": 2359,
+          "wrong": 15,
+          "open": 110
+        },
+        "edge": {
+          "right": 2391,
+          "wrong": 17,
+          "open": 76
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 858,
+          "wrong": 282,
+          "open": 372
+        },
+        "plain": {
+          "right": 1429,
+          "wrong": 83,
+          "open": 0
+        },
+        "wide": {
+          "right": 1343,
+          "wrong": 37,
+          "open": 132
+        },
+        "edge": {
+          "right": 1363,
+          "wrong": 43,
+          "open": 106
+        }
+      }
+    },
+    "mirror": {
+      "same": {
+        "n": 498,
+        "point": {
+          "right": 0,
+          "wrong": 385,
+          "open": 113
+        },
+        "plain": {
+          "right": 0,
+          "wrong": 288,
+          "open": 210
+        },
+        "wide": {
+          "right": 0,
+          "wrong": 140,
+          "open": 358
+        },
+        "edge": {
+          "right": 0,
+          "wrong": 187,
+          "open": 311
+        },
+        "ratio": {
+          "right": 0,
+          "wrong": 288,
+          "open": 210
+        },
+        "parallel": {
+          "right": 0,
+          "wrong": 0,
+          "open": 498
+        }
+      },
+      "all": {
+        "n": 3636,
+        "point": {
+          "right": 2444,
+          "wrong": 312,
+          "open": 880
+        },
+        "plain": {
+          "right": 3553,
+          "wrong": 83,
+          "open": 0
+        },
+        "wide": {
+          "right": 3439,
+          "wrong": 37,
+          "open": 160
+        },
+        "edge": {
+          "right": 3480,
+          "wrong": 43,
+          "open": 113
+        }
+      },
+      "straight": {
+        "n": 516,
+        "point": {
+          "right": 420,
+          "wrong": 0,
+          "open": 96
+        },
+        "plain": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "wide": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        },
+        "edge": {
+          "right": 516,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "between": {
+        "n": 2484,
+        "point": {
+          "right": 1611,
+          "wrong": 270,
+          "open": 603
+        },
+        "plain": {
+          "right": 2443,
+          "wrong": 41,
+          "open": 0
+        },
+        "wide": {
+          "right": 2359,
+          "wrong": 15,
+          "open": 110
+        },
+        "edge": {
+          "right": 2391,
+          "wrong": 17,
+          "open": 76
+        },
+        "ratio": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        },
+        "parallel": {
+          "right": 2484,
+          "wrong": 0,
+          "open": 0
+        }
+      },
+      "sideways": {
+        "n": 1512,
+        "point": {
+          "right": 858,
+          "wrong": 282,
+          "open": 372
+        },
+        "plain": {
+          "right": 1429,
+          "wrong": 83,
+          "open": 0
+        },
+        "wide": {
+          "right": 1343,
+          "wrong": 37,
+          "open": 132
+        },
+        "edge": {
+          "right": 1363,
+          "wrong": 43,
+          "open": 106
+        }
+      }
+    }
+  }
+}

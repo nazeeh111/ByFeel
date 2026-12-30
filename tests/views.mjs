@@ -9,10 +9,10 @@ const expected=source.match(/SCREENS"\] \?: @"([^"]+)"/)[1].split(',')
 assert.equal(expected.length,new Set(expected).size,'Duplicate screen names')
 const digest=()=>createHash('sha256').update(readFileSync('dist/BY FEEL.html')).digest('hex')
 const sha=digest()
-const env={...process.env,SHOTS:process.env.SHOTS??'home,glass,line,blindline,matched,offtarget,learnexception,mylesson,demo,rehearsal,lesson,share,compare,swirl,correction,media,crop,spoon,choosecall,tellcalls,firstcall,bothcalls,rhythms,checkrhythm,buildways,paired,rounds,unaided,roundresult,momentdemo,readytest,ingap,readnow,closerask,midpoint,onehit,insidereview,returnstart,returnreview,returnsecond,replyboth,replydigits'}
+const env={...process.env,SHOTS:process.env.SHOTS??'home,glass,line,blindline,matched,offtarget,learnexception,mylesson,demo,rehearsal,lesson,share,compare,swirl,correction,media,crop,spoon,choosecall,tellcalls,firstcall,bothcalls,rhythms,checkrhythm,buildways,paired,rounds,unaided,roundresult,momentdemo,readytest,ingap,readnow,closerask,midpoint,onehit,insidereview,returnstart,returnreview,returnsecond,replyboth,replydigits,twins,backbeat,passanswer,mirrored,mirrortest,markoptions,ownresult,pairbegin,pairdots,pairearly,pairreturn,pairlater,freshcheck,freshblind,freshrevise,boardstart,boardview,boardside,edgeopen,edgetap,edgeother,edgekeep,edgecheck,foldbegin,folddrawing,foldreveal,foldrepeat,foldproportion,linecheck,linedeep,lineshare,foldtest,foldready,foldone,foldfour,foldchange,foldretry,foldcopy'}
 delete env.SCREENS
 mkdirSync('work',{recursive:true})
-const r=spawnSync('sh',['tests/run-views.sh',...widths],{env,encoding:'utf8',timeout:58*60*1000,maxBuffer:8e6})
+const r=spawnSync('sh',['tests/run-views.sh',...widths],{env,encoding:'utf8',timeout:3*60*60*1000,maxBuffer:8e6})
 writeFileSync('work/views.log',r.stdout+'\n'+r.stderr)
 const runs={},covers={},failures=[]
 let which=0

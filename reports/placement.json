@@ -1,0 +1,1153 @@
+{
+  "scope": "Pre-existing calibration measurements. Many comparisons reuse the same marks. Constructed transfers and size questions. No human responses or learning outcomes.",
+  "sha256": {
+    "app/sheet.mjs": "58dbba52e19a5f1edf0ad750431f7770db9aa7a113db2122acf1be9f66a3157d",
+    "app/placement.mjs": "13e279e46b7b122b3f4510f09872619a080dc1b24c38680f2513a735437b2b86",
+    "reports/board-points.json": "c38c417e24b6239551d0afdc5b09833d2face5f7426fdc3f6b8da8364a3acaa2",
+    "research/PLACE-PLAN.md": "7ad6fcd1aef82f7591523ae11479ce5a7b693b34675ca16eb2ba42c0ddf01ad8",
+    "research/PLACE-BOUNDS.md": "f07c45e4ca5315d5f1695c736e49d977d2c1c0af71e1f5e20be8f0e28048f01b",
+    "research/placement-inputs.txt": "4fe75f148ffb7435a5b0161678edf0ba72b3b5a8bdb21f210e502acc533c5869",
+    "research/placement-inputs.py": "cad74e56aeaf2b417e7a094bfd9e5d39300c6229a603e4f5f2a25afca71cd378",
+    "research/placement-data.mjs": "68bd1c28120f02dab4494b43855cd695a47be534bf7ec8e202dd25b4e79ef8ee",
+    "research/placement-score.mjs": "115f8cae3316d6fe7a28bc41a91614a98477276b2ffa15ed64692c0c0c6fffb3"
+  },
+  "photos": {
+    "left01": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.013405156,
+        "max": 0.033877288
+      },
+      "ratio": {
+        "mean": 0.011803423,
+        "max": 0.031242234
+      },
+      "center": {
+        "mean": 0.007472935,
+        "max": 0.018105199
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.171378571,
+        "usable": 33,
+        "outside": 0,
+        "usedWidth": 0.156324242
+      }
+    },
+    "left02": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.054280319,
+        "max": 0.124956957
+      },
+      "ratio": {
+        "mean": 0.047181337,
+        "max": 0.119709611
+      },
+      "center": {
+        "mean": 0.006638298,
+        "max": 0.018430352
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.153823214,
+        "usable": 56,
+        "outside": 0,
+        "usedWidth": 0.153823214
+      }
+    },
+    "left03": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.024630367,
+        "max": 0.058421438
+      },
+      "ratio": {
+        "mean": 0.025099612,
+        "max": 0.047839871
+      },
+      "center": {
+        "mean": 0.009265556,
+        "max": 0.025478992
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.141894643,
+        "usable": 56,
+        "outside": 0,
+        "usedWidth": 0.141894643
+      }
+    },
+    "left04": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.020703999,
+        "max": 0.045896607
+      },
+      "ratio": {
+        "mean": 0.02114253,
+        "max": 0.041845508
+      },
+      "center": {
+        "mean": 0.007741586,
+        "max": 0.016372092
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.137596429,
+        "usable": 56,
+        "outside": 0,
+        "usedWidth": 0.137596429
+      }
+    },
+    "left05": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.038447983,
+        "max": 0.087798819
+      },
+      "ratio": {
+        "mean": 0.03503727,
+        "max": 0.083817173
+      },
+      "center": {
+        "mean": 0.007236225,
+        "max": 0.021527287
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.138451786,
+        "usable": 56,
+        "outside": 0,
+        "usedWidth": 0.138451786
+      }
+    },
+    "left06": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.010461654,
+        "max": 0.027260242
+      },
+      "ratio": {
+        "mean": 0.009151551,
+        "max": 0.02121121
+      },
+      "center": {
+        "mean": 0.012079291,
+        "max": 0.032328375
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.175823214,
+        "usable": 33,
+        "outside": 0,
+        "usedWidth": 0.158887879
+      }
+    },
+    "left07": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.021794685,
+        "max": 0.05451503
+      },
+      "ratio": {
+        "mean": 0.021334707,
+        "max": 0.051729611
+      },
+      "center": {
+        "mean": 0.009866884,
+        "max": 0.02733304
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.208646429,
+        "usable": 14,
+        "outside": 0,
+        "usedWidth": 0.15975
+      }
+    },
+    "left08": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.036100395,
+        "max": 0.091115738
+      },
+      "ratio": {
+        "mean": 0.03452599,
+        "max": 0.059760139
+      },
+      "center": {
+        "mean": 0.007420051,
+        "max": 0.01745814
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.150533929,
+        "usable": 51,
+        "outside": 0,
+        "usedWidth": 0.147207843
+      }
+    },
+    "left09": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.033051467,
+        "max": 0.076300276
+      },
+      "ratio": {
+        "mean": 0.030119641,
+        "max": 0.067268876
+      },
+      "center": {
+        "mean": 0.005297595,
+        "max": 0.015986012
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.1604625,
+        "usable": 48,
+        "outside": 0,
+        "usedWidth": 0.156235417
+      }
+    },
+    "left11": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.030671942,
+        "max": 0.103810549
+      },
+      "ratio": {
+        "mean": 0.031662629,
+        "max": 0.063751672
+      },
+      "center": {
+        "mean": 0.006194202,
+        "max": 0.021478546
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.167382143,
+        "usable": 35,
+        "outside": 0,
+        "usedWidth": 0.146268571
+      }
+    },
+    "left12": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.03217495,
+        "max": 0.07450594
+      },
+      "ratio": {
+        "mean": 0.030145094,
+        "max": 0.066945045
+      },
+      "center": {
+        "mean": 0.007887556,
+        "max": 0.017458791
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.135801786,
+        "usable": 56,
+        "outside": 0,
+        "usedWidth": 0.135801786
+      }
+    },
+    "left13": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.036653175,
+        "max": 0.085527111
+      },
+      "ratio": {
+        "mean": 0.033417521,
+        "max": 0.071207891
+      },
+      "center": {
+        "mean": 0.005457999,
+        "max": 0.012401595
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.176769643,
+        "usable": 30,
+        "outside": 0,
+        "usedWidth": 0.157983333
+      }
+    },
+    "left14": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.031076004,
+        "max": 0.095713565
+      },
+      "ratio": {
+        "mean": 0.03127223,
+        "max": 0.047635248
+      },
+      "center": {
+        "mean": 0.00564701,
+        "max": 0.016962464
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.15595,
+        "usable": 45,
+        "outside": 0,
+        "usedWidth": 0.148602222
+      }
+    },
+    "right01": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.02382638,
+        "max": 0.053261454
+      },
+      "ratio": {
+        "mean": 0.022173976,
+        "max": 0.05172431
+      },
+      "center": {
+        "mean": 0.006219728,
+        "max": 0.019142969
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.177130357,
+        "usable": 29,
+        "outside": 0,
+        "usedWidth": 0.16142069
+      }
+    },
+    "right02": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.078838795,
+        "max": 0.184771321
+      },
+      "ratio": {
+        "mean": 0.075309903,
+        "max": 0.129002973
+      },
+      "center": {
+        "mean": 0.015516269,
+        "max": 0.037115331
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.166721429,
+        "usable": 36,
+        "outside": 0,
+        "usedWidth": 0.155686111
+      }
+    },
+    "right03": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.036524422,
+        "max": 0.083463463
+      },
+      "ratio": {
+        "mean": 0.035544115,
+        "max": 0.073337163
+      },
+      "center": {
+        "mean": 0.008784484,
+        "max": 0.020545532
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.144296429,
+        "usable": 56,
+        "outside": 0,
+        "usedWidth": 0.144296429
+      }
+    },
+    "right04": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.036747174,
+        "max": 0.08673871
+      },
+      "ratio": {
+        "mean": 0.034164398,
+        "max": 0.078565898
+      },
+      "center": {
+        "mean": 0.009236558,
+        "max": 0.018907768
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.146469643,
+        "usable": 56,
+        "outside": 0,
+        "usedWidth": 0.146469643
+      }
+    },
+    "right05": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.055169518,
+        "max": 0.124406897
+      },
+      "ratio": {
+        "mean": 0.052050368,
+        "max": 0.095539668
+      },
+      "center": {
+        "mean": 0.0111805,
+        "max": 0.032831776
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.142271429,
+        "usable": 56,
+        "outside": 0,
+        "usedWidth": 0.142271429
+      }
+    },
+    "right06": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.018767418,
+        "max": 0.061222398
+      },
+      "ratio": {
+        "mean": 0.019002515,
+        "max": 0.034102248
+      },
+      "center": {
+        "mean": 0.005560799,
+        "max": 0.018140985
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.1778625,
+        "usable": 30,
+        "outside": 0,
+        "usedWidth": 0.157366667
+      }
+    },
+    "right07": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.030157497,
+        "max": 0.094006562
+      },
+      "ratio": {
+        "mean": 0.030381171,
+        "max": 0.066043663
+      },
+      "center": {
+        "mean": 0.012784834,
+        "max": 0.036865132
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.233144643,
+        "usable": 8,
+        "outside": 0,
+        "usedWidth": 0.161725
+      }
+    },
+    "right08": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.043777125,
+        "max": 0.145278726
+      },
+      "ratio": {
+        "mean": 0.044744451,
+        "max": 0.068399335
+      },
+      "center": {
+        "mean": 0.013481294,
+        "max": 0.038624636
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.167355357,
+        "usable": 33,
+        "outside": 0,
+        "usedWidth": 0.142630303
+      }
+    },
+    "right09": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.018226918,
+        "max": 0.042331391
+      },
+      "ratio": {
+        "mean": 0.017602338,
+        "max": 0.035572274
+      },
+      "center": {
+        "mean": 0.008335043,
+        "max": 0.020240608
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.155726786,
+        "usable": 50,
+        "outside": 0,
+        "usedWidth": 0.15235
+      }
+    },
+    "right11": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.013057721,
+        "max": 0.038733001
+      },
+      "ratio": {
+        "mean": 0.011983388,
+        "max": 0.032725878
+      },
+      "center": {
+        "mean": 0.012840608,
+        "max": 0.041532612
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.1552875,
+        "usable": 43,
+        "outside": 0,
+        "usedWidth": 0.1458
+      }
+    },
+    "right12": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.047812015,
+        "max": 0.135472318
+      },
+      "ratio": {
+        "mean": 0.048469462,
+        "max": 0.068129124
+      },
+      "center": {
+        "mean": 0.016255027,
+        "max": 0.047216764
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.148126786,
+        "usable": 54,
+        "outside": 0,
+        "usedWidth": 0.146901852
+      }
+    },
+    "right13": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.049013029,
+        "max": 0.136225543
+      },
+      "ratio": {
+        "mean": 0.042916176,
+        "max": 0.063855794
+      },
+      "center": {
+        "mean": 0.009070564,
+        "max": 0.030287115
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.187578571,
+        "usable": 26,
+        "outside": 0,
+        "usedWidth": 0.157115385
+      }
+    },
+    "right14": {
+      "n": 56,
+      "midpoint": {
+        "mean": 0.018401264,
+        "max": 0.040495632
+      },
+      "ratio": {
+        "mean": 0.015597664,
+        "max": 0.034581772
+      },
+      "center": {
+        "mean": 0.012394482,
+        "max": 0.036517029
+      },
+      "box": {
+        "computed": 56,
+        "missed": 0,
+        "width": 0.1515,
+        "usable": 53,
+        "outside": 0,
+        "usedWidth": 0.149724528
+      }
+    },
+    "data1": {
+      "n": 392,
+      "midpoint": {
+        "mean": 0.011668858,
+        "max": 0.026717221
+      },
+      "ratio": {
+        "mean": 0.011473404,
+        "max": 0.023432288
+      },
+      "center": {
+        "mean": 0.004710219,
+        "max": 0.012132724
+      },
+      "box": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.082400765,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.082400765
+      },
+      "corner": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.075941582,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.075941582
+      },
+      "pointAgain": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.067619133,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.067619133
+      },
+      "chosen": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.067619133,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.067619133
+      },
+      "recheck": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        392
+      ]
+    },
+    "data2": {
+      "n": 392,
+      "midpoint": {
+        "mean": 0.015548979,
+        "max": 0.038424968
+      },
+      "ratio": {
+        "mean": 0.015120845,
+        "max": 0.032085866
+      },
+      "center": {
+        "mean": 0.004615808,
+        "max": 0.011689732
+      },
+      "box": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.080718367,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.080718367
+      },
+      "corner": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.074844643,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.074844643
+      },
+      "pointAgain": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.06626301,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.06626301
+      },
+      "chosen": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.06626301,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.06626301
+      },
+      "recheck": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        392
+      ]
+    },
+    "data3": {
+      "n": 392,
+      "midpoint": {
+        "mean": 0.023067318,
+        "max": 0.060390812
+      },
+      "ratio": {
+        "mean": 0.021117471,
+        "max": 0.052041703
+      },
+      "center": {
+        "mean": 0.004349134,
+        "max": 0.0108266
+      },
+      "box": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.089205102,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.089205102
+      },
+      "corner": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.081930867,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.081930867
+      },
+      "pointAgain": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.073031378,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.073031378
+      },
+      "chosen": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.073031378,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.073031378
+      },
+      "recheck": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        392
+      ]
+    },
+    "data4": {
+      "n": 392,
+      "midpoint": {
+        "mean": 0.011005706,
+        "max": 0.029332724
+      },
+      "ratio": {
+        "mean": 0.010729115,
+        "max": 0.022783267
+      },
+      "center": {
+        "mean": 0.004482647,
+        "max": 0.011643411
+      },
+      "box": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.086257398,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.086257398
+      },
+      "corner": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.079897959,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.079897959
+      },
+      "pointAgain": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.070819898,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.070819898
+      },
+      "chosen": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.070819898,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.070819898
+      },
+      "recheck": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        392
+      ]
+    },
+    "data5": {
+      "n": 392,
+      "midpoint": {
+        "mean": 0.009778351,
+        "max": 0.025366816
+      },
+      "ratio": {
+        "mean": 0.009198693,
+        "max": 0.022816987
+      },
+      "center": {
+        "mean": 0.003410105,
+        "max": 0.009616896
+      },
+      "box": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.100221429,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.100221429
+      },
+      "corner": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.093531122,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.093531122
+      },
+      "pointAgain": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.080602806,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.080602806
+      },
+      "chosen": {
+        "computed": 392,
+        "missed": 0,
+        "width": 0.080602806,
+        "usable": 392,
+        "outside": 0,
+        "usedWidth": 0.080602806
+      },
+      "recheck": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        392
+      ]
+    }
+  },
+  "development": {
+    "n": 1456,
+    "midpoint": {
+      "mean": 0.03283736,
+      "max": 0.184771321
+    },
+    "ratio": {
+      "mean": 0.031224364,
+      "max": 0.129002973
+    },
+    "center": {
+      "mean": 0.009225591,
+      "max": 0.047216764
+    },
+    "box": {
+      "computed": 1456,
+      "missed": 0,
+      "width": 0.162614835,
+      "usable": 1099,
+      "outside": 0,
+      "usedWidth": 0.148237307
+    }
+  },
+  "sameDevelopment": {
+    "scores": {
+      "midpoint": {
+        "right": 0,
+        "wrong": 36400,
+        "open": 0
+      },
+      "ratio": {
+        "right": 0,
+        "wrong": 36400,
+        "open": 0
+      },
+      "center": {
+        "right": 0,
+        "wrong": 36400,
+        "open": 0
+      },
+      "fivePoints": {
+        "right": 0,
+        "wrong": 76,
+        "open": 36324
+      },
+      "guard": {
+        "right": 0,
+        "wrong": 0,
+        "open": 36400
+      }
+    },
+    "draw": {
+      "offered": 21816,
+      "open": 14584,
+      "withinThree": 21383,
+      "meanPx": 0.930977047,
+      "meanFraction": 0.003232559,
+      "worstPx": 5.180194907
+    }
+  },
+  "newViews": {
+    "n": 1960,
+    "midpoint": {
+      "mean": 0.014213842,
+      "max": 0.060390812
+    },
+    "ratio": {
+      "mean": 0.013527906,
+      "max": 0.052041703
+    },
+    "center": {
+      "mean": 0.004313583,
+      "max": 0.012132724
+    },
+    "box": {
+      "computed": 1960,
+      "missed": 0,
+      "width": 0.087760612,
+      "usable": 1960,
+      "outside": 0,
+      "usedWidth": 0.087760612
+    },
+    "corner": {
+      "computed": 1960,
+      "missed": 0,
+      "width": 0.081229235,
+      "usable": 1960,
+      "outside": 0,
+      "usedWidth": 0.081229235
+    },
+    "pointAgain": {
+      "computed": 1960,
+      "missed": 0,
+      "width": 0.071667245,
+      "usable": 1960,
+      "outside": 0,
+      "usedWidth": 0.071667245
+    },
+    "chosen": {
+      "computed": 1960,
+      "missed": 0,
+      "width": 0.071667245,
+      "usable": 1960,
+      "outside": 0,
+      "usedWidth": 0.071667245
+    },
+    "recheck": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1960
+    ]
+  },
+  "sameNew": {
+    "scores": {
+      "midpoint": {
+        "right": 0,
+        "wrong": 7840,
+        "open": 0
+      },
+      "ratio": {
+        "right": 0,
+        "wrong": 7840,
+        "open": 0
+      },
+      "center": {
+        "right": 0,
+        "wrong": 7840,
+        "open": 0
+      },
+      "fivePoints": {
+        "right": 0,
+        "wrong": 0,
+        "open": 7840
+      },
+      "guard": {
+        "right": 0,
+        "wrong": 0,
+        "open": 7840
+      }
+    },
+    "draw": {
+      "offered": 7840,
+      "open": 0,
+      "withinThree": 7840,
+      "meanPx": 0.505359662,
+      "meanFraction": 0.001754721,
+      "worstPx": 2.288246003
+    }
+  },
+  "between": {
+    "all": {
+      "midpoint": {
+        "right": 1365687,
+        "wrong": 61193,
+        "open": 0
+      },
+      "ratio": {
+        "right": 1371987,
+        "wrong": 54893,
+        "open": 0
+      },
+      "center": {
+        "right": 1409551,
+        "wrong": 17329,
+        "open": 0
+      },
+      "fivePoints": {
+        "right": 1269300,
+        "wrong": 0,
+        "open": 157580
+      },
+      "guard": {
+        "right": 811596,
+        "wrong": 0,
+        "open": 615284
+      }
+    },
+    "apart": {
+      "midpoint": {
+        "right": 844480,
+        "wrong": 0,
+        "open": 0
+      },
+      "ratio": {
+        "right": 844480,
+        "wrong": 0,
+        "open": 0
+      },
+      "center": {
+        "right": 844480,
+        "wrong": 0,
+        "open": 0
+      },
+      "fivePoints": {
+        "right": 844480,
+        "wrong": 0,
+        "open": 0
+      },
+      "guard": {
+        "right": 644000,
+        "wrong": 0,
+        "open": 200480
+      }
+    },
+    "near": {
+      "midpoint": {
+        "right": 45658,
+        "wrong": 34422,
+        "open": 0
+      },
+      "ratio": {
+        "right": 47205,
+        "wrong": 32875,
+        "open": 0
+      },
+      "center": {
+        "right": 62751,
+        "wrong": 17329,
+        "open": 0
+      },
+      "fivePoints": {
+        "right": 19,
+        "wrong": 0,
+        "open": 80061
+      },
+      "guard": {
+        "right": 0,
+        "wrong": 0,
+        "open": 80080
+      }
+    }
+  },
+  "questions": {
+    "planned": {
+      "used": 3059,
+      "separated": 2041,
+      "scales": {
+        "150": 366,
+        "200": 1183,
+        "250": 346,
+        "300": 1164
+      },
+      "answers": 302841,
+      "covered": 108236,
+      "ambiguous": 4511,
+      "uncovered": 190094,
+      "wrong": 0
+    },
+    "double": {
+      "used": 3059,
+      "separated": 1549,
+      "scales": {
+        "200": 3059
+      },
+      "answers": 302841,
+      "covered": 103476,
+      "ambiguous": 9087,
+      "uncovered": 190278,
+      "wrong": 0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+.foldSession .sheet{padding:15px 17px;gap:10px}
+.readingLine span{white-space:nowrap}
+.foldScale{position:relative;margin:.88rem 7px .38rem;height:9px;background:#deded2;border-radius:3px}
+.foldScale i{position:absolute;inset-block:0;background:#32786a;border:1px solid #174a40}
+.foldScale b{position:absolute;top:-3px;transform:translate(-50%,-50%);width:12px;height:12px;background:#ffca50;border:2px solid #152e27;border-radius:50%;box-shadow:0 0 0 1.5px white}
+.foldScale b::after{content:'';position:absolute;top:8px;left:3px;width:2px;height:9px;background:#132a22;box-shadow:0 0 0 1px #fffefa}
+.foldSession h4{margin:0;font-size:1.12rem}
+.foldSession input[type=range]{min-height:44px}
+.foldPaper{width:100%;max-width:360px;margin-inline:auto;border-radius:15px;background:#f3efe5;cursor:crosshair;touch-action:manipulation}
+.foldSession #foldReading{font-variant-numeric:tabular-nums}
+.foldSession .kicker{font-weight:600}
+.sheetFrame,.depthSheet{display:block;margin-inline:auto;width:100%;height:auto;border-radius:14px;background:#f3efe5}
+.sheetFrame{max-width:min(100%,calc(47svh * var(--sheet-ratio,1.4)));touch-action:manipulation}
+.sheetFrame[tabindex]{cursor:crosshair}
+.depthSheet{max-width:388px;cursor:crosshair;touch-action:manipulation;padding:8px}
+.depthSheet text{font:600 12px "Instrument Sans",system-ui,sans-serif;text-anchor:middle;fill:var(--ink)}
+.depthSheet rect{fill:#f3cb8c;stroke:#91572a;stroke-width:1}
+.placeFlow .actions{justify-content:center}
+.placeFlow .error[hidden],.placeFlow .small:empty{display:none}
+.placeFlow input[type=range]{width:100%;min-height:44px}
+.placeFlow .sheetFrame:focus-visible{outline-offset:3px}
+@media(forced-colors:active){.depthSheet path{stroke:CanvasText}.depthSheet rect{fill:Canvas}}

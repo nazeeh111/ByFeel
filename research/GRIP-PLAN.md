@@ -1,0 +1,21 @@
+# Can the search find the return in actual video?
+
+The camera geometry experiment takes positions as given. This one tests the preceding step. Does the product find a returning object in a real film without a mark on that second pass?
+
+## Test material
+
+Use the human–robot (HR) snapshot movies from [CoMaD](https://github.com/portal-cornell/comad/tree/f6dd03d060b96141cb91cfdfca31b691e1f6b597/snapshot_data). Only **react**, a stirring scene, is for development. Use **cabinet, cart, handover and tabletop** for the subsequent test. We looked at sparse overview images to choose a crop in each scene and check that the blue gripper was present. The earlier marker analysis used independent motion files from the same tasks. The four test pixel sequences and their derived reference tracks have not been scored to select this search. This is a change of task with the same kind of hardware. It does not test new families or cooking styles.
+
+Decode at 12 pictures per second, crop to the rectangles in [grip-inputs.py](grip-inputs.py) and resize to 288 by 216. Exclude the audio. Use a separate [color measurement](grip-reference.mjs) to mark the center of the blue area. Withhold color from the tracker. The marker is an approximate visual proxy, sensitive to occlusion, reflections and different views of the fingers. A displaced robot gripper has no annotation of a cook’s decision. The reference for distances is a fixed location in the image, 22 pixels across and 108 down, regardless of the object behind it. It is a virtual mark in a steady shot.
+
+The development comparison tried different histories and sizes of texture patches. We chose the version that rechecks a wider patch against the chosen picture as it tracks. It gave 24 fully checked returns in the first suggestion, including 18 with both histories found automatically. The largest patch recovered more with extra guesses but gave more misplaced first suggestions. Those numbers informed the choice. They are not the test result.
+
+## Scoring fixed before the four other movies
+
+Starting at frame 12 (counting from zero), make a query every four frames through the last frame. Use the same short timeline as the product. A reference history ends now and starts up to 12 pictures earlier. Require available center measurements in between, a net change of more than four mark radii (11.52 pixels), and no step back by more than one radius. Use the shortest such history. Count how many queries have one. For each, seek a return at least four samples away, within 9.5% of the long side (27.36 pixels) of this landing, with an eligible history in the opposite direction. An opportunity means at least one such return. Treat missing color as unavailable, so an apparent miss or false suggestion may also reflect missing or noisy reference data.
+
+The **primary comparison** gives the search the reference point and both marks on the original pass, like a user who has checked and corrected them. It sees no time, position or direction label for the other pass. Count a first suggestion only if its landing is an eligible return, its proposed earlier and current dots are both within two mark radii of their reference centers, both reference squares respect that tolerance, and the two reference pictures support the indicated direction with no large intervening step back. Count every suggestion, every verified return, any suggestion where no return is labeled, and coverage. Also count the tighter one-radius matches.
+
+As a time-blind comparison choose the nearest actual landing anywhere in the same permitted stretch, with earlier time breaking ties. This privileged baseline uses color-derived centers throughout, and only needs an eligible final frame. Compare its count with the product's **location** count. Report the best of up to three proposals and a separate result giving only the initial final point to the tracker. Both histories must then pass the full check without correction. None of the latter three is the primary endpoint. Do not conceal a task with zero labels or pool development footage into test performance.
+
+All test queries are correlated and share the recording, the robot, the reference procedure and settings. Keep films and tracks local. Publish aggregate counts, code, input hashes and limitations.

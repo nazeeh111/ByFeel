@@ -1,0 +1,621 @@
+{
+  "scope": "First set revisited after observing errors. Second set has later-selected, disjoint intervals from the same four human–human CoMaD movies. Visual references marked by the project assistant. No learning result.",
+  "original": {
+    "cabinet": {
+      "marked": 16,
+      "eligible": 12,
+      "first": {
+        "offered": 3,
+        "unmarked": 0,
+        "sign": 3,
+        "joint6": 1,
+        "joint9": 1,
+        "joint12": 2
+      },
+      "expanded": {
+        "offered": 11,
+        "unmarked": 0,
+        "sign": 11,
+        "joint6": 9,
+        "joint9": 9,
+        "joint12": 10
+      },
+      "correction": {
+        "earliest": 6,
+        "oneOfThree": 10,
+        "afterNoOffer": 0,
+        "afterMiss": 2
+      },
+      "queries": [
+        {
+          "frame": 117,
+          "earlier": true,
+          "updated": true,
+          "source": "shape",
+          "options": false
+        },
+        {
+          "frame": 118,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 119,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 120,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": false
+        },
+        {
+          "frame": 121,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 122,
+          "earlier": false,
+          "updated": false,
+          "source": "shape",
+          "options": true
+        },
+        {
+          "frame": 123,
+          "earlier": false,
+          "updated": false,
+          "source": "shape",
+          "options": true
+        },
+        {
+          "frame": 124,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 125,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 126,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 127,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 128,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        }
+      ],
+      "shortClip": {
+        "offered": 4,
+        "complete": 2
+      }
+    },
+    "cart": {
+      "marked": 16,
+      "eligible": 6,
+      "first": {
+        "offered": 0,
+        "unmarked": 0,
+        "sign": 0,
+        "joint6": 0,
+        "joint9": 0,
+        "joint12": 0
+      },
+      "expanded": {
+        "offered": 6,
+        "unmarked": 0,
+        "sign": 6,
+        "joint6": 6,
+        "joint9": 6,
+        "joint12": 6
+      },
+      "correction": {
+        "earliest": 6,
+        "oneOfThree": 6,
+        "afterNoOffer": 0,
+        "afterMiss": 0
+      },
+      "queries": [
+        {
+          "frame": 97,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 98,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 99,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 100,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 101,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        },
+        {
+          "frame": 102,
+          "earlier": false,
+          "updated": true,
+          "source": "patch",
+          "options": true
+        }
+      ]
+    },
+    "handover": {
+      "marked": 13,
+      "eligible": 10,
+      "first": {
+        "offered": 4,
+        "unmarked": 0,
+        "sign": 4,
+        "joint6": 3,
+        "joint9": 4,
+        "joint12": 4
+      },
+      "expanded": {
+        "offered": 4,
+        "unmarked": 0,
+        "sign": 4,
+        "joint6": 3,
+        "joint9": 4,
+        "joint12": 4
+      },
+      "correction": {
+        "earliest": 6,
+        "oneOfThree": 10,
+        "afterNoOffer": 6,
+        "afterMiss": 0
+      },
+      "queries": [
+        {
+          "frame": 43,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 44,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 45,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 46,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 47,
+          "earlier": true,
+          "updated": true,
+          "source": "texture",
+          "options": true
+        },
+        {
+          "frame": 48,
+          "earlier": true,
+          "updated": true,
+          "source": "shape",
+          "options": true
+        },
+        {
+          "frame": 49,
+          "earlier": true,
+          "updated": true,
+          "source": "texture",
+          "options": true
+        },
+        {
+          "frame": 50,
+          "earlier": true,
+          "updated": true,
+          "source": "texture",
+          "options": true
+        },
+        {
+          "frame": 51,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 52,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        }
+      ]
+    },
+    "tabletop": {
+      "marked": 11,
+      "eligible": 7,
+      "first": {
+        "offered": 6,
+        "unmarked": 0,
+        "sign": 6,
+        "joint6": 2,
+        "joint9": 4,
+        "joint12": 5
+      },
+      "expanded": {
+        "offered": 6,
+        "unmarked": 0,
+        "sign": 6,
+        "joint6": 2,
+        "joint9": 4,
+        "joint12": 5
+      },
+      "correction": {
+        "earliest": 4,
+        "oneOfThree": 7,
+        "afterNoOffer": 1,
+        "afterMiss": 2
+      },
+      "queries": [
+        {
+          "frame": 77,
+          "earlier": true,
+          "updated": true,
+          "source": "texture",
+          "options": true
+        },
+        {
+          "frame": 78,
+          "earlier": false,
+          "updated": false,
+          "source": "texture",
+          "options": true
+        },
+        {
+          "frame": 79,
+          "earlier": false,
+          "updated": false,
+          "source": "texture",
+          "options": true
+        },
+        {
+          "frame": 80,
+          "earlier": true,
+          "updated": true,
+          "source": "shape",
+          "options": true
+        },
+        {
+          "frame": 81,
+          "earlier": true,
+          "updated": true,
+          "source": "shape",
+          "options": true
+        },
+        {
+          "frame": 82,
+          "earlier": true,
+          "updated": true,
+          "source": "shape",
+          "options": true
+        },
+        {
+          "frame": 83,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        }
+      ]
+    }
+  },
+  "additional": {
+    "cabinet": {
+      "marked": 6,
+      "eligible": 3,
+      "first": {
+        "offered": 0,
+        "unmarked": 0,
+        "sign": 0,
+        "joint6": 0,
+        "joint9": 0,
+        "joint12": 0
+      },
+      "expanded": {
+        "offered": 1,
+        "unmarked": 0,
+        "sign": 1,
+        "joint6": 0,
+        "joint9": 0,
+        "joint12": 1
+      },
+      "correction": {
+        "earliest": 0,
+        "oneOfThree": 2,
+        "afterNoOffer": 1,
+        "afterMiss": 1
+      },
+      "queries": [
+        {
+          "frame": 45,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": false
+        },
+        {
+          "frame": 46,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 47,
+          "earlier": false,
+          "updated": false,
+          "source": "patch",
+          "options": true
+        }
+      ]
+    },
+    "cart": {
+      "marked": 16,
+      "eligible": 1,
+      "first": {
+        "offered": 0,
+        "unmarked": 0,
+        "sign": 0,
+        "joint6": 0,
+        "joint9": 0,
+        "joint12": 0
+      },
+      "expanded": {
+        "offered": 0,
+        "unmarked": 0,
+        "sign": 0,
+        "joint6": 0,
+        "joint9": 0,
+        "joint12": 0
+      },
+      "correction": {
+        "earliest": 1,
+        "oneOfThree": 1,
+        "afterNoOffer": 1,
+        "afterMiss": 0
+      },
+      "queries": [
+        {
+          "frame": 144,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        }
+      ]
+    },
+    "handover": {
+      "marked": 12,
+      "eligible": 9,
+      "first": {
+        "offered": 6,
+        "unmarked": 0,
+        "sign": 4,
+        "joint6": 4,
+        "joint9": 4,
+        "joint12": 4
+      },
+      "expanded": {
+        "offered": 6,
+        "unmarked": 0,
+        "sign": 4,
+        "joint6": 4,
+        "joint9": 4,
+        "joint12": 4
+      },
+      "correction": {
+        "earliest": 4,
+        "oneOfThree": 7,
+        "afterNoOffer": 3,
+        "afterMiss": 2
+      },
+      "queries": [
+        {
+          "frame": 61,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 64,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 65,
+          "earlier": true,
+          "updated": true,
+          "source": "shape",
+          "options": true
+        },
+        {
+          "frame": 66,
+          "earlier": false,
+          "updated": false,
+          "source": "texture",
+          "options": true
+        },
+        {
+          "frame": 67,
+          "earlier": true,
+          "updated": true,
+          "source": "texture",
+          "options": true
+        },
+        {
+          "frame": 68,
+          "earlier": true,
+          "updated": true,
+          "source": "texture",
+          "options": false
+        },
+        {
+          "frame": 69,
+          "earlier": true,
+          "updated": true,
+          "source": "texture",
+          "options": false
+        },
+        {
+          "frame": 70,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 71,
+          "earlier": false,
+          "updated": false,
+          "source": "shape",
+          "options": true
+        }
+      ]
+    },
+    "tabletop": {
+      "marked": 16,
+      "eligible": 6,
+      "first": {
+        "offered": 2,
+        "unmarked": 0,
+        "sign": 1,
+        "joint6": 0,
+        "joint9": 1,
+        "joint12": 1
+      },
+      "expanded": {
+        "offered": 2,
+        "unmarked": 0,
+        "sign": 1,
+        "joint6": 0,
+        "joint9": 1,
+        "joint12": 1
+      },
+      "correction": {
+        "earliest": 6,
+        "oneOfThree": 6,
+        "afterNoOffer": 4,
+        "afterMiss": 1
+      },
+      "queries": [
+        {
+          "frame": 11,
+          "earlier": true,
+          "updated": true,
+          "source": "shape",
+          "options": true
+        },
+        {
+          "frame": 12,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 13,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 14,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 15,
+          "earlier": false,
+          "updated": false,
+          "source": "ask",
+          "options": true
+        },
+        {
+          "frame": 16,
+          "earlier": false,
+          "updated": false,
+          "source": "texture",
+          "options": true
+        }
+      ]
+    }
+  },
+  "sha256": {
+    "research/NEXT-OBJECTS.md": "5a31d7faf622a3c5a1dcb45a2787c0be0774694249c10d3d4ee94234693d2fbf",
+    "research/next-objects.mjs": "a8a187274e6459d3e041435b33e08871b9ce9776e8adae9f809bffdfbb87724a",
+    "research/new-objects.mjs": "ae20dec64ba59f5991d00bf9f8d8ce2e7b787636e165076ed4d2e3582dd2dfa4",
+    "app/assist-pass.mjs": "3d4b50881e5ac661584c57cc981e244f27d06dab8eab25a96f0096cf622dc2a1",
+    "app/local-color.mjs": "e1a02d53f3b71736ee3e68a14bb616111be83b3a48e15879c56a5632bbd0024f",
+    "reports/objects.json": "765acbffc4672e54056fd6924ca7ae2ec401e59b5ba3c2286aa86bb344be3978"
+  }
+}

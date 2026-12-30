@@ -23,8 +23,9 @@ function sample(filter,count){
   return run(['-i',file,'-an','-vf',filter+',crop=88:88:942:38,scale=200:200:flags=lanczos',
     '-fps_mode','passthrough','-frames:v',String(count),'-pix_fmt','rgb24','-f','rawvideo','-'])
 }
-const decoded=Buffer.concat([sample('fps=8',40),sample('trim=start_frame=56:end_frame=80,select=not(mod(n\\,2))',12)])
-const total=52
+const decoded=Buffer.concat([sample('fps=8',40),sample('trim=start_frame=56:end_frame=80,select=not(mod(n\\,2))',12),
+  sample('trim=start_frame=73:end_frame=84,select=eq(n\\,0)+eq(n\\,2)+eq(n\\,8)+eq(n\\,10)',4)])
+const total=56
 if(decoded.length!==size*size*total*3)throw Error('Check clip duration.')
 const canvas=Buffer.alloc(w*h*total*3)
 // A circular matte is burned into every frame. This radius and these
@@ -48,16 +49,17 @@ for(let pos=0;pos<jpeg.length;){
   images.push('data:image/jpeg;base64,'+jpeg.subarray(pos,end+2).toString('base64'))
   pos=end+2
 }
-if(new Set(images.slice(0,40)).size!==40||new Set(images.slice(40)).size!==12||images.length!==total)throw Error('Check for repeated pictures')
+if(new Set(images.slice(0,40)).size!==40||new Set(images.slice(40,52)).size!==12||new Set(images.slice(52)).size!==4||images.length!==total)throw Error('Check for repeated pictures')
 const reel=checkedReel({format:'by-feel/clip-1',fps:8,images:images.slice(0,40)})
-const frames=images.slice(40)
+const frames=images.slice(40,52)
+const passImages=images.slice(52)
 const lesson={title:'Folding the corn',by:'',kind:'open',example:true,instruction:'Mix the corn without spilling any over the edge.',
   moments:[{at:74/30,near:66/30,reason:'manual',sense:'sight',cue:'Watch the bowl of the spoon reappear over the kernels.',
     action:'Begin the next sweep when the first spoonful falls back. Look beyond the crop to check the rim.',
     early:'The kernels still hide most of the spoon.',late:'',change:'unknown',
     adapt:'In a smaller bowl, try a shorter sweep. Watch how close the kernels get to the rim.',
     stills:[frames[9],frames[5]],judged:true,replay:{images:frames,mark:9,interval:67}}],samples:[],credit:'captaincook4d'}
-for(const [name,text] of [['Folding the corn.json',transfer(lesson,{pictures:true,replays:true})],['mix.byfeelclip',JSON.stringify(reel)]]){
+for(const [name,text] of [['passes.json',JSON.stringify(passImages)],['Folding the corn.json',transfer(lesson,{pictures:true,replays:true})],['mix.byfeelclip',JSON.stringify(reel)]]){
   const dest=output+'/'+name
   try{writeFileSync(dest,text,{flag:'wx'})}
   catch(err){if(err.code!=='EEXIST'||readFileSync(dest,'utf8')!==text)throw err}

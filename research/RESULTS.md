@@ -4,6 +4,52 @@
 
 There are three kinds of evidence here. Published human data let us test particular measurements and predictions. Synthetic cases test behavior under known assumptions. The local browser checks test whether the product works. **No observation here measures a novice learning a real expert's technique with BY FEEL.** No participants were contacted or enrolled.
 
+## Can a fold travel to a different sheet?
+
+The [line experiment](PLACE.md) separates three questions. **Where was the mark?** From five additional camera views and known grid points, the mean error in recovered position was 0.431 percentage points of the sheet’s depth. **What stays the same?** A second drawing chosen for that particular first mark separated all three size rules on 2,041 of 3,059 usable grid measurements. Always doubling the depth did so on 1,549. Those are computed answer sets. A maker can find all three explanations wrong. **Where should it go now?** Holding proportion fixed, the guide landed within three analysis pixels in all 7,840 transfers between those five views. The mean error was 0.505 pixels on a 288-pixel long side. The new photos share a single physical pattern. None of these comparisons involved a human learner.
+
+Directional advice has a real cost. Across two collections, the [range check](../reports/placement.json) gave 811,596 correct calls and left 615,284 open. A plain four-corner calculation with a five-percentage-point dead band gave 1,269,300 correct and left 157,580 open. Neither made a wrong call there. On equal-position pairs **within** the development collection, the simpler cutoff gave 76 false corrections out of 36,400 and the range check gave none. We keep the conservative rule for uncertain marks. [Independent count](../reports/placement-audit.json) · [Different angles in the browser](../reports/line-camera.json)
+
+### Can one answer pass as both people?
+
+In the pastry example, two predicted creases on a 30 cm sheet lie 4 cm apart. With uncertain taps, a 9.6 cm mark could count for **both**. The [two-maker test](FOLD-TEST.md) chooses 32 cm and 51 cm. It requires different readings for each person at each size. It also prevents an accepted pair for a maker from fitting either alternative quantity under the stated rounding model.
+
+Of 10,248 constructed rule pairs on previously studied camera measurements, 8,236 supported two distinct recovered rules. The search proposed a test for 7,451. Always using 30 and 45 cm supported 3,373. Selecting the best single fixed pair with full access to the cases gave 6,540. The [arithmetic audit](../reports/fold-audit.json) checks possible continuations in every chosen range. These are conditional checks on simulated decisions. [Design and failures](FOLD-TEST.md#how-often-could-a-test-be-set)
+
+## When a tool passes twice
+
+Three separate questions matter. Can we find the same object? Can we compare a gap from a different viewpoint? Would the maker still use that gap to decide? Only the first two have measurement results. [How a maker can reject a rule](PASSES.md)
+
+### What the video can find
+
+**First, an independent color reference for a grayscale search.** We used [CoMaD](https://github.com/portal-cornell/comad) scenes with a blue robot gripper. Its approximate center came from color. The search got grayscale images, one final dot and a reference. For the main return check the original history was also supplied, as if the maker had already checked both marks. Four tasks were reserved after development on stirring. We inspected sparse previews to select crops. Out of 96 query times, 38 had a usable original history and **seven** had an eligible return. The first suggestions fully matched two out of seven. Supplying only the final point yielded zero fully automatic pairs. The closest landing by position alone, with access to color-derived locations, found zero eligible returns. Cabinet and tabletop had no eligible returns under these criteria. [Plan and definition of a hit](GRIP-PLAN.md) · [Counts by task](../reports/grip.json)
+
+After seeing those results we added a compact color cue and a wider texture recheck. That version offered eight returns, matching seven, with one extra. With just the original dot it matched six pairs among seven proposals. This follow-up uses the same movies and the search now has access to the **same color signal as the reference**. It cannot independently validate the technique. [Engineering check](../reports/grip-color.json)
+
+**Next, objects moved by people.** I used visual positions marked by the project assistant from 16-picture sequences in four different human–human movies, before running the product on those positions. The labels are approximate and the checks share frames. The earlier motion-capture analysis used separate files from the same activities. There is no assumption of frame alignment between the cameras and those recordings.
+
+We asked for one earlier position from the final dot and a fixed reference. A joint hit requires the same direction, a sufficiently large reference change over the suggested interval and an earlier dot within nine pixels at 288 × 216 resolution. All eligible times are in the denominator, including abstentions. [Plan](OBJECTS-PLAN.md) · [Annotated positions](object-labels.mjs) · [First results](../reports/objects.json)
+
+| First four movements | Eligible | Original automatic offers | Joint hits | Fixed half-second hits | Revised hits on these same movements |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Yellow bottle at a cabinet | 12 | 3 | 1 | 0 | 9 |
+| Cap moving into a cart | 6 | 0 | 0 | 0 | 6 |
+| Cap in a handover | 10 | 4 | 4 | 2 | 4 |
+| Pale plate on a table | 7 | 6 | 4 | 3 | 4 |
+| Total | 35 | 13 | 9 | 5 | 23 |
+
+All 13 original suggestions had the intended sign. Six met a tighter six-pixel criterion, eleven a looser twelve-pixel criterion. Copying the end position yields no change and no joint hits. The revised search separates connected patches of the same color. It offered 27 answers and met the nine-pixel test 23 times **on cases that informed the change**. On a single bottle movement the search initially found no returns. After revision it offered four pairs and two passed both position checks in an [exploratory short excerpt](OBJECTS-EXTRA.md). Those are repeated queries about one event.
+
+**The improvement did not carry to the next set.** We fixed the revision and marked four other movements in separate time intervals of the same movies. The scenes had already been seen in overview. The previous algorithm offered eight answers and achieved five joint hits. The new one offered nine answers, got six signs right and achieved the same **five joint hits in 19 opportunities**. The six-pixel and twelve-pixel results were four and six. No claim of a robust automatic tracker is warranted.
+
+The earlier picture can now be corrected by tapping one of three actual samples. In the additional set, 16 of 19 queries had a marked option with at least a 20-pixel difference. Just showing the earliest picture supplied 11. In the original set, the counts were 33 and 22 out of 35. These are upper bounds on the useful evidence offered if someone chooses and marks correctly. They say nothing about how easily a person can do that. [Plan](NEXT-OBJECTS.md) · [New positions](new-objects.mjs) · [Per-query record](../reports/next-objects.json)
+
+### What the camera can reverse
+
+A true change can appear to go the other way. The [tilted-board calculation](EDGE.md) compares distances to two real parallel edges in a fixed view of a plane. From the supplied positions in 26 photographs, the check returned 64,184 correct signs, zero wrong and 400 open on 64,584 changes. On another 12,948 pairs with the same true distance, it left all open. The raw ratio without any allowance got every unequal case right but also reported a change on 12,946 of the equal cases. A signed-integer implementation checks the guarded counts independently. These are static positions and constructed changes from one image collection.
+
+With just one fixed point the [angle sensitivity check](VIEW.md) gave 319 correct and zero wrong calls in 6,720 simulated views of 840 recorded chest-to-hand intervals under its specified planar model. A simpler rule allowing only for tap uncertainty made 468 calls, also all correct in that condition. Asking instead about 3D distance made **23 of the 319 calls wrong**. The notebook cannot recover motion toward the lens from the size of a projected gap.
+
 ## The moment between pictures
 
 An ordered change can have an early phase, a short opportunity and a late phase. Take twelve distinct pictures. With truthful replies and one continuous opportunity, the [Blood search](WINDOWS.md) needs at most five answers to find an actual accepted picture whenever one exists and narrow each boundary to two adjacent possibilities or fewer. Seven answers suffice for exact boundaries. The independent solver checked 57,694 subproblems. It reproduced all 2,912 rows and checked every fixed five-picture set. No fixed five found more than 70 of the 78 possible nonempty intervals. [Search table](../reports/windows.json) · [Python audit](../reports/window-audit.json)

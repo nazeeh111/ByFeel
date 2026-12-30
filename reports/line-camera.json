@@ -1,0 +1,130 @@
+{
+  "scope": "Private macOS WebKit views. Two uncorrected OpenCV grid photos, scripted taps and size choices, two saved records tested on paper inputs and drawings. Close-up controls checked on the cover illustration. No human test.",
+  "sha256": "5ea36d1d7e73be5320d8e4e349698913a1d94be818038c61b7643b634e3faba1",
+  "inputs": {
+    "left02.jpg": "052e700bbcc865c112958ec2ea105cb1bce4deca50ac8d6efae13adca9df7a2c",
+    "right04.jpg": "d5874ff3d948dbb673beb035dd70aef5e517119ff626ecdfd612fdd6a1eec32e"
+  },
+  "runs": {
+    "320": {
+      "screens": [
+        "lineupload",
+        "linephoto",
+        "linepermit",
+        "linedepth",
+        "placeruler",
+        "linesave",
+        "linefile",
+        "linetry",
+        "linecompare",
+        "pairphotos",
+        "pairmarking",
+        "pairrule",
+        "pairborn",
+        "pairnames",
+        "pairpaper",
+        "pairwrites",
+        "pairreads",
+        "pairpaperend",
+        "linezoom",
+        "linefine",
+        "lineexact",
+        "linezoomend"
+      ],
+      "linedepth": {
+        "low": 3147,
+        "mark": 3956,
+        "high": 4793,
+        "rule": "start",
+        "answer": 20,
+        "scale": 200
+      },
+      "placeruler": {
+        "ruler": "3.1"
+      },
+      "linetry": {
+        "guide": "26"
+      }
+    },
+    "390": {
+      "screens": [
+        "lineupload",
+        "linephoto",
+        "linepermit",
+        "linedepth",
+        "placeruler",
+        "linesave",
+        "linefile",
+        "linetry",
+        "linecompare",
+        "pairphotos",
+        "pairmarking",
+        "pairrule",
+        "pairborn",
+        "pairnames",
+        "pairpaper",
+        "pairwrites",
+        "pairreads",
+        "pairpaperend",
+        "linezoom",
+        "linefine",
+        "lineexact",
+        "linezoomend"
+      ],
+      "linedepth": {
+        "low": 3142,
+        "mark": 3952,
+        "high": 4791,
+        "rule": "start",
+        "answer": 20,
+        "scale": 200
+      },
+      "placeruler": {
+        "ruler": "3.1"
+      },
+      "linetry": {
+        "guide": "26"
+      }
+    },
+    "1024": {
+      "screens": [
+        "lineupload",
+        "linephoto",
+        "linepermit",
+        "linedepth",
+        "placeruler",
+        "linesave",
+        "linefile",
+        "linetry",
+        "linecompare",
+        "pairphotos",
+        "pairmarking",
+        "pairrule",
+        "pairborn",
+        "pairnames",
+        "pairpaper",
+        "pairwrites",
+        "pairreads",
+        "pairpaperend",
+        "linezoom",
+        "linefine",
+        "lineexact",
+        "linezoomend"
+      ],
+      "linedepth": {
+        "low": 3198,
+        "mark": 4012,
+        "high": 4851,
+        "rule": "start",
+        "answer": 20,
+        "scale": 200
+      },
+      "placeruler": {
+        "ruler": "3.2"
+      },
+      "linetry": {
+        "guide": "27"
+      }
+    }
+  }
+}

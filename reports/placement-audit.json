@@ -1,0 +1,32 @@
+{
+  "scope": "Integer coefficient bounds and separate Python counts on measured grid points.",
+  "sha256": {
+    "research/check-placement.py": "00df93d3c907f903c9eba8a4d8a11ce9cf9a3c8e2af2c3e67b7a7cda78119b98",
+    "research/placement-bounds.cpp": "f6f389e850cf15ce7f63bf16521388343eeb461dbc23dea47897d7aed82afed8",
+    "reports/placement.json": "18ac2b7d146398b076847ba754a076fd289920c7de4288d4e0dd0a274b554f5e"
+  },
+  "rows": 3416,
+  "computed": 3416,
+  "between": {
+    "all": {
+      "right": 811596,
+      "open": 615284,
+      "wrong": 0
+    },
+    "near": {
+      "right": 0,
+      "open": 80080,
+      "wrong": 0
+    },
+    "apart": {
+      "right": 644000,
+      "open": 200480,
+      "wrong": 0
+    }
+  },
+  "falseEqual": [
+    0,
+    0
+  ],
+  "rowDigest": "bb51ddea90e0067b40008551982e333dd9f7cf4aabde16d64ab1b6e248176be7"
+}

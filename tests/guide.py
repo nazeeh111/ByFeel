@@ -23,13 +23,15 @@ engine = 'work/guide-engine'
 subprocess.run(['clang','-fobjc-arc','-Wno-deprecated-declarations','-framework','Cocoa',
                 '-framework','WebKit','tests/engine.m','-o',engine],check=True)
 sessions = {
-    'BY FEEL':'home,guidepick,guideenter,guidefirst,replyanother,replyboth,replydone',
+    'BY FEEL':'home,guidepick,guideenter,guidefirst,replyanother,replyboth,replydone,boardstart,boardview,boardside,foldbegin,folddrawing,foldmargin,foldblank,foldchoice,foldreveal,foldrepeat,foldproportion,foldspecial,folddone',
     'Your moment':'guideenter,guidefirst,replyanother,replyboth,replydone',
     'One pour':'guidepour,guideheight,guidefail',
+    'One fold':'guidefold,guidehands',
     'Two kitchens':'guideswitch',
     'Folding the corn':'guidecorn',
     'Just right':'readytest,readnow',
     'One spoon':'guidecompare',
+    'Two passes':'backbeat,passanswer,mirrored,mirrortest,mirrorback',
     'Two rhythms':'guiderhythm,tryrhythm',
     'Mira’s dip':'guideyogurt',
     'Toast':'guideshade',
@@ -42,7 +44,7 @@ for name, steps in sessions.items():
     env.update(SCREENS=steps, SHOTS='none', STARTER=name)
     if steps == 'card':
         env['CARD']='1'
-    p = subprocess.run([engine,'390'], env=env, capture_output=True,text=True,timeout=180)
+    p = subprocess.run([engine,'390'], env=env, capture_output=True,text=True,timeout=1200)
     if p.returncode:
         print(p.stdout[-1100:],p.stderr[-250:])
         raise ValueError(f'Failed to start {name} (engine code {p.returncode})')
