@@ -8,7 +8,7 @@ from math import comb, isfinite
 from pathlib import Path
 from random import Random
 from statistics import median, mean
-import csv, json, secrets
+import csv, json, re, secrets
 
 RECIPE = 'Stir cold plain yogurt and add water a little at a time until the sauce feels right.'
 ARMS = ('lesson','film','text')
@@ -16,7 +16,7 @@ RATERS = ('oak','reed','pine')
 PHASES = ('immediate','delayed')
 OUTCOME = ['status','finished_utc','width_mm','cross_mm','access','unfamiliar']
 KEY = ['code','role','participant','set','arm','phase','kitchen','order','target']
-PROTOCOL = 'by-feel-transfer/2'
+PROTOCOL = 'by-feel-transfer/3'
 CHANNELS = ('result','technique')
 PRESENTATIONS = ['judge','group','channel','alias','code','kitchen']
 
@@ -46,6 +46,9 @@ def by_code(path,fields,expected):
 def design(blocks,seed):
     check(isinstance(blocks,int) and 1<=blocks<=50,'Use 1 to 50 blocks of 12 adults.')
     rng=Random(seed)
+    # One new prompt-order coin per matched set. Keep the rest of the
+    # design, including the blind presentation aliases, on separate streams.
+    prompt=Random(seed+'-return-prompts')
     codes=set()
     def code():
         c='%08X'%rng.getrandbits(32)
@@ -63,12 +66,13 @@ def design(blocks,seed):
         rng.shuffle(strata)
         for order,kitchens in strata:
             stratum=f'{b+1:02d}-{order}-{kitchens}'
+            delayed_order=prompt.choice(('AB','BA'))
             methods=list(ARMS)
             rng.shuffle(methods)
             for arm in methods:
                 serial+=1
                 pid=f'N{serial:04d}'
-                for phase,kitchen,targets in zip(PHASES,kitchens,[order,order[::-1]]):
+                for phase,kitchen,targets in zip(PHASES,kitchens,[order,delayed_order]):
                     for i,target in enumerate(targets):
                         add('learner',pid,stratum,arm,phase,kitchen,i+1,target)
     mapping={judge:{mode:{k:rng.choice(['AB','BA']) for k in 'XY'} for mode in CHANNELS} for judge in RATERS}
@@ -113,7 +117,8 @@ def create(folder,blocks=1,seed=None):
 
 def read_design(folder):
     spec=json.loads((folder/'assignment.json').read_text())
-    check(spec['protocol']==PROTOCOL and spec['recipe']==RECIPE,'Recipe or protocol differs.')
+    check(spec['protocol']==PROTOCOL and spec['recipe']==RECIPE,
+          'Wrong recipe or protocol. Use the original kit for existing data (v0.4.0 for protocol 2).')
     key,mapping=design(spec['blocks'],spec['seed'])
     plan=presentation_plan(key,spec['seed'])
     check(load_rows(folder/'presentation.csv',PRESENTATIONS)==plan,'Presentation key changed.')
@@ -122,8 +127,47 @@ def read_design(folder):
     return key,mapping,spec['digest']
 
 def clock(value):
-    check(value.endswith('Z'),'Use UTC instants ending in Z.')
+    check(re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?Z',value),
+          'Use a UTC instant like 2026-01-05T14:21:00Z.')
     return datetime.fromisoformat(value)
+
+def swap_probability(deltas):
+    # Sum over every sign pattern. A change from reversed to correct
+    # contributes two units, so counting only wins and losses is insufficient.
+    counts={0:1}
+    for d in deltas:
+        if not d:continue
+        updated=Counter()
+        for value,n in counts.items():
+            updated[value+d]+=n
+            updated[value-d]+=n
+        counts=updated
+    observed=abs(sum(deltas))
+    return sum(n for value,n in counts.items() if abs(value)>=observed)/sum(counts.values())
+
+def switch_check(lesson,film,primary):
+    # One learner per support per set. Each item is +1 (both targets),
+    # -1 (both other), or 0 (same twice, uncertain or invalid).
+    right=lesson.count(1)
+    opposite=lesson.count(-1)
+    informative=right+opposite
+    prompt_p=sum(comb(informative,k) for k in range(right,informative+1))/2**informative
+    deltas=[a-b for a,b in zip(lesson,film,strict=True)]
+    signed_p=swap_probability(deltas)
+    return {
+        'sets':len(deltas),
+        'lesson_prompt':{'as_requested':right,'opposite':opposite,'uninformative':len(lesson)-informative,
+                         'one_sided_exact_p':prompt_p},
+        'lesson_minus_film':{'mean_signed_difference':mean(deltas),'two_sided_exact_p':signed_p},
+        'all_three_thresholds_met':(primary['risk_difference']>0 and primary['two_sided_exact_p']<=.05
+                                    and prompt_p<=.05 and sum(deltas)>0 and signed_p<=.05)
+    }
+
+def pair_kind(rows):
+    if not all(r['conditions'] for r in rows):return 'invalid'
+    if any(r['chosen'] is None for r in rows):return 'unclear'
+    if rows[0]['chosen']==rows[1]['chosen']:return 'both_'+rows[0]['chosen']
+    return 'joint' if rows[0]['chosen']==rows[0]['teacher'] else 'opposite'
 
 def assess(folder,screen_only=False,expected_screen=None):
     key,mapping,digest=read_design(folder)
@@ -167,20 +211,23 @@ def assess(folder,screen_only=False,expected_screen=None):
         if role=='anchor': continue
         results,techniques=[],[]
         for judge in RATERS:
-            v=ballot[judge,c]
             for field,bucket in [('result',results),('technique',techniques)]:
-                answer=v[field]
+                answer=ballot[judge,c][field]
                 check(answer in (['missing'] if missing else ['L','R','tie']),f'Invalid {judge} vote for {c}.')
-                target_side='LR'[mapping[judge][field][k].index(t)]
-                bucket.append(answer==target_side)
-        joint=sum(a and b for a,b in zip(results,techniques))>=2
+                bucket.append(mapping[judge][field][k]['LR'.index(answer)] if answer in ('L','R') else None)
+        # Decode the two reference maps separately. A tie, a missing vote or
+        # a split across channels never votes for the other maker by default.
+        votes=Counter(a for a,b in zip(results,techniques) if a and a==b)
+        chosen=next((maker for maker,n in votes.items() if n>=2),None)
+        joint=chosen==t
         if role=='expert':
             expert_hits[k,t]+=int(joint)
         else:
             arm,phase=r['arm'],r['phase']
             compliant=(not missing and o['unfamiliar']=='yes' and o['access']==(arm if phase=='immediate' else 'none'))
             learners[r['participant'],phase].append({'arm':arm,'stratum':r['set'],'teacher':t,'missing':missing,
-                'conditions':compliant,'joint':joint,'result':sum(results)>=2,'technique':sum(techniques)>=2,
+                'conditions':compliant,'chosen':chosen,'joint':joint,
+                'result':results.count(t)>=2,'technique':techniques.count(t)>=2,
                 'width':width,'kitchen':k})
             events['missing']+=int(missing)
             events['wrong_setting_or_access']+=int(not missing and not compliant)
@@ -204,19 +251,17 @@ def assess(folder,screen_only=False,expected_screen=None):
             check(sorted(entries)[0][1]<sorted(entries)[1][1],f'Attempt order does not match key for {pid} at {phase}.')
     for pid,phase in learners:
         if phase!='delayed': continue
-        first,last=times[pid,'immediate'],times[pid,'delayed']
-        # Each delayed attempt needs a completed original attempt for the same teacher.
-        for entry in learners[pid,phase]:
-            row0=next(r for r in learners[pid,'immediate'] if r['teacher']==entry['teacher'])
-            if entry['missing']: continue
-            i1=learners[pid,phase].index(entry)+1
-            late=dict(last)[i1]
-            early=dict(first).get(3-i1)
-            days=(late-early).total_seconds()/86400 if early else None
-            if days is None or not 6<=days<=8:
+        # Reassigning the two prompts must not change who passes the clock
+        # check. Use the whole visit window, independent of target labels.
+        first=[stamp for _,stamp in times[pid,'immediate']]
+        originally_valid=all(row['conditions'] for row in learners[pid,'immediate'])
+        last=dict(times[pid,'delayed'])
+        for index,entry in enumerate(learners[pid,phase],1):
+            if entry['missing']:continue
+            if len(first)!=2 or any(not 6<=(last[index]-early).total_seconds()/86400<=8 for early in first):
                 events['outside_window_or_no_first_attempt']+=1
                 entry['conditions']=False
-            if not row0['conditions']: entry['conditions']=False
+            if not originally_valid:entry['conditions']=False
     summary['events']=dict(events)
     groups=defaultdict(dict)
     endpoints=defaultdict(list)
@@ -226,7 +271,10 @@ def assess(folder,screen_only=False,expected_screen=None):
         valid=all(e['conditions'] for e in rows)
         score={k:int(valid and all(e[k] for e in rows)) for k in ('joint','result','technique')}
         score['missing']=int(any(e['missing'] for e in rows))
-        score['invalid']=int(not valid)
+        kind=pair_kind(rows)
+        for name in ('opposite','both_A','both_B','unclear','invalid'):
+            score[name]=int(kind==name)
+        score['signed']=score['joint']-score['opposite']
         score['raw_joint']=int(all(e['joint'] for e in rows))
         score['width_errors']=[abs(e['width']-centers[e['kitchen']+e['teacher']]) for e in rows if e['width'] is not None]
         endpoints[phase,arm].append(score)
@@ -235,7 +283,7 @@ def assess(folder,screen_only=False,expected_screen=None):
     for (phase,arm),scores in endpoints.items():
         errors=sum((v['width_errors'] for v in scores),[])
         summary['endpoints'][phase+'_'+arm]=dict(n=len(scores),**{k:sum(s[k] for s in scores)
-            for k in ['joint','result','technique','missing','invalid','raw_joint']},
+            for k in ['joint','opposite','both_A','both_B','unclear','invalid','signed','result','technique','missing','raw_joint']},
             width_readings=len(errors),median_absolute_error_mm=median(errors) if errors else None)
     contrasts={}
     for phase,control in product(PHASES,['film','text']):
@@ -250,6 +298,9 @@ def assess(folder,screen_only=False,expected_screen=None):
             'two_sided_exact_p':p,'bounds_if_all_invalid_unknown':[rd-mean(b['invalid'] for a,b in pairs),rd+mean(a['invalid'] for a,b in pairs)]}
     summary['primary']='delayed_vs_film'
     summary['contrasts']=contrasts
+    returned=[a for (p,_),a in groups.items() if p=='delayed']
+    summary['switch_check']=switch_check([a['lesson']['signed'] for a in returned],
+        [a['film']['signed'] for a in returned],contrasts['delayed_vs_film'])
     return summary
 
 def power(n,p,q):
@@ -277,9 +328,11 @@ if __name__=='__main__':
     ap.add_argument('--blocks',type=int,default=1)
     ap.add_argument('--expected-screen',help='Digest retained at the expert check, for comparison with the current records')
     args=ap.parse_args()
+    if args.command=='analyze' and not args.expected_screen:
+        ap.error('Supply --expected-screen from the saved expert check before any learner sessions.')
     if args.command=='plan':
         for blocks in (1,4,8,12,16,20,24,30):
-            print(blocks,'blocks',blocks*12,'people',round(power(blocks*4,.5,.25),3),'illustrative power')
+            print(blocks,'blocks',blocks*12,'people',round(power(blocks*4,.5,.25),3),'illustrative power for the primary comparison only')
     elif args.folder is None:ap.error('Specify a private study folder.')
     elif args.command=='init':print(create(args.folder,args.blocks))
     else:print(json.dumps(assess(args.folder,args.command=='screen',args.expected_screen),indent=2))

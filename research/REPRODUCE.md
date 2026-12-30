@@ -12,6 +12,7 @@ node --test --test-concurrency=2 tests/*.test.mjs
 python3 -B policy/audit.py
 python3 -B study/test_trial.py
 python3 -B study/check_disk.py
+python3 -B study/check_switch.py
 python3 -B tests/crossover_checks.py
 python3 -B research/check-boards.py
 python3 -B research/check-placement.py

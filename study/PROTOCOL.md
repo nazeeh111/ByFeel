@@ -1,6 +1,6 @@
 # Can a beginner keep two cooks’ ways distinct?
 
-**Prospective protocol 2. No one has been enrolled.** This is a proposed pilot and analysis plan. It has not been registered, ethically reviewed or run. The software tests use synthetic inputs. The two people in the example lesson are fictional.
+**Prospective protocol 3. No one has been enrolled.** This is a proposed pilot and analysis plan. It has not been registered, ethically reviewed or run. The software tests use synthetic inputs. The two people in the example lesson are fictional.
 
 A good answer needs more than a sauce everyone likes. The same novice must reproduce cook A when asked for A, and B when asked for B. In each case, strangers who know the two reference styles should recognize both how the novice made it and what came out. A week later, change the kitchen and take the help away.
 
@@ -31,7 +31,7 @@ Offer identical materials within each setting. Do not say “thick”, “thin�
 
 Recruit adults who have never trained for, regularly made or been taught this method, who have not seen the app examples, and who cannot identify the demonstrators. Record the screening criteria, declines, dropouts and previous relevant experience before allocation. Assign people to the next opaque learner ID after consent. An independent coordinator keeps the key concealed from recruiters and judges. Do not let novices choose their teacher or support.
 
-One block assigns 12 novices in four matched sets of three. Each set has one assignment to each support, randomly permuted. Everyone in a set attempts the same two teachers in the same order in the same kitchens. Across the four sets, both teacher orders and both kitchen orders occur. Reverse the teacher order in the second kitchen. The method stays fixed within person to avoid carrying a BY FEEL lesson into a control condition.
+One block assigns 12 novices in four matched sets of three. Each set has one assignment to each support, randomly permuted. Everyone in a set attempts the same two teachers in the same order in the same kitchens. Across the four sets, each combination of initial teacher order and kitchen order occurs once. Draw the return teacher order independently with equal probability for each set, shared by its three learners. Freeze it as part of the assignment. Keep it concealed until each prompt is given. Never tell a learner to reverse the first visit. The method stays fixed within person to avoid carrying a BY FEEL lesson into a control condition.
 
 | Arm | What they can see during training and immediate transfer |
 | --- | --- |
@@ -43,7 +43,7 @@ Give each arm equal time, supplies and rest. At the training counter allow five 
 
 A facilitator opens only the assigned lesson, without example cues, records assistance and equipment issues, and avoids hints or evaluative feedback. Use a fresh browser profile for each novice, never their personal notebook. Provide matched audio descriptions, transcripts, keyboard input or a neutral reader as needed, documenting accommodations. Do not show the other teacher’s file during a scored attempt. Do not permit coaching or advance access to any held-out reference. Record the actual access even when it differs from the plan.
 
-After 7 days, with a window of 6 to 8 days measured from each corresponding immediate attempt, use the other unfamiliar kitchen. Say only “Make A’s version” or “Make B’s version.” No written recipe, notes, device, video, demonstrations or feedback. All materials remain available. Ask about outside practice and report it separately. Never count opening an app screen as evidence of retention.
+After 7 days use the other unfamiliar kitchen. Each delayed attempt must finish between 6 and 8 days inclusive after **both** immediate attempts. Use the newly assigned order. Give one prompt at a time, saying only “Make A’s version” or “Make B’s version.” No written recipe, notes, device, video, demonstrations or feedback. All materials remain available. Ask about outside practice and report it separately. Never count opening an app screen as evidence of retention.
 
 ### Blinding and outcomes
 
@@ -53,10 +53,12 @@ Each judge receives their assigned left and right reference media by kitchen, th
 
 A batch matches when at least two of three judges each select the target on **both** votes. A learner succeeds at a phase only by matching **both** makers on different attempts. This makes it hard to pass by always making a single generic sauce. The primary comparison is the difference in the fraction of learners succeeding on delayed unaided transfer between lesson and film. The unit is one learner. Use the exact two-sided within-set label swap test conditional on the third arm. Ties contribute zero to the difference. Test once at 0.05 and report the magnitude even when inconclusive. The earlier phase, text comparison, per-channel matches and median absolute width error against the teacher’s same-kitchen median are secondary. Width is an imperfect proxy.
 
+Also score the two preparations against the opposite assignment. [The return check](RETURN.md) prespecifies two additional requirements for an interpretation of transfer on request. Within the lesson group, test whether more pairs match than reverse using the independent return orders. Then test the lesson advantage over film in the score that gives +1 to the requested pair, −1 to its reverse and zero otherwise. Report all three comparisons. Require positive support differences and all three probabilities at most 0.05. The software cannot establish blinding or protocol compliance from ballots alone.
+
 Use everyone assigned. Record absent or withdrawn attempts as missing with no private details. A missing attempt, wrong support, familiar setting or out-of-window follow-up cannot yield a supported success. Delayed success also requires the original attempts under the assigned conditions. Report raw matches, validity losses and bounds treating invalid outcomes as unknown. The test applies to the composite observed success measure. Differential attrition can bias inference about latent learning. Do not interpret a result as support if one arm received unintended assistance or blinding failed. Keep the negative and ambiguous results.
 
 ### Scale and interpretation
 
-The included 12-person design is for workflow feasibility. With four matched sets, even four wins and no losses give a two-sided probability of 0.125 under label swaps. A pilot cannot clear the confirmatory test. Plan a subsequent study independently. The supplied calculator assumes independent paired Bernoulli outcomes with 50% success for the lesson and 25% for film, hypothetical rates. Vary plausible rates and dependencies, allow for attrition and replace assumptions with pilot estimates before freezing a larger plan.
+The included 12-person design is for workflow feasibility. With four matched sets, even four wins and no losses give a two-sided probability of 0.125 under label swaps. A pilot cannot clear the confirmatory test. Plan a subsequent study independently. The supplied calculator covers only the primary comparison and gives no joint power guarantee. It assumes independent paired Bernoulli outcomes with 50% success for the lesson and 25% for film, hypothetical rates. Vary plausible rates and dependencies, allow for attrition and replace assumptions with pilot estimates before freezing a larger plan.
 
 Even successful results would establish transfer only for the participating teachers, methods, settings and follow-up interval. Replicate independently across preselected teachers, kitchens and tasks before broadening the claim. See [how to run the kit](RUN.md).

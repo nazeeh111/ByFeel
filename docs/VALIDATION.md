@@ -27,6 +27,7 @@ This page describes the portable 0.4.0 release. The [build and reproduction guid
 * The same mark can follow from several intentions. The [last glass](../research/RESULTS.md#show-the-prediction-last) now asks for a mark before showing the predicted line. The check sacrifices useful suggestions too. A person can preserve an exception without passing on a general rule.
 * Two people can disagree on many pictures. The comparison now starts at the learner’s own choice if both makers directly judged it differently. If a different picture supplies the evidence, the result says so. The learner's choice is kept outside the exchanged file.
 * The original study workflow could let the result vote influence the technique vote. The current [study tools](../study/RUN.md) use separate codes, shuffled orders, and locked expert screening before analysis. A shared judge can still recognize the same performance.
+* Always reversing the order at the second visit let a routine ignore both prompts and still pass. [Protocol 3](../study/RETURN.md) draws a fresh order and scores the opposite assignment too. The independent arithmetic check enumerates all 256 schedules for one simulated eight-set example.
 
 ## Preservation
 

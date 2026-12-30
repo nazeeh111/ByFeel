@@ -9,8 +9,11 @@ From the BY FEEL directory run
 ```sh
 python3 -B study/test_trial.py
 python3 -B study/check_disk.py
+python3 -B study/check_switch.py
 python3 -B study/trial.py plan
 ```
+
+Keep existing records with their original code. Use [v0.4.0](https://github.com/nazeeh111/ByFeel/tree/v0.4.0/study) for protocol 2. Its fixed reversal cannot support the new prompt check. Protocol 3 refuses those records and does not migrate them.
 
 The tests create artificial perfect matches, mistakes, conflicting conditions, dropouts, key changes and late visits. The planning calculation uses hypothetical probabilities. The figures are unrelated to an observed effect.
 
@@ -32,6 +35,8 @@ The command refuses an existing folder. If interrupted, inspect the partially wr
 | `presentation.csv` | Private link from each judge's independently randomized display code to a batch |
 | `observations.csv` | One row per batch, including anchors |
 | `masked/` | Twelve ballot files, split by judge, stage and channel |
+
+For the second visit follow the delayed rows in `organizer.csv`, in order, one prompt at a time. The order may repeat or switch. Keep the schedule private, including from other members of the same matched set. Time the visit so that each completion is within 6 to 8 days of both of the first visit’s completions.
 
 Never give a judge the full folder. Assign different judges to `oak`, `reed` and `pine`. In a ballot filename, `screen` is the expert check and `learner` is the main phase. `result` and `technique` have different aliases, presentation order and independently drawn reference mappings. In the private reference map use the judge, channel and kitchen. An ordering of `BA` means B goes on the left and A on the right. The first batch of each teacher and kitchen is the reference. It never appears on a ballot.
 
@@ -72,3 +77,5 @@ python3 -B study/trial.py analyze study/private/pilot-01 --expected-screen "$SCR
 Compare the printed assignment digest with the original too. A matching checksum checks consistency with the record kept elsewhere. It cannot establish that a visit occurred or that blinding held.
 
 The primary result is `contrasts.delayed_vs_film`. A win means both targets matched for the learner with a lesson while the learner with film alone missed at least one. A loss means the reverse. The risk difference is wins minus losses divided by all matched sets. A difference of 0.2 means 20 percentage points. The two-sided probability uses the exact conditional swap test. Always report denominators, ties, invalid and missing attempts, sensitivity bounds and incidents. Four sets cannot establish a positive effect at the planned threshold. `raw_joint` ignores setting and access validity. `joint` requires both matches under the assigned conditions. The two separate channel outcomes are secondary.
+
+Read `switch_check` alongside the primary result. For each endpoint `joint`, `opposite`, `both_A`, `both_B`, `unclear` and `invalid` partition the learners. The `signed` total subtracts opposite from joint. A repeat of the same cook has score zero. Check how often lesson learners matched the requested order and compare signed scores with film. [Why all three tests matter](RETURN.md). Even if `all_three_thresholds_met` is true, review blinding, validity, missingness and incidents before drawing conclusions.

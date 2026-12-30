@@ -74,7 +74,7 @@ The local notebook is readable in the browser profile. Only the optional passphr
 * **Which habits travel.** In [22 comparisons of the same cooks in two kitchens](research/RESULTS.md#same-pair-of-cooks-new-kitchen), a selected difference in relative timing clearly repeated 14 times, reversed twice and remained unclear six times. Those comparisons share people and recordings. A repeatable pace alone cannot show what made someone stop.
 * **When to distrust a pattern.** On previously collected [dessert judgments](research/RESULTS.md#when-the-order-breaks), the same search assumptions often failed. The app distinguishes an answer a person gave from a guess about an unasked picture.
 * **How to check the algorithm.** The [Blood program](policy/window.blood) selects picture questions. An [independent Python solver](policy/audit.py) reproduces its 2,912 table rows. The [five-question result](research/WINDOWS.md) assumes a single continuous opportunity and accurate answers. The browser needs no compiler.
-* **What would count as learning.** The [two-maker study](study/PROTOCOL.md) asks whether the same beginner can reproduce each maker’s process and result in unfamiliar settings, including a week later without help. The analysis tools have been tested on artificial ballots. No participants have been enrolled.
+* **What would count as learning.** The [two-maker study](study/PROTOCOL.md) asks whether the same beginner can reproduce each maker’s process and result in unfamiliar settings, including a week later without help. A [fresh return order](study/RETURN.md) checks whether the learner follows the requested cook. The analysis tools have been tested on artificial ballots. No participants have been enrolled.
 
 ## Build and verify
 
@@ -86,6 +86,7 @@ node --test --test-concurrency=2 tests/*.test.mjs
 python3 -B policy/audit.py
 python3 -B study/test_trial.py
 python3 -B study/check_disk.py
+python3 -B study/check_switch.py
 python3 -B tests/crossover_checks.py
 python3 -B research/check-boards.py
 python3 -B research/check-placement.py

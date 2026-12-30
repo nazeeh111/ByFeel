@@ -246,6 +246,6 @@ An exploratory change replaced the third medium demonstration with one at the ot
 
 ## The evidence still needed
 
-A successful lesson should let the same beginner reproduce two different makers' processes and results, on request, after changing kitchens and removing help. The proposed [study](../study/PROTOCOL.md) tests the package against an uninterrupted film and against the common written instruction. The delayed comparison with film is primary. If blinded raters cannot distinguish the experts at the outset, the proposed test cannot adjudicate transfer. The small pilot can test feasibility only.
+A successful lesson should let the same beginner reproduce two different makers' processes and results, on request, after changing kitchens and removing help. The proposed [study](../study/PROTOCOL.md) tests the package against an uninterrupted film and against the common written instruction. The delayed comparison with film is primary. A [check of the return order](../study/RETURN.md) asks whether someone could pass by repeating two preparations in reverse, regardless of the prompts. In a synthetic example with eight matched sets that shortcut cleared the primary threshold on 37 of 256 possible schedules and all three checks on one. If blinded raters cannot distinguish the experts at the outset, the proposed test cannot adjudicate transfer. The small pilot can test feasibility only.
 
 [Reproduction instructions](REPRODUCE.md) · [Scientific rationale](FOUNDATION.md)

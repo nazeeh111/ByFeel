@@ -112,6 +112,78 @@ class Workflow(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Screen inputs changed'):
             trial.assess(self.base,expected_screen=snap)
 
+    def test_return_order(self):
+        self.fill()
+        first={(k['participant'],k['order']):k['target'] for k in self.key.values() if k['phase']=='immediate'}
+        schedules={}
+        for k in self.key.values():
+            if k['phase']!='delayed':continue
+            key=k['set'],k['order']
+            self.assertEqual(schedules.setdefault(key,k['target']),k['target'])
+        self.assertEqual(len(schedules),16)
+        self.assertEqual({s.split('-')[1][0]==target for (s,i),target in schedules.items() if i=='1'}, {False,True})
+        def replay(k):
+            return first[k['participant'],str(3-int(k['order']))] if k['arm']=='lesson' else 'A'
+        for judge in trial.RATERS:
+            for channel in trial.CHANNELS:
+                def vote(v,k):
+                    if k['phase']=='delayed':
+                        side=self.mapping[judge][channel][k['kitchen']].index(replay(k))
+                        v.update(vote='LR'[side])
+                self.change(f'masked/{judge}-learner-{channel}.csv',vote)
+        def width(r,k):
+            if k['phase']=='delayed':
+                w=35 if replay(k)=='A' else 55
+                r.update(width_mm=w,cross_mm=w)
+        self.change('observations.csv',width)
+        result=trial.assess(self.base)
+        expected=sum(s.split('-')[1][0]!=v for (s,i),v in schedules.items() if i=='1')
+        e=result['endpoints']['delayed_lesson']
+        self.assertEqual([e['joint'],e['opposite'],e['signed']],[expected,8-expected,2*expected-8])
+        self.assertEqual(result['endpoints']['delayed_film']['both_A'],8)
+        self.assertFalse(result['switch_check']['all_three_thresholds_met'])
+
+    def test_ties_and_split_votes(self):
+        self.fill()
+        result=trial.assess(self.base)
+        self.assertTrue(result['switch_check']['all_three_thresholds_met'])
+        self.assertEqual(result['endpoints']['delayed_film']['unclear'],8)
+        # Both channels have two matching judges. Only one judge agrees
+        # with the target on both. The others explicitly decline one vote.
+        for judge,channel in [('oak','technique'),('pine','result')]:
+            self.change(f'masked/{judge}-learner-{channel}.csv',lambda v,k:v.update(vote='tie'))
+        result=trial.assess(self.base)
+        e=result['endpoints']['delayed_lesson']
+        self.assertEqual([e[k] for k in ['joint','opposite','result','technique','unclear']],[0,0,8,8,8])
+        self.assertEqual(result['switch_check']['lesson_prompt']['one_sided_exact_p'],1)
+        self.assertFalse(result['switch_check']['all_three_thresholds_met'])
+
+    def test_return_clock_is_prompt_invariant(self):
+        self.fill()
+        def at(day,times):
+            def change(r,k):
+                if k['phase']=='delayed':
+                    r.update(finished_utc=f'2026-02-{day}T10:{times[int(k["order"])-1]}:00Z')
+            self.change('observations.csv',change)
+            return trial.assess(self.base)['endpoints']['delayed_lesson']
+        # Originals at minutes 01 and 02. Each of the four possible time
+        # differences must be inside the inclusive [6,8] day window.
+        self.assertEqual(at('08',['02','03'])['joint'],8)
+        self.assertEqual(at('08',['01','02'])['invalid'],8)
+        self.assertEqual(at('10',['00','01'])['joint'],8)
+        self.assertEqual(at('10',['01','02'])['invalid'],8)
+        with self.assertRaisesRegex(ValueError,'Attempt order'):at('09',['03','01'])
+        for text in ['2026-02-01Z','2026-02-01T01:02:03+02:00Z','2026-02-01T00:00:00']:
+            with self.assertRaises(ValueError):trial.clock(text)
+
+    def test_prior_protocol(self):
+        self.fill()
+        spec=self.base/'assignment.json'
+        old=spec.read_text().replace(trial.PROTOCOL,'by-feel-transfer/2')
+        spec.write_text(old)
+        with self.assertRaisesRegex(ValueError,'original kit'):trial.assess(self.base)
+        self.assertEqual(spec.read_text(),old)
+
     def test_sizing(self):
         self.assertEqual(trial.power(4,.5,.25),0)
         self.assertLess(trial.power(80,.3,.3),.05)

@@ -38,11 +38,15 @@ def main():
         fixture.fill()
         screen=json.loads(call('screen'))
         assert screen['screen']['eligible']
+        assert 'Supply --expected-screen' in call('analyze',success=False)
         assert 'Screen inputs changed' in call('analyze','--expected-screen','stale-test',success=False)
         results=json.loads(call('analyze','--expected-screen',screen['screen_digest']))
         assert results['digest']==digest
         assert results['contrasts']['delayed_vs_film']['two_sided_exact_p']==.125
         assert results['endpoints']['delayed_lesson']['joint']==4
+        assert results['switch_check']['lesson_prompt']['one_sided_exact_p']==1/16
+        assert results['switch_check']['lesson_minus_film']['two_sided_exact_p']==1/8
+        assert not results['switch_check']['all_three_thresholds_met']
         print('Synthetic disk workflow passed. 60 batch rows, 12 ballot files and 336 unique aliases.')
     finally:
         for p in files:
