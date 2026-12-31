@@ -1,0 +1,1466 @@
+{
+  "scope": "Overlapping comparisons of two real assessments. No teaching, enrollment, live prompts or learner outcomes.",
+  "hashes": {
+    "app/notice.mjs": "883441aba004ba86fd4b27600f37ecd1db89bf3def4635876a47737c27bbcfc4",
+    "research/notice-score.mjs": "e3fbcb08b3adf43d4aba1ce67b31b38f183bf09ede130bdbf93a889696e413cd",
+    "research/repeat-inputs.py": "63c7c0ab0ce04f0ef8d1b9802d2614474da05a897753b73a0bacf5d3ce493c1c",
+    "research/NOTICE-PLAN.md": "d47d7e9598176c521f2ec2296fd09a83092b4a1c797549fe4fdf46a551cb1231",
+    "research/chocolates.py": "49c84e10dded9316b49b7a40a4736bf5468af7f94de9a22252d61134f999d79e",
+    "research/cream.py": "bb7114ebf0e4bbac8b90e9ed23d4ee511fcc947ab1e1de5e430abcad52fa6139"
+  },
+  "chocolate": {
+    "one": "Melting",
+    "two": "Crunchy",
+    "each": {
+      "shared": {
+        "again": 2404,
+        "changed": 1576,
+        "tie": 891,
+        "noPair": 1
+      },
+      "maker": {
+        "again": 2185,
+        "changed": 1348,
+        "tie": 784,
+        "noPair": 555
+      },
+      "observer": {
+        "again": 2124,
+        "changed": 1408,
+        "tie": 672,
+        "noPair": 668
+      },
+      "uniform": {
+        "again": 1319.6,
+        "changed": 1499.2,
+        "tie": 650,
+        "noPair": 1403.2
+      },
+      "clear": {
+        "again": 1869.483333,
+        "changed": 2084.566667,
+        "tie": 916.95,
+        "noPair": 1
+      },
+      "gapTwo": {
+        "again": 1580,
+        "changed": 847,
+        "tie": 541,
+        "noPair": 1904
+      },
+      "half": {
+        "again": 653,
+        "changed": 294,
+        "tie": 268,
+        "noPair": 3657
+      },
+      "withException": {
+        "again": 301,
+        "changed": 2021,
+        "tie": 601,
+        "noPair": 1949
+      },
+      "cases": 4872
+    },
+    "free": {
+      "shared": {
+        "again": 470,
+        "changed": 181,
+        "tie": 161,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 416,
+        "changed": 180,
+        "tie": 145,
+        "noPair": 71
+      },
+      "observer": {
+        "again": 429,
+        "changed": 194,
+        "tie": 88,
+        "noPair": 101
+      },
+      "uniform": {
+        "again": 219.933333,
+        "changed": 249.866667,
+        "tie": 108.333333,
+        "noPair": 233.866667
+      },
+      "clear": {
+        "again": 313.444653,
+        "changed": 344.890876,
+        "tie": 153.664472,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 403,
+        "changed": 161,
+        "tie": 144,
+        "noPair": 104
+      },
+      "half": {
+        "again": 258,
+        "changed": 100,
+        "tie": 110,
+        "noPair": 344
+      },
+      "withException": {
+        "again": 111,
+        "changed": 487,
+        "tie": 151,
+        "noPair": 63
+      },
+      "cases": 812
+    },
+    "high": {
+      "shared": {
+        "again": 469,
+        "changed": 183,
+        "tie": 160,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 416,
+        "changed": 180,
+        "tie": 145,
+        "noPair": 71
+      },
+      "observer": {
+        "again": 484,
+        "changed": 158,
+        "tie": 87,
+        "noPair": 83
+      },
+      "uniform": {
+        "again": 398.4,
+        "changed": 163.6,
+        "tie": 117.6,
+        "noPair": 132.4
+      },
+      "clear": {
+        "again": 464.283333,
+        "changed": 206.783333,
+        "tie": 140.933333,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 383,
+        "changed": 134,
+        "tie": 129,
+        "noPair": 166
+      },
+      "half": {
+        "again": 229,
+        "changed": 53,
+        "tie": 98,
+        "noPair": 432
+      },
+      "withException": {
+        "again": 24,
+        "changed": 173,
+        "tie": 35,
+        "noPair": 580
+      },
+      "cases": 812
+    }
+  },
+  "bottles": {
+    "one": "Bitterness",
+    "two": "Bitterness",
+    "each": {
+      "shared": {
+        "again": 222,
+        "changed": 54,
+        "tie": 12,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 208,
+        "changed": 68,
+        "tie": 7,
+        "noPair": 5
+      },
+      "observer": {
+        "again": 208,
+        "changed": 68,
+        "tie": 7,
+        "noPair": 5
+      },
+      "uniform": {
+        "again": 172,
+        "changed": 100,
+        "tie": 5.333333,
+        "noPair": 10.666667
+      },
+      "clear": {
+        "again": 178.666667,
+        "changed": 104,
+        "tie": 5.333333,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 172,
+        "changed": 20,
+        "tie": 12,
+        "noPair": 84
+      },
+      "half": {
+        "again": 172,
+        "changed": 20,
+        "tie": 12,
+        "noPair": 84
+      },
+      "withException": {
+        "again": 20,
+        "changed": 142,
+        "tie": 0,
+        "noPair": 126
+      },
+      "cases": 288
+    },
+    "free": {
+      "shared": {
+        "again": 70,
+        "changed": 2,
+        "tie": 0,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 58,
+        "changed": 14,
+        "tie": 0,
+        "noPair": 0
+      },
+      "observer": {
+        "again": 58,
+        "changed": 14,
+        "tie": 0,
+        "noPair": 0
+      },
+      "uniform": {
+        "again": 43,
+        "changed": 25,
+        "tie": 1.333333,
+        "noPair": 2.666667
+      },
+      "clear": {
+        "again": 44.866667,
+        "changed": 25.8,
+        "tie": 1.333333,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 70,
+        "changed": 2,
+        "tie": 0,
+        "noPair": 0
+      },
+      "half": {
+        "again": 70,
+        "changed": 2,
+        "tie": 0,
+        "noPair": 0
+      },
+      "withException": {
+        "again": 6,
+        "changed": 48,
+        "tie": 8,
+        "noPair": 10
+      },
+      "cases": 72
+    },
+    "high": {
+      "shared": {
+        "again": 60,
+        "changed": 7,
+        "tie": 5,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 58,
+        "changed": 14,
+        "tie": 0,
+        "noPair": 0
+      },
+      "observer": {
+        "again": 60,
+        "changed": 8,
+        "tie": 4,
+        "noPair": 0
+      },
+      "uniform": {
+        "again": 52.333333,
+        "changed": 16.666667,
+        "tie": 2,
+        "noPair": 1
+      },
+      "clear": {
+        "again": 52.833333,
+        "changed": 17.166667,
+        "tie": 2,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 56,
+        "changed": 4,
+        "tie": 5,
+        "noPair": 7
+      },
+      "half": {
+        "again": 56,
+        "changed": 4,
+        "tie": 5,
+        "noPair": 7
+      },
+      "withException": {
+        "again": 10,
+        "changed": 27,
+        "tie": 0,
+        "noPair": 35
+      },
+      "cases": 72
+    }
+  },
+  "pictures": {
+    "one": "Sharpness",
+    "two": "Contrast",
+    "each": {
+      "shared": {
+        "again": 580,
+        "changed": 91,
+        "tie": 1,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 529,
+        "changed": 127,
+        "tie": 6,
+        "noPair": 10
+      },
+      "observer": {
+        "again": 506,
+        "changed": 151,
+        "tie": 4,
+        "noPair": 11
+      },
+      "uniform": {
+        "again": 398.727273,
+        "changed": 234.181818,
+        "tie": 14.909091,
+        "noPair": 24.181818
+      },
+      "clear": {
+        "again": 412.502273,
+        "changed": 244.114899,
+        "tie": 15.382828,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 580,
+        "changed": 91,
+        "tie": 1,
+        "noPair": 0
+      },
+      "half": {
+        "again": 383,
+        "changed": 37,
+        "tie": 0,
+        "noPair": 252
+      },
+      "withException": {
+        "again": 277,
+        "changed": 340,
+        "tie": 13,
+        "noPair": 42
+      },
+      "cases": 672
+    },
+    "free": {
+      "shared": {
+        "again": 56,
+        "changed": 0,
+        "tie": 0,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 46,
+        "changed": 9,
+        "tie": 0,
+        "noPair": 1
+      },
+      "observer": {
+        "again": 45,
+        "changed": 11,
+        "tie": 0,
+        "noPair": 0
+      },
+      "uniform": {
+        "again": 33.227273,
+        "changed": 19.515152,
+        "tie": 1.242424,
+        "noPair": 2.015152
+      },
+      "clear": {
+        "again": 34.450969,
+        "changed": 20.259548,
+        "tie": 1.289483,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 56,
+        "changed": 0,
+        "tie": 0,
+        "noPair": 0
+      },
+      "half": {
+        "again": 56,
+        "changed": 0,
+        "tie": 0,
+        "noPair": 0
+      },
+      "withException": {
+        "again": 37,
+        "changed": 19,
+        "tie": 0,
+        "noPair": 0
+      },
+      "cases": 56
+    },
+    "high": {
+      "shared": {
+        "again": 54,
+        "changed": 2,
+        "tie": 0,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 46,
+        "changed": 9,
+        "tie": 0,
+        "noPair": 1
+      },
+      "observer": {
+        "again": 55,
+        "changed": 1,
+        "tie": 0,
+        "noPair": 0
+      },
+      "uniform": {
+        "again": 42.363636,
+        "changed": 12.272727,
+        "tie": 0.454545,
+        "noPair": 0.909091
+      },
+      "clear": {
+        "again": 42.862626,
+        "changed": 12.682828,
+        "tie": 0.454545,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 54,
+        "changed": 2,
+        "tie": 0,
+        "noPair": 0
+      },
+      "half": {
+        "again": 46,
+        "changed": 2,
+        "tie": 0,
+        "noPair": 8
+      },
+      "withException": {
+        "again": 18,
+        "changed": 29,
+        "tie": 0,
+        "noPair": 9
+      },
+      "cases": 56
+    }
+  },
+  "changed": {
+    "one": "Sharpness",
+    "two": "Contrast",
+    "each": {
+      "shared": {
+        "again": 242,
+        "changed": 1068,
+        "tie": 34,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 229,
+        "changed": 1049,
+        "tie": 42,
+        "noPair": 24
+      },
+      "observer": {
+        "again": 251,
+        "changed": 1054,
+        "tie": 31,
+        "noPair": 8
+      },
+      "uniform": {
+        "again": 251.333333,
+        "changed": 1006,
+        "tie": 40,
+        "noPair": 46.666667
+      },
+      "clear": {
+        "again": 257.166667,
+        "changed": 1045.333333,
+        "tie": 41.5,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 160,
+        "changed": 687,
+        "tie": 23,
+        "noPair": 474
+      },
+      "half": {
+        "again": 160,
+        "changed": 687,
+        "tie": 23,
+        "noPair": 474
+      },
+      "withException": {
+        "again": 18,
+        "changed": 779,
+        "tie": 11,
+        "noPair": 536
+      },
+      "cases": 1344
+    },
+    "free": {
+      "shared": {
+        "again": 54,
+        "changed": 275,
+        "tie": 7,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 51,
+        "changed": 265,
+        "tie": 12,
+        "noPair": 8
+      },
+      "observer": {
+        "again": 57,
+        "changed": 272,
+        "tie": 5,
+        "noPair": 2
+      },
+      "uniform": {
+        "again": 62.833333,
+        "changed": 251.5,
+        "tie": 10,
+        "noPair": 11.666667
+      },
+      "clear": {
+        "again": 64.366667,
+        "changed": 261.166667,
+        "tie": 10.466667,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 52,
+        "changed": 243,
+        "tie": 7,
+        "noPair": 34
+      },
+      "half": {
+        "again": 52,
+        "changed": 243,
+        "tie": 7,
+        "noPair": 34
+      },
+      "withException": {
+        "again": 9,
+        "changed": 278,
+        "tie": 1,
+        "noPair": 48
+      },
+      "cases": 336
+    },
+    "high": {
+      "shared": {
+        "again": 56,
+        "changed": 270,
+        "tie": 10,
+        "noPair": 0
+      },
+      "maker": {
+        "again": 51,
+        "changed": 265,
+        "tie": 12,
+        "noPair": 8
+      },
+      "observer": {
+        "again": 62,
+        "changed": 265,
+        "tie": 9,
+        "noPair": 0
+      },
+      "uniform": {
+        "again": 58.666667,
+        "changed": 258,
+        "tie": 9.333333,
+        "noPair": 10
+      },
+      "clear": {
+        "again": 60.333333,
+        "changed": 266.166667,
+        "tie": 9.5,
+        "noPair": 0
+      },
+      "gapTwo": {
+        "again": 49,
+        "changed": 220,
+        "tie": 9,
+        "noPair": 58
+      },
+      "half": {
+        "again": 49,
+        "changed": 220,
+        "tie": 9,
+        "noPair": 58
+      },
+      "withException": {
+        "again": 4,
+        "changed": 155,
+        "tie": 5,
+        "noPair": 172
+      },
+      "cases": 336
+    }
+  },
+  "texture": [
+    {
+      "one": "Crunchy",
+      "two": "Crunchy",
+      "each": {
+        "shared": {
+          "again": 2888,
+          "changed": 1326,
+          "tie": 652,
+          "noPair": 6
+        },
+        "maker": {
+          "again": 2511,
+          "changed": 1216,
+          "tie": 557,
+          "noPair": 588
+        },
+        "observer": {
+          "again": 2511,
+          "changed": 1216,
+          "tie": 557,
+          "noPair": 588
+        },
+        "uniform": {
+          "again": 1496,
+          "changed": 1347.2,
+          "tie": 616,
+          "noPair": 1412.8
+        },
+        "clear": {
+          "again": 2096.166667,
+          "changed": 1860.733333,
+          "tie": 909.1,
+          "noPair": 6
+        },
+        "gapTwo": {
+          "again": 2166,
+          "changed": 696,
+          "tie": 282,
+          "noPair": 1728
+        },
+        "half": {
+          "again": 1018,
+          "changed": 168,
+          "tie": 118,
+          "noPair": 3568
+        },
+        "withException": {
+          "again": 254,
+          "changed": 2120,
+          "tie": 454,
+          "noPair": 2044
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Crunchy",
+      "two": "Melting",
+      "each": {
+        "shared": {
+          "again": 2404,
+          "changed": 1576,
+          "tie": 891,
+          "noPair": 1
+        },
+        "maker": {
+          "again": 2124,
+          "changed": 1408,
+          "tie": 672,
+          "noPair": 668
+        },
+        "observer": {
+          "again": 2185,
+          "changed": 1348,
+          "tie": 784,
+          "noPair": 555
+        },
+        "uniform": {
+          "again": 1319.6,
+          "changed": 1499.2,
+          "tie": 650,
+          "noPair": 1403.2
+        },
+        "clear": {
+          "again": 1869.483333,
+          "changed": 2084.566667,
+          "tie": 916.95,
+          "noPair": 1
+        },
+        "gapTwo": {
+          "again": 1580,
+          "changed": 847,
+          "tie": 541,
+          "noPair": 1904
+        },
+        "half": {
+          "again": 653,
+          "changed": 294,
+          "tie": 268,
+          "noPair": 3657
+        },
+        "withException": {
+          "again": 301,
+          "changed": 2021,
+          "tie": 601,
+          "noPair": 1949
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Crunchy",
+      "two": "Sticky",
+      "each": {
+        "shared": {
+          "again": 1517,
+          "changed": 2248,
+          "tie": 1092,
+          "noPair": 15
+        },
+        "maker": {
+          "again": 1425,
+          "changed": 1831,
+          "tie": 814,
+          "noPair": 802
+        },
+        "observer": {
+          "again": 1196,
+          "changed": 1999,
+          "tie": 866,
+          "noPair": 811
+        },
+        "uniform": {
+          "again": 979.2,
+          "changed": 1720.4,
+          "tie": 711.6,
+          "noPair": 1460.8
+        },
+        "clear": {
+          "again": 1365.733333,
+          "changed": 2433.766667,
+          "tie": 1057.5,
+          "noPair": 15
+        },
+        "gapTwo": {
+          "again": 1024,
+          "changed": 1265,
+          "tie": 657,
+          "noPair": 1926
+        },
+        "half": {
+          "again": 432,
+          "changed": 402,
+          "tie": 219,
+          "noPair": 3819
+        },
+        "withException": {
+          "again": 173,
+          "changed": 2399,
+          "tie": 461,
+          "noPair": 1839
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Crunchy",
+      "two": "Granular",
+      "each": {
+        "shared": {
+          "again": 1690,
+          "changed": 1704,
+          "tie": 1110,
+          "noPair": 368
+        },
+        "maker": {
+          "again": 1472,
+          "changed": 1428,
+          "tie": 822,
+          "noPair": 1150
+        },
+        "observer": {
+          "again": 1524,
+          "changed": 1561,
+          "tie": 803,
+          "noPair": 984
+        },
+        "uniform": {
+          "again": 974.8,
+          "changed": 1425.6,
+          "tie": 702.4,
+          "noPair": 1769.2
+        },
+        "clear": {
+          "again": 1402.75,
+          "changed": 2023.333333,
+          "tie": 1077.916667,
+          "noPair": 368
+        },
+        "gapTwo": {
+          "again": 1107,
+          "changed": 916,
+          "tie": 585,
+          "noPair": 2264
+        },
+        "half": {
+          "again": 443,
+          "changed": 247,
+          "tie": 245,
+          "noPair": 3937
+        },
+        "withException": {
+          "again": 198,
+          "changed": 2006,
+          "tie": 544,
+          "noPair": 2124
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Melting",
+      "two": "Melting",
+      "each": {
+        "shared": {
+          "again": 2086,
+          "changed": 1684,
+          "tie": 1100,
+          "noPair": 2
+        },
+        "maker": {
+          "again": 1920,
+          "changed": 1471,
+          "tie": 871,
+          "noPair": 610
+        },
+        "observer": {
+          "again": 1920,
+          "changed": 1471,
+          "tie": 871,
+          "noPair": 610
+        },
+        "uniform": {
+          "again": 1232,
+          "changed": 1564,
+          "tie": 669.6,
+          "noPair": 1406.4
+        },
+        "clear": {
+          "again": 1766.4,
+          "changed": 2184.866667,
+          "tie": 918.733333,
+          "noPair": 2
+        },
+        "gapTwo": {
+          "again": 1202,
+          "changed": 938,
+          "tie": 724,
+          "noPair": 2008
+        },
+        "half": {
+          "again": 478,
+          "changed": 390,
+          "tie": 324,
+          "noPair": 3680
+        },
+        "withException": {
+          "again": 250,
+          "changed": 2070,
+          "tie": 582,
+          "noPair": 1970
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Melting",
+      "two": "Sticky",
+      "each": {
+        "shared": {
+          "again": 1428,
+          "changed": 2302,
+          "tie": 1132,
+          "noPair": 10
+        },
+        "maker": {
+          "again": 1394,
+          "changed": 1802,
+          "tie": 881,
+          "noPair": 795
+        },
+        "observer": {
+          "again": 1091,
+          "changed": 2049,
+          "tie": 912,
+          "noPair": 820
+        },
+        "uniform": {
+          "again": 923.2,
+          "changed": 1760.8,
+          "tie": 735.2,
+          "noPair": 1452.8
+        },
+        "clear": {
+          "again": 1312.816667,
+          "changed": 2497.333333,
+          "tie": 1051.85,
+          "noPair": 10
+        },
+        "gapTwo": {
+          "again": 844,
+          "changed": 1279,
+          "tie": 669,
+          "noPair": 2080
+        },
+        "half": {
+          "again": 349,
+          "changed": 432,
+          "tie": 211,
+          "noPair": 3880
+        },
+        "withException": {
+          "again": 142,
+          "changed": 2426,
+          "tie": 480,
+          "noPair": 1824
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Melting",
+      "two": "Granular",
+      "each": {
+        "shared": {
+          "again": 1567,
+          "changed": 1829,
+          "tie": 1114,
+          "noPair": 362
+        },
+        "maker": {
+          "again": 1352,
+          "changed": 1498,
+          "tie": 910,
+          "noPair": 1112
+        },
+        "observer": {
+          "again": 1373,
+          "changed": 1641,
+          "tie": 798,
+          "noPair": 1060
+        },
+        "uniform": {
+          "again": 900,
+          "changed": 1492.8,
+          "tie": 706.4,
+          "noPair": 1772.8
+        },
+        "clear": {
+          "again": 1324.916667,
+          "changed": 2139.316667,
+          "tie": 1045.766667,
+          "noPair": 362
+        },
+        "gapTwo": {
+          "again": 921,
+          "changed": 950,
+          "tie": 606,
+          "noPair": 2395
+        },
+        "half": {
+          "again": 383,
+          "changed": 336,
+          "tie": 269,
+          "noPair": 3884
+        },
+        "withException": {
+          "again": 161,
+          "changed": 1936,
+          "tie": 509,
+          "noPair": 2266
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Sticky",
+      "two": "Crunchy",
+      "each": {
+        "shared": {
+          "again": 1517,
+          "changed": 2248,
+          "tie": 1092,
+          "noPair": 15
+        },
+        "maker": {
+          "again": 1196,
+          "changed": 1999,
+          "tie": 866,
+          "noPair": 811
+        },
+        "observer": {
+          "again": 1425,
+          "changed": 1831,
+          "tie": 814,
+          "noPair": 802
+        },
+        "uniform": {
+          "again": 979.2,
+          "changed": 1720.4,
+          "tie": 711.6,
+          "noPair": 1460.8
+        },
+        "clear": {
+          "again": 1365.733333,
+          "changed": 2433.766667,
+          "tie": 1057.5,
+          "noPair": 15
+        },
+        "gapTwo": {
+          "again": 1024,
+          "changed": 1265,
+          "tie": 657,
+          "noPair": 1926
+        },
+        "half": {
+          "again": 432,
+          "changed": 402,
+          "tie": 219,
+          "noPair": 3819
+        },
+        "withException": {
+          "again": 173,
+          "changed": 2399,
+          "tie": 461,
+          "noPair": 1839
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Sticky",
+      "two": "Melting",
+      "each": {
+        "shared": {
+          "again": 1428,
+          "changed": 2302,
+          "tie": 1132,
+          "noPair": 10
+        },
+        "maker": {
+          "again": 1091,
+          "changed": 2049,
+          "tie": 912,
+          "noPair": 820
+        },
+        "observer": {
+          "again": 1394,
+          "changed": 1802,
+          "tie": 881,
+          "noPair": 795
+        },
+        "uniform": {
+          "again": 923.2,
+          "changed": 1760.8,
+          "tie": 735.2,
+          "noPair": 1452.8
+        },
+        "clear": {
+          "again": 1312.816667,
+          "changed": 2497.333333,
+          "tie": 1051.85,
+          "noPair": 10
+        },
+        "gapTwo": {
+          "again": 844,
+          "changed": 1279,
+          "tie": 669,
+          "noPair": 2080
+        },
+        "half": {
+          "again": 349,
+          "changed": 432,
+          "tie": 211,
+          "noPair": 3880
+        },
+        "withException": {
+          "again": 142,
+          "changed": 2426,
+          "tie": 480,
+          "noPair": 1824
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Sticky",
+      "two": "Sticky",
+      "each": {
+        "shared": {
+          "again": 1004,
+          "changed": 2722,
+          "tie": 1126,
+          "noPair": 20
+        },
+        "maker": {
+          "again": 839,
+          "changed": 2348,
+          "tie": 873,
+          "noPair": 812
+        },
+        "observer": {
+          "again": 839,
+          "changed": 2348,
+          "tie": 873,
+          "noPair": 812
+        },
+        "uniform": {
+          "again": 725.6,
+          "changed": 1956,
+          "tie": 721.6,
+          "noPair": 1468.8
+        },
+        "clear": {
+          "again": 1009.933333,
+          "changed": 2786.233333,
+          "tie": 1055.833333,
+          "noPair": 20
+        },
+        "gapTwo": {
+          "again": 654,
+          "changed": 1630,
+          "tie": 644,
+          "noPair": 1944
+        },
+        "half": {
+          "again": 304,
+          "changed": 476,
+          "tie": 234,
+          "noPair": 3858
+        },
+        "withException": {
+          "again": 102,
+          "changed": 2540,
+          "tie": 376,
+          "noPair": 1854
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Sticky",
+      "two": "Granular",
+      "each": {
+        "shared": {
+          "again": 1169,
+          "changed": 2226,
+          "tie": 1115,
+          "noPair": 362
+        },
+        "maker": {
+          "again": 871,
+          "changed": 1918,
+          "tie": 870,
+          "noPair": 1213
+        },
+        "observer": {
+          "again": 1108,
+          "changed": 1869,
+          "tie": 817,
+          "noPair": 1078
+        },
+        "uniform": {
+          "again": 714.8,
+          "changed": 1653.2,
+          "tie": 695.6,
+          "noPair": 1808.4
+        },
+        "clear": {
+          "again": 1039.6,
+          "changed": 2403.85,
+          "tie": 1066.55,
+          "noPair": 362
+        },
+        "gapTwo": {
+          "again": 710,
+          "changed": 1248,
+          "tie": 638,
+          "noPair": 2276
+        },
+        "half": {
+          "again": 289,
+          "changed": 404,
+          "tie": 224,
+          "noPair": 3955
+        },
+        "withException": {
+          "again": 112,
+          "changed": 2139,
+          "tie": 410,
+          "noPair": 2211
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Granular",
+      "two": "Crunchy",
+      "each": {
+        "shared": {
+          "again": 1690,
+          "changed": 1704,
+          "tie": 1110,
+          "noPair": 368
+        },
+        "maker": {
+          "again": 1524,
+          "changed": 1561,
+          "tie": 803,
+          "noPair": 984
+        },
+        "observer": {
+          "again": 1472,
+          "changed": 1428,
+          "tie": 822,
+          "noPair": 1150
+        },
+        "uniform": {
+          "again": 974.8,
+          "changed": 1425.6,
+          "tie": 702.4,
+          "noPair": 1769.2
+        },
+        "clear": {
+          "again": 1402.75,
+          "changed": 2023.333333,
+          "tie": 1077.916667,
+          "noPair": 368
+        },
+        "gapTwo": {
+          "again": 1107,
+          "changed": 916,
+          "tie": 585,
+          "noPair": 2264
+        },
+        "half": {
+          "again": 443,
+          "changed": 247,
+          "tie": 245,
+          "noPair": 3937
+        },
+        "withException": {
+          "again": 198,
+          "changed": 2006,
+          "tie": 544,
+          "noPair": 2124
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Granular",
+      "two": "Melting",
+      "each": {
+        "shared": {
+          "again": 1567,
+          "changed": 1829,
+          "tie": 1114,
+          "noPair": 362
+        },
+        "maker": {
+          "again": 1373,
+          "changed": 1641,
+          "tie": 798,
+          "noPair": 1060
+        },
+        "observer": {
+          "again": 1352,
+          "changed": 1498,
+          "tie": 910,
+          "noPair": 1112
+        },
+        "uniform": {
+          "again": 900,
+          "changed": 1492.8,
+          "tie": 706.4,
+          "noPair": 1772.8
+        },
+        "clear": {
+          "again": 1324.916667,
+          "changed": 2139.316667,
+          "tie": 1045.766667,
+          "noPair": 362
+        },
+        "gapTwo": {
+          "again": 921,
+          "changed": 950,
+          "tie": 606,
+          "noPair": 2395
+        },
+        "half": {
+          "again": 383,
+          "changed": 336,
+          "tie": 269,
+          "noPair": 3884
+        },
+        "withException": {
+          "again": 161,
+          "changed": 1936,
+          "tie": 509,
+          "noPair": 2266
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Granular",
+      "two": "Sticky",
+      "each": {
+        "shared": {
+          "again": 1169,
+          "changed": 2226,
+          "tie": 1115,
+          "noPair": 362
+        },
+        "maker": {
+          "again": 1108,
+          "changed": 1869,
+          "tie": 817,
+          "noPair": 1078
+        },
+        "observer": {
+          "again": 871,
+          "changed": 1918,
+          "tie": 870,
+          "noPair": 1213
+        },
+        "uniform": {
+          "again": 714.8,
+          "changed": 1653.2,
+          "tie": 695.6,
+          "noPair": 1808.4
+        },
+        "clear": {
+          "again": 1039.6,
+          "changed": 2403.85,
+          "tie": 1066.55,
+          "noPair": 362
+        },
+        "gapTwo": {
+          "again": 710,
+          "changed": 1248,
+          "tie": 638,
+          "noPair": 2276
+        },
+        "half": {
+          "again": 289,
+          "changed": 404,
+          "tie": 224,
+          "noPair": 3955
+        },
+        "withException": {
+          "again": 112,
+          "changed": 2139,
+          "tie": 410,
+          "noPair": 2211
+        },
+        "cases": 4872
+      }
+    },
+    {
+      "one": "Granular",
+      "two": "Granular",
+      "each": {
+        "shared": {
+          "again": 1236,
+          "changed": 1888,
+          "tie": 1034,
+          "noPair": 714
+        },
+        "maker": {
+          "again": 1125,
+          "changed": 1555,
+          "tie": 780,
+          "noPair": 1412
+        },
+        "observer": {
+          "again": 1125,
+          "changed": 1555,
+          "tie": 780,
+          "noPair": 1412
+        },
+        "uniform": {
+          "again": 696,
+          "changed": 1404,
+          "tie": 652.8,
+          "noPair": 2119.2
+        },
+        "clear": {
+          "again": 1045.366667,
+          "changed": 2062.766667,
+          "tie": 1049.866667,
+          "noPair": 714
+        },
+        "gapTwo": {
+          "again": 782,
+          "changed": 1004,
+          "tie": 546,
+          "noPair": 2540
+        },
+        "half": {
+          "again": 322,
+          "changed": 290,
+          "tie": 222,
+          "noPair": 4038
+        },
+        "withException": {
+          "again": 92,
+          "changed": 1854,
+          "tie": 390,
+          "noPair": 2536
+        },
+        "cases": 4872
+      }
+    }
+  ]
+}

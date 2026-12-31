@@ -27,6 +27,7 @@ sessions = {
     'Your moment':'guideenter,guidefirst,replyanother,replyboth,replydone',
     'One pour':'guidepour,guideheight,guidefail',
     'One fold':'guidefold,guidehands',
+    'Four moments':'fourcompare,fourdemo,fourorder,fourfirst,fourquiz,fourtrap,fouragain,foursolo',
     'Two kitchens':'guideswitch',
     'Folding the corn':'guidecorn',
     'Just right':'readytest,readnow',

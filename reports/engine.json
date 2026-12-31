@@ -1,5 +1,5 @@
 {
-  "sha256": "5ea36d1d7e73be5320d8e4e349698913a1d94be818038c61b7643b634e3faba1",
+  "sha256": "f38d2de6c5c22ab5a03389972220e7c1f4a1ce38b13a0e5975d851cdd120427e",
   "engine": "macOS WebKit WebView, private offscreen view. No phone hardware.",
   "data": "Licensed corn images. Test-entered answers, words, pointer positions and spoon widths.",
   "checks": [
@@ -15,7 +15,7 @@
     "Synthetic viewport widths, not physical devices",
     "Actual sample frames and JPEG encoding. MP4 hardware decoding not exercised by this test."
   ],
-  "screenChecks": 1180,
+  "screenChecks": 1455,
   "covers": {
     "320": {
       "colored": 464,
@@ -1469,6 +1469,340 @@
         "heading": "What do you notice?",
         "width": 320,
         "loadedImages": 2
+      },
+      {
+        "screen": "fourcompare",
+        "heading": "What can you notice?",
+        "width": 320,
+        "loadedImages": 3
+      },
+      {
+        "screen": "fourdemo",
+        "heading": "Where is the spoon showing?",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourorder",
+        "heading": "Where is the spoon showing?",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourfirst",
+        "heading": "Look at these two",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourquiz",
+        "heading": "Which did the maker put higher?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourtrap",
+        "heading": "Look at the other one",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fouragain",
+        "heading": "Which has more?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foursolo",
+        "heading": "Your choice changed",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fournotes",
+        "heading": "Keep just these words",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhands",
+        "heading": "Start with the most",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourmaker",
+        "heading": "Ready for someone else",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhand",
+        "heading": "Start with the most",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourtied",
+        "heading": "Look at these two",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchoose",
+        "heading": "Recreate these two",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourprivate",
+        "heading": "Pass to the maker",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourdecision",
+        "heading": "Pass back to compare",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchanged",
+        "heading": "Something changed",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourbackup",
+        "heading": "Keep just these words",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourrecord",
+        "heading": "Pick three to compare",
+        "width": 320,
+        "loadedImages": 12
+      },
+      {
+        "screen": "fourpictures",
+        "heading": "Ready for someone else",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourexport",
+        "heading": "Ready for someone else",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourimport",
+        "heading": "What can you compare?",
+        "width": 320,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourreader",
+        "heading": "Look at these two",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourdone",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsstart",
+        "heading": "Set out four cups",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmaker",
+        "heading": "Ready for someone else",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsorder",
+        "heading": "Make just two cups",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupspair",
+        "heading": "Make just two cups",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupshidden",
+        "heading": "Which has more?",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsreveal",
+        "heading": "Keep just these words",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourend",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "lastvideo",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastshort",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastcancel",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastindex",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastchoose",
+        "heading": "Find the change",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastdetail",
+        "heading": "Here’s your moment",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastat",
+        "heading": "What tipped you off?",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraconsent",
+        "heading": "Keep a skill",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerarun",
+        "heading": "Keep a skill",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerabuffer",
+        "heading": "Keep a skill",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerapick",
+        "heading": "Keep a skill",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerause",
+        "heading": "Here’s your moment",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraopen",
+        "heading": "Here’s your moment",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameracrop",
+        "heading": "Here’s your moment",
+        "width": 320,
+        "loadedImages": 13
+      },
+      {
+        "screen": "cameraimage",
+        "sample": {
+          "equalCrop": true,
+          "selected": 7
+        },
+        "heading": "Pick three to compare",
+        "width": 320,
+        "loadedImages": 12
+      },
+      {
+        "screen": "cameradiscard",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsguide",
+        "heading": "Ready for someone else",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsaccept",
+        "heading": "Keep the maker’s texture",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupslesson",
+        "heading": "Yogurt sauce",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsadapt",
+        "heading": "Adapt a spoonful",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupssecond",
+        "heading": "Make it for Birch",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmemory",
+        "heading": "Before you look back",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsswitch",
+        "heading": "Both spreads matched",
+        "width": 320,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsclear",
+        "heading": "What do you notice?",
+        "width": 320,
+        "loadedImages": 2
       }
     ],
     "390": [
@@ -2026,13 +2360,13 @@
       },
       {
         "screen": "helped",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 390,
         "loadedImages": 0
       },
       {
         "screen": "samplesigns",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 390,
         "loadedImages": 0
       },
@@ -2044,13 +2378,13 @@
       },
       {
         "screen": "unaided",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 390,
         "loadedImages": 0
       },
       {
         "screen": "firstmeasure",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 390,
         "loadedImages": 0
       },
@@ -2898,6 +3232,340 @@
       },
       {
         "screen": "foldfinish",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourcompare",
+        "heading": "What can you notice?",
+        "width": 390,
+        "loadedImages": 3
+      },
+      {
+        "screen": "fourdemo",
+        "heading": "Where is the spoon showing?",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourorder",
+        "heading": "Where is the spoon showing?",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourfirst",
+        "heading": "Look at these two",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourquiz",
+        "heading": "Which did the maker put higher?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourtrap",
+        "heading": "Look at the other one",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fouragain",
+        "heading": "Which has more?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foursolo",
+        "heading": "Your choice changed",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fournotes",
+        "heading": "Keep just these words",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhands",
+        "heading": "Start with the most",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourmaker",
+        "heading": "Ready for someone else",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhand",
+        "heading": "Start with the most",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourtied",
+        "heading": "Look at these two",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchoose",
+        "heading": "Recreate these two",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourprivate",
+        "heading": "Pass to the maker",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourdecision",
+        "heading": "Pass back to compare",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchanged",
+        "heading": "Something changed",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourbackup",
+        "heading": "Keep just these words",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourrecord",
+        "heading": "Pick three to compare",
+        "width": 390,
+        "loadedImages": 12
+      },
+      {
+        "screen": "fourpictures",
+        "heading": "Ready for someone else",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourexport",
+        "heading": "Ready for someone else",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourimport",
+        "heading": "What can you compare?",
+        "width": 390,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourreader",
+        "heading": "Look at these two",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourdone",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsstart",
+        "heading": "Set out four cups",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmaker",
+        "heading": "Ready for someone else",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsorder",
+        "heading": "Make just two cups",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupspair",
+        "heading": "Make just two cups",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupshidden",
+        "heading": "Which has more?",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsreveal",
+        "heading": "Keep just these words",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourend",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "lastvideo",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastshort",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastcancel",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastindex",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastchoose",
+        "heading": "Find the change",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastdetail",
+        "heading": "Here’s your moment",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastat",
+        "heading": "What tipped you off?",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraconsent",
+        "heading": "Keep a skill",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerarun",
+        "heading": "Keep a skill",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerabuffer",
+        "heading": "Keep a skill",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerapick",
+        "heading": "Keep a skill",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerause",
+        "heading": "Here’s your moment",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraopen",
+        "heading": "Here’s your moment",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameracrop",
+        "heading": "Here’s your moment",
+        "width": 390,
+        "loadedImages": 13
+      },
+      {
+        "screen": "cameraimage",
+        "sample": {
+          "equalCrop": true,
+          "selected": 7
+        },
+        "heading": "Pick three to compare",
+        "width": 390,
+        "loadedImages": 12
+      },
+      {
+        "screen": "cameradiscard",
+        "heading": "What do you notice?",
+        "width": 390,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsguide",
+        "heading": "Ready for someone else",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsaccept",
+        "heading": "Keep the maker’s texture",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupslesson",
+        "heading": "Yogurt sauce",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsadapt",
+        "heading": "Adapt a spoonful",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupssecond",
+        "heading": "Make it for Aster",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmemory",
+        "heading": "Before you look back",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsswitch",
+        "heading": "Both spreads matched",
+        "width": 390,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsclear",
         "heading": "What do you notice?",
         "width": 390,
         "loadedImages": 2
@@ -3458,13 +4126,13 @@
       },
       {
         "screen": "helped",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 768,
         "loadedImages": 0
       },
       {
         "screen": "samplesigns",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 768,
         "loadedImages": 0
       },
@@ -3476,13 +4144,13 @@
       },
       {
         "screen": "unaided",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 768,
         "loadedImages": 0
       },
       {
         "screen": "firstmeasure",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 768,
         "loadedImages": 0
       },
@@ -4330,6 +4998,340 @@
       },
       {
         "screen": "foldfinish",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourcompare",
+        "heading": "What can you notice?",
+        "width": 768,
+        "loadedImages": 3
+      },
+      {
+        "screen": "fourdemo",
+        "heading": "Where is the spoon showing?",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourorder",
+        "heading": "Where is the spoon showing?",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourfirst",
+        "heading": "Look at these two",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourquiz",
+        "heading": "Which did the maker put higher?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourtrap",
+        "heading": "Look at the other one",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fouragain",
+        "heading": "Which has more?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foursolo",
+        "heading": "Your choice changed",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fournotes",
+        "heading": "Keep just these words",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhands",
+        "heading": "Start with the most",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourmaker",
+        "heading": "Ready for someone else",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhand",
+        "heading": "Start with the most",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourtied",
+        "heading": "Look at these two",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchoose",
+        "heading": "Recreate these two",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourprivate",
+        "heading": "Pass to the maker",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourdecision",
+        "heading": "Pass back to compare",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchanged",
+        "heading": "Something changed",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourbackup",
+        "heading": "Keep just these words",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourrecord",
+        "heading": "Pick three to compare",
+        "width": 768,
+        "loadedImages": 12
+      },
+      {
+        "screen": "fourpictures",
+        "heading": "Ready for someone else",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourexport",
+        "heading": "Ready for someone else",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourimport",
+        "heading": "What can you compare?",
+        "width": 768,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourreader",
+        "heading": "Look at these two",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourdone",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsstart",
+        "heading": "Set out four cups",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmaker",
+        "heading": "Ready for someone else",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsorder",
+        "heading": "Make just two cups",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupspair",
+        "heading": "Make just two cups",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupshidden",
+        "heading": "Which has more?",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsreveal",
+        "heading": "Keep just these words",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourend",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "lastvideo",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastshort",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastcancel",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastindex",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastchoose",
+        "heading": "Find the change",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastdetail",
+        "heading": "Here’s your moment",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastat",
+        "heading": "What tipped you off?",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraconsent",
+        "heading": "Keep a skill",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerarun",
+        "heading": "Keep a skill",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerabuffer",
+        "heading": "Keep a skill",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerapick",
+        "heading": "Keep a skill",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerause",
+        "heading": "Here’s your moment",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraopen",
+        "heading": "Here’s your moment",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameracrop",
+        "heading": "Here’s your moment",
+        "width": 768,
+        "loadedImages": 13
+      },
+      {
+        "screen": "cameraimage",
+        "sample": {
+          "equalCrop": true,
+          "selected": 7
+        },
+        "heading": "Pick three to compare",
+        "width": 768,
+        "loadedImages": 12
+      },
+      {
+        "screen": "cameradiscard",
+        "heading": "What do you notice?",
+        "width": 768,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsguide",
+        "heading": "Ready for someone else",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsaccept",
+        "heading": "Keep the maker’s texture",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupslesson",
+        "heading": "Yogurt sauce",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsadapt",
+        "heading": "Adapt a spoonful",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupssecond",
+        "heading": "Make it for Birch",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmemory",
+        "heading": "Before you look back",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsswitch",
+        "heading": "Both spreads matched",
+        "width": 768,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsclear",
         "heading": "What do you notice?",
         "width": 768,
         "loadedImages": 2
@@ -4890,13 +5892,13 @@
       },
       {
         "screen": "helped",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 1024,
         "loadedImages": 0
       },
       {
         "screen": "samplesigns",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 1024,
         "loadedImages": 0
       },
@@ -4908,13 +5910,13 @@
       },
       {
         "screen": "unaided",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 1024,
         "loadedImages": 0
       },
       {
         "screen": "firstmeasure",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 1024,
         "loadedImages": 0
       },
@@ -5762,6 +6764,340 @@
       },
       {
         "screen": "foldfinish",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourcompare",
+        "heading": "What can you notice?",
+        "width": 1024,
+        "loadedImages": 3
+      },
+      {
+        "screen": "fourdemo",
+        "heading": "Where is the spoon showing?",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourorder",
+        "heading": "Where is the spoon showing?",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourfirst",
+        "heading": "Look at these two",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourquiz",
+        "heading": "Which did the maker put higher?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourtrap",
+        "heading": "Look at the other one",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fouragain",
+        "heading": "Which has more?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foursolo",
+        "heading": "Your choice changed",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fournotes",
+        "heading": "Keep just these words",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhands",
+        "heading": "Start with the most",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourmaker",
+        "heading": "Ready for someone else",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhand",
+        "heading": "Start with the most",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourtied",
+        "heading": "Look at these two",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchoose",
+        "heading": "Recreate these two",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourprivate",
+        "heading": "Pass to the maker",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourdecision",
+        "heading": "Pass back to compare",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchanged",
+        "heading": "Something changed",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourbackup",
+        "heading": "Keep just these words",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourrecord",
+        "heading": "Pick three to compare",
+        "width": 1024,
+        "loadedImages": 12
+      },
+      {
+        "screen": "fourpictures",
+        "heading": "Ready for someone else",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourexport",
+        "heading": "Ready for someone else",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourimport",
+        "heading": "What can you compare?",
+        "width": 1024,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourreader",
+        "heading": "Look at these two",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourdone",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsstart",
+        "heading": "Set out four cups",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmaker",
+        "heading": "Ready for someone else",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsorder",
+        "heading": "Make just two cups",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupspair",
+        "heading": "Make just two cups",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupshidden",
+        "heading": "Which has more?",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsreveal",
+        "heading": "Keep just these words",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourend",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "lastvideo",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastshort",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastcancel",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastindex",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastchoose",
+        "heading": "Find the change",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastdetail",
+        "heading": "Here’s your moment",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastat",
+        "heading": "What tipped you off?",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraconsent",
+        "heading": "Keep a skill",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerarun",
+        "heading": "Keep a skill",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerabuffer",
+        "heading": "Keep a skill",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerapick",
+        "heading": "Keep a skill",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerause",
+        "heading": "Here’s your moment",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraopen",
+        "heading": "Here’s your moment",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameracrop",
+        "heading": "Here’s your moment",
+        "width": 1024,
+        "loadedImages": 13
+      },
+      {
+        "screen": "cameraimage",
+        "sample": {
+          "equalCrop": true,
+          "selected": 7
+        },
+        "heading": "Pick three to compare",
+        "width": 1024,
+        "loadedImages": 12
+      },
+      {
+        "screen": "cameradiscard",
+        "heading": "What do you notice?",
+        "width": 1024,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsguide",
+        "heading": "Ready for someone else",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsaccept",
+        "heading": "Keep the maker’s texture",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupslesson",
+        "heading": "Yogurt sauce",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsadapt",
+        "heading": "Adapt a spoonful",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupssecond",
+        "heading": "Make it for Birch",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmemory",
+        "heading": "Before you look back",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsswitch",
+        "heading": "Both spreads matched",
+        "width": 1024,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsclear",
         "heading": "What do you notice?",
         "width": 1024,
         "loadedImages": 2
@@ -6322,13 +7658,13 @@
       },
       {
         "screen": "helped",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 1440,
         "loadedImages": 0
       },
       {
         "screen": "samplesigns",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 1440,
         "loadedImages": 0
       },
@@ -6340,13 +7676,13 @@
       },
       {
         "screen": "unaided",
-        "heading": "Make it for Sam",
+        "heading": "Make it for Mira",
         "width": 1440,
         "loadedImages": 0
       },
       {
         "screen": "firstmeasure",
-        "heading": "Make it for Mira",
+        "heading": "Make it for Sam",
         "width": 1440,
         "loadedImages": 0
       },
@@ -7194,6 +8530,340 @@
       },
       {
         "screen": "foldfinish",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourcompare",
+        "heading": "What can you notice?",
+        "width": 1440,
+        "loadedImages": 3
+      },
+      {
+        "screen": "fourdemo",
+        "heading": "Where is the spoon showing?",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourorder",
+        "heading": "Where is the spoon showing?",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourfirst",
+        "heading": "Look at these two",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourquiz",
+        "heading": "Which did the maker put higher?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourtrap",
+        "heading": "Look at the other one",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fouragain",
+        "heading": "Which has more?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "foursolo",
+        "heading": "Your choice changed",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fournotes",
+        "heading": "Keep just these words",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhands",
+        "heading": "Start with the most",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourmaker",
+        "heading": "Ready for someone else",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourhand",
+        "heading": "Start with the most",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourtied",
+        "heading": "Look at these two",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchoose",
+        "heading": "Recreate these two",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourprivate",
+        "heading": "Pass to the maker",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourdecision",
+        "heading": "Pass back to compare",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourchanged",
+        "heading": "Something changed",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourbackup",
+        "heading": "Keep just these words",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourrecord",
+        "heading": "Pick three to compare",
+        "width": 1440,
+        "loadedImages": 12
+      },
+      {
+        "screen": "fourpictures",
+        "heading": "Ready for someone else",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourexport",
+        "heading": "Ready for someone else",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourimport",
+        "heading": "What can you compare?",
+        "width": 1440,
+        "loadedImages": 4
+      },
+      {
+        "screen": "fourreader",
+        "heading": "Look at these two",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "fourdone",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsstart",
+        "heading": "Set out four cups",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmaker",
+        "heading": "Ready for someone else",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsorder",
+        "heading": "Make just two cups",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupspair",
+        "heading": "Make just two cups",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupshidden",
+        "heading": "Which has more?",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsreveal",
+        "heading": "Keep just these words",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "fourend",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "lastvideo",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastshort",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastcancel",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastindex",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastchoose",
+        "heading": "Find the change",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastdetail",
+        "heading": "Here’s your moment",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "lastat",
+        "heading": "What tipped you off?",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraconsent",
+        "heading": "Keep a skill",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerarun",
+        "heading": "Keep a skill",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerabuffer",
+        "heading": "Keep a skill",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerapick",
+        "heading": "Keep a skill",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "camerause",
+        "heading": "Here’s your moment",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameraopen",
+        "heading": "Here’s your moment",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cameracrop",
+        "heading": "Here’s your moment",
+        "width": 1440,
+        "loadedImages": 13
+      },
+      {
+        "screen": "cameraimage",
+        "sample": {
+          "equalCrop": true,
+          "selected": 7
+        },
+        "heading": "Pick three to compare",
+        "width": 1440,
+        "loadedImages": 12
+      },
+      {
+        "screen": "cameradiscard",
+        "heading": "What do you notice?",
+        "width": 1440,
+        "loadedImages": 2
+      },
+      {
+        "screen": "cupsguide",
+        "heading": "Ready for someone else",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsaccept",
+        "heading": "Keep the maker’s texture",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupslesson",
+        "heading": "Yogurt sauce",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsadapt",
+        "heading": "Adapt a spoonful",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupssecond",
+        "heading": "Make it for Aster",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsmemory",
+        "heading": "Before you look back",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsswitch",
+        "heading": "Both spreads matched",
+        "width": 1440,
+        "loadedImages": 0
+      },
+      {
+        "screen": "cupsclear",
         "heading": "What do you notice?",
         "width": 1440,
         "loadedImages": 2

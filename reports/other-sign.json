@@ -1,0 +1,1704 @@
+{
+  "scope": "Comparisons derived from repeated chocolate ratings. Overlapping ordered pairs. No BY FEEL participants or learning outcomes.",
+  "hashes": {
+    "research/signs.mjs": "eeac28c1b6389efd1d47f3e27777710e73adc3a78359eb5026189b4025d8faa1",
+    "research/chocolates.py": "49c84e10dded9316b49b7a40a4736bf5468af7f94de9a22252d61134f999d79e",
+    "research/cream.py": "bb7114ebf0e4bbac8b90e9ed23d4ee511fcc947ab1e1de5e430abcad52fa6139",
+    "research/other-sign.mjs": "1dac610c1b442fad7fd9c1c176866e2a140a44c673786961ad184ceb440e97c9",
+    "research/OTHER-SIGN-PLAN.md": "3f6e0b333a7a7482fe3d818ccbddb982bde70387ca3e9ba7930cce198625de4c"
+  },
+  "primary": {
+    "target": "Melting",
+    "signs": [
+      "Crunchy",
+      "Sticky"
+    ],
+    "counts": {
+      "cases": 12180,
+      "noDesign": 11648,
+      "tiedReply": 242,
+      "conflict": 175,
+      "rule": 115
+    },
+    "rules": [
+      {
+        "higher": 7,
+        "lower": 73
+      },
+      {
+        "higher": 19,
+        "lower": 16
+      }
+    ],
+    "repeat": {
+      "fourAgain": 3,
+      "correct": 227,
+      "wrong": 91,
+      "tie": 142
+    },
+    "all": {
+      "four": {
+        "correct": 39,
+        "wrong": 37,
+        "bothTied": 1,
+        "referenceTied": 21,
+        "signTied": 17,
+        "noRule": 12065,
+        "cases": 12180,
+        "calls": 97,
+        "netPerCase": 0.00016420361247947455,
+        "netPerCall": 0.020618556701030927
+      },
+      "two": {
+        "correct": 2145,
+        "wrong": 2177,
+        "bothTied": 189,
+        "referenceTied": 866,
+        "signTied": 951,
+        "noRule": 5852,
+        "cases": 12180,
+        "calls": 5188,
+        "netPerCase": -0.002627257799671593,
+        "netPerCall": -0.006168080185042405
+      },
+      "lessFirst": {
+        "correct": 5377,
+        "wrong": 3006,
+        "bothTied": 347,
+        "referenceTied": 1753,
+        "signTied": 1697,
+        "noRule": 0,
+        "cases": 12180,
+        "calls": 10136,
+        "netPerCase": 0.19466338259441707,
+        "netPerCall": 0.23391870560378847
+      },
+      "sameSign": {
+        "correct": 4900,
+        "wrong": 3460,
+        "bothTied": 380,
+        "referenceTied": 1720,
+        "signTied": 1720,
+        "noRule": 0,
+        "cases": 12180,
+        "calls": 10080,
+        "netPerCase": 0.11822660098522167,
+        "netPerCall": 0.14285714285714285
+      }
+    },
+    "matched": {
+      "four": {
+        "correct": 39,
+        "wrong": 37,
+        "bothTied": 0,
+        "referenceTied": 21,
+        "signTied": 0,
+        "noRule": 0,
+        "cases": 97,
+        "calls": 97,
+        "netPerCase": 0.020618556701030927,
+        "netPerCall": 0.020618556701030927
+      },
+      "two": {
+        "correct": 36,
+        "wrong": 36,
+        "bothTied": 0,
+        "referenceTied": 21,
+        "signTied": 0,
+        "noRule": 4,
+        "cases": 97,
+        "calls": 93,
+        "netPerCase": 0,
+        "netPerCall": 0
+      },
+      "lessFirst": {
+        "correct": 39,
+        "wrong": 37,
+        "bothTied": 0,
+        "referenceTied": 21,
+        "signTied": 0,
+        "noRule": 0,
+        "cases": 97,
+        "calls": 97,
+        "netPerCase": 0.020618556701030927,
+        "netPerCall": 0.020618556701030927
+      },
+      "sameSign": {
+        "correct": 33,
+        "wrong": 29,
+        "bothTied": 9,
+        "referenceTied": 12,
+        "signTied": 14,
+        "noRule": 0,
+        "cases": 97,
+        "calls": 74,
+        "netPerCase": 0.041237113402061855,
+        "netPerCall": 0.05405405405405406
+      }
+    }
+  },
+  "selection": {
+    "target": "Melting",
+    "signs": [
+      "Crunchy",
+      "Sticky"
+    ],
+    "counts": {
+      "cases": 812,
+      "noDesign": 588,
+      "tiedReply": 90,
+      "conflict": 81,
+      "rule": 53
+    },
+    "rules": [
+      {
+        "higher": 2,
+        "lower": 39
+      },
+      {
+        "higher": 8,
+        "lower": 4
+      }
+    ],
+    "repeat": {
+      "fourAgain": 0,
+      "correct": 108,
+      "wrong": 33,
+      "tie": 71
+    },
+    "all": {
+      "four": {
+        "correct": 15,
+        "wrong": 17,
+        "bothTied": 0,
+        "referenceTied": 12,
+        "signTied": 9,
+        "noRule": 171,
+        "cases": 224,
+        "calls": 44,
+        "netPerCase": -0.008928571428571428,
+        "netPerCall": -0.045454545454545456
+      },
+      "two": {
+        "correct": 57,
+        "wrong": 50,
+        "bothTied": 2,
+        "referenceTied": 30,
+        "signTied": 20,
+        "noRule": 65,
+        "cases": 224,
+        "calls": 137,
+        "netPerCase": 0.03125,
+        "netPerCall": 0.051094890510948905
+      },
+      "lessFirst": {
+        "correct": 77,
+        "wrong": 77,
+        "bothTied": 4,
+        "referenceTied": 42,
+        "signTied": 24,
+        "noRule": 0,
+        "cases": 224,
+        "calls": 196,
+        "netPerCase": 0,
+        "netPerCall": 0
+      },
+      "sameSign": {
+        "correct": 69,
+        "wrong": 68,
+        "bothTied": 15,
+        "referenceTied": 31,
+        "signTied": 41,
+        "noRule": 0,
+        "cases": 224,
+        "calls": 168,
+        "netPerCase": 0.004464285714285714,
+        "netPerCall": 0.005952380952380952
+      }
+    },
+    "matched": {
+      "four": {
+        "correct": 15,
+        "wrong": 17,
+        "bothTied": 0,
+        "referenceTied": 12,
+        "signTied": 0,
+        "noRule": 0,
+        "cases": 44,
+        "calls": 44,
+        "netPerCase": -0.045454545454545456,
+        "netPerCall": -0.045454545454545456
+      },
+      "two": {
+        "correct": 12,
+        "wrong": 16,
+        "bothTied": 0,
+        "referenceTied": 12,
+        "signTied": 0,
+        "noRule": 4,
+        "cases": 44,
+        "calls": 40,
+        "netPerCase": -0.09090909090909091,
+        "netPerCall": -0.1
+      },
+      "lessFirst": {
+        "correct": 13,
+        "wrong": 19,
+        "bothTied": 0,
+        "referenceTied": 12,
+        "signTied": 0,
+        "noRule": 0,
+        "cases": 44,
+        "calls": 44,
+        "netPerCase": -0.13636363636363635,
+        "netPerCall": -0.13636363636363635
+      },
+      "sameSign": {
+        "correct": 12,
+        "wrong": 15,
+        "bothTied": 8,
+        "referenceTied": 4,
+        "signTied": 5,
+        "noRule": 0,
+        "cases": 44,
+        "calls": 31,
+        "netPerCase": -0.06818181818181818,
+        "netPerCall": -0.0967741935483871
+      }
+    },
+    "selectionMisses": 588,
+    "netPerAvailableCase": -0.0024630541871921183
+  },
+  "other": [
+    {
+      "target": "Crunchy",
+      "signs": [
+        "Melting",
+        "Sticky"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11620,
+        "tiedReply": 235,
+        "conflict": 208,
+        "rule": 117
+      },
+      "rules": [
+        {
+          "higher": 7,
+          "lower": 73
+        },
+        {
+          "higher": 15,
+          "lower": 22
+        }
+      ],
+      "repeat": {
+        "fourAgain": 5,
+        "correct": 218,
+        "wrong": 129,
+        "tie": 121
+      },
+      "all": {
+        "four": {
+          "correct": 51,
+          "wrong": 42,
+          "bothTied": 2,
+          "referenceTied": 16,
+          "signTied": 6,
+          "noRule": 12063,
+          "cases": 12180,
+          "calls": 109,
+          "netPerCase": 0.0007389162561576355,
+          "netPerCall": 0.08256880733944955
+        },
+        "two": {
+          "correct": 1919,
+          "wrong": 2094,
+          "bothTied": 176,
+          "referenceTied": 790,
+          "signTied": 870,
+          "noRule": 6331,
+          "cases": 12180,
+          "calls": 4803,
+          "netPerCase": -0.014367816091954023,
+          "netPerCall": -0.03643556110764106
+        },
+        "lessFirst": {
+          "correct": 5377,
+          "wrong": 3006,
+          "bothTied": 347,
+          "referenceTied": 1697,
+          "signTied": 1753,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10080,
+          "netPerCase": 0.19466338259441707,
+          "netPerCall": 0.23521825396825397
+        },
+        "sameSign": {
+          "correct": 6032,
+          "wrong": 2466,
+          "bothTied": 406,
+          "referenceTied": 1638,
+          "signTied": 1638,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10136,
+          "netPerCase": 0.29277504105090313,
+          "netPerCall": 0.35181531176006314
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 51,
+          "wrong": 42,
+          "bothTied": 0,
+          "referenceTied": 16,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 109,
+          "calls": 109,
+          "netPerCase": 0.08256880733944955,
+          "netPerCall": 0.08256880733944955
+        },
+        "two": {
+          "correct": 48,
+          "wrong": 36,
+          "bothTied": 0,
+          "referenceTied": 14,
+          "signTied": 0,
+          "noRule": 11,
+          "cases": 109,
+          "calls": 98,
+          "netPerCase": 0.11009174311926606,
+          "netPerCall": 0.12244897959183673
+        },
+        "lessFirst": {
+          "correct": 69,
+          "wrong": 22,
+          "bothTied": 0,
+          "referenceTied": 16,
+          "signTied": 2,
+          "noRule": 0,
+          "cases": 109,
+          "calls": 107,
+          "netPerCase": 0.43119266055045874,
+          "netPerCall": 0.4392523364485981
+        },
+        "sameSign": {
+          "correct": 54,
+          "wrong": 26,
+          "bothTied": 2,
+          "referenceTied": 14,
+          "signTied": 13,
+          "noRule": 0,
+          "cases": 109,
+          "calls": 94,
+          "netPerCase": 0.25688073394495414,
+          "netPerCall": 0.2978723404255319
+        }
+      }
+    },
+    {
+      "target": "Crunchy",
+      "signs": [
+        "Melting",
+        "Granular"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11956,
+        "tiedReply": 117,
+        "conflict": 83,
+        "rule": 24
+      },
+      "rules": [
+        {
+          "higher": 2,
+          "lower": 14
+        },
+        {
+          "higher": 2,
+          "lower": 6
+        }
+      ],
+      "repeat": {
+        "fourAgain": 1,
+        "correct": 41,
+        "wrong": 27,
+        "tie": 28
+      },
+      "all": {
+        "four": {
+          "correct": 8,
+          "wrong": 9,
+          "bothTied": 0,
+          "referenceTied": 3,
+          "signTied": 4,
+          "noRule": 12156,
+          "cases": 12180,
+          "calls": 20,
+          "netPerCase": -0.00008210180623973728,
+          "netPerCall": -0.05
+        },
+        "two": {
+          "correct": 1727,
+          "wrong": 1714,
+          "bothTied": 129,
+          "referenceTied": 692,
+          "signTied": 692,
+          "noRule": 7226,
+          "cases": 12180,
+          "calls": 4133,
+          "netPerCase": 0.0010673234811165845,
+          "netPerCall": 0.0031454149528187757
+        },
+        "lessFirst": {
+          "correct": 5377,
+          "wrong": 3006,
+          "bothTied": 347,
+          "referenceTied": 1697,
+          "signTied": 1753,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10080,
+          "netPerCase": 0.19466338259441707,
+          "netPerCall": 0.23521825396825397
+        },
+        "sameSign": {
+          "correct": 6032,
+          "wrong": 2466,
+          "bothTied": 406,
+          "referenceTied": 1638,
+          "signTied": 1638,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10136,
+          "netPerCase": 0.29277504105090313,
+          "netPerCall": 0.35181531176006314
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 8,
+          "wrong": 9,
+          "bothTied": 0,
+          "referenceTied": 3,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 20,
+          "calls": 20,
+          "netPerCase": -0.05,
+          "netPerCall": -0.05
+        },
+        "two": {
+          "correct": 6,
+          "wrong": 8,
+          "bothTied": 0,
+          "referenceTied": 3,
+          "signTied": 0,
+          "noRule": 3,
+          "cases": 20,
+          "calls": 17,
+          "netPerCase": -0.1,
+          "netPerCall": -0.11764705882352941
+        },
+        "lessFirst": {
+          "correct": 12,
+          "wrong": 3,
+          "bothTied": 0,
+          "referenceTied": 3,
+          "signTied": 2,
+          "noRule": 0,
+          "cases": 20,
+          "calls": 18,
+          "netPerCase": 0.45,
+          "netPerCall": 0.5
+        },
+        "sameSign": {
+          "correct": 14,
+          "wrong": 3,
+          "bothTied": 0,
+          "referenceTied": 3,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 20,
+          "calls": 20,
+          "netPerCase": 0.55,
+          "netPerCall": 0.55
+        }
+      }
+    },
+    {
+      "target": "Crunchy",
+      "signs": [
+        "Sticky",
+        "Granular"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11760,
+        "tiedReply": 198,
+        "conflict": 167,
+        "rule": 55
+      },
+      "rules": [
+        {
+          "higher": 5,
+          "lower": 15
+        },
+        {
+          "higher": 31,
+          "lower": 4
+        }
+      ],
+      "repeat": {
+        "fourAgain": 2,
+        "correct": 97,
+        "wrong": 66,
+        "tie": 57
+      },
+      "all": {
+        "four": {
+          "correct": 22,
+          "wrong": 15,
+          "bothTied": 0,
+          "referenceTied": 17,
+          "signTied": 1,
+          "noRule": 12125,
+          "cases": 12180,
+          "calls": 54,
+          "netPerCase": 0.0005747126436781609,
+          "netPerCall": 0.12962962962962962
+        },
+        "two": {
+          "correct": 1673,
+          "wrong": 1609,
+          "bothTied": 161,
+          "referenceTied": 649,
+          "signTied": 759,
+          "noRule": 7329,
+          "cases": 12180,
+          "calls": 3931,
+          "netPerCase": 0.005254515599343186,
+          "netPerCall": 0.016280844568812007
+        },
+        "lessFirst": {
+          "correct": 4674,
+          "wrong": 3592,
+          "bothTied": 370,
+          "referenceTied": 1674,
+          "signTied": 1870,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 9940,
+          "netPerCase": 0.08883415435139573,
+          "netPerCall": 0.10885311871227364
+        },
+        "sameSign": {
+          "correct": 6032,
+          "wrong": 2466,
+          "bothTied": 406,
+          "referenceTied": 1638,
+          "signTied": 1638,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10136,
+          "netPerCase": 0.29277504105090313,
+          "netPerCall": 0.35181531176006314
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 22,
+          "wrong": 15,
+          "bothTied": 0,
+          "referenceTied": 17,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 54,
+          "calls": 54,
+          "netPerCase": 0.12962962962962962,
+          "netPerCall": 0.12962962962962962
+        },
+        "two": {
+          "correct": 21,
+          "wrong": 14,
+          "bothTied": 0,
+          "referenceTied": 17,
+          "signTied": 0,
+          "noRule": 2,
+          "cases": 54,
+          "calls": 52,
+          "netPerCase": 0.12962962962962962,
+          "netPerCall": 0.1346153846153846
+        },
+        "lessFirst": {
+          "correct": 20,
+          "wrong": 17,
+          "bothTied": 0,
+          "referenceTied": 17,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 54,
+          "calls": 54,
+          "netPerCase": 0.05555555555555555,
+          "netPerCall": 0.05555555555555555
+        },
+        "sameSign": {
+          "correct": 15,
+          "wrong": 8,
+          "bothTied": 3,
+          "referenceTied": 14,
+          "signTied": 14,
+          "noRule": 0,
+          "cases": 54,
+          "calls": 37,
+          "netPerCase": 0.12962962962962962,
+          "netPerCall": 0.1891891891891892
+        }
+      }
+    },
+    {
+      "target": "Melting",
+      "signs": [
+        "Crunchy",
+        "Granular"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11844,
+        "tiedReply": 144,
+        "conflict": 121,
+        "rule": 71
+      },
+      "rules": [
+        {
+          "higher": 6,
+          "lower": 35
+        },
+        {
+          "higher": 9,
+          "lower": 21
+        }
+      ],
+      "repeat": {
+        "fourAgain": 4,
+        "correct": 125,
+        "wrong": 80,
+        "tie": 79
+      },
+      "all": {
+        "four": {
+          "correct": 21,
+          "wrong": 32,
+          "bothTied": 0,
+          "referenceTied": 10,
+          "signTied": 8,
+          "noRule": 12109,
+          "cases": 12180,
+          "calls": 63,
+          "netPerCase": -0.00090311986863711,
+          "netPerCall": -0.1746031746031746
+        },
+        "two": {
+          "correct": 1585,
+          "wrong": 1623,
+          "bothTied": 177,
+          "referenceTied": 658,
+          "signTied": 965,
+          "noRule": 7172,
+          "cases": 12180,
+          "calls": 3866,
+          "netPerCase": -0.0031198686371100163,
+          "netPerCall": -0.00982928091050181
+        },
+        "lessFirst": {
+          "correct": 5377,
+          "wrong": 3006,
+          "bothTied": 347,
+          "referenceTied": 1753,
+          "signTied": 1697,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10136,
+          "netPerCase": 0.19466338259441707,
+          "netPerCall": 0.23391870560378847
+        },
+        "sameSign": {
+          "correct": 4900,
+          "wrong": 3460,
+          "bothTied": 380,
+          "referenceTied": 1720,
+          "signTied": 1720,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10080,
+          "netPerCase": 0.11822660098522167,
+          "netPerCall": 0.14285714285714285
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 21,
+          "wrong": 32,
+          "bothTied": 0,
+          "referenceTied": 10,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 63,
+          "calls": 63,
+          "netPerCase": -0.1746031746031746,
+          "netPerCall": -0.1746031746031746
+        },
+        "two": {
+          "correct": 19,
+          "wrong": 29,
+          "bothTied": 0,
+          "referenceTied": 8,
+          "signTied": 0,
+          "noRule": 7,
+          "cases": 63,
+          "calls": 56,
+          "netPerCase": -0.15873015873015872,
+          "netPerCall": -0.17857142857142858
+        },
+        "lessFirst": {
+          "correct": 32,
+          "wrong": 17,
+          "bothTied": 0,
+          "referenceTied": 10,
+          "signTied": 4,
+          "noRule": 0,
+          "cases": 63,
+          "calls": 59,
+          "netPerCase": 0.23809523809523808,
+          "netPerCall": 0.2542372881355932
+        },
+        "sameSign": {
+          "correct": 29,
+          "wrong": 17,
+          "bothTied": 1,
+          "referenceTied": 9,
+          "signTied": 7,
+          "noRule": 0,
+          "cases": 63,
+          "calls": 55,
+          "netPerCase": 0.19047619047619047,
+          "netPerCall": 0.21818181818181817
+        }
+      }
+    },
+    {
+      "target": "Melting",
+      "signs": [
+        "Sticky",
+        "Granular"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11760,
+        "tiedReply": 180,
+        "conflict": 175,
+        "rule": 65
+      },
+      "rules": [
+        {
+          "higher": 15,
+          "lower": 3
+        },
+        {
+          "higher": 2,
+          "lower": 45
+        }
+      ],
+      "repeat": {
+        "fourAgain": 1,
+        "correct": 87,
+        "wrong": 86,
+        "tie": 87
+      },
+      "all": {
+        "four": {
+          "correct": 30,
+          "wrong": 24,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 4,
+          "noRule": 12115,
+          "cases": 12180,
+          "calls": 61,
+          "netPerCase": 0.0004926108374384236,
+          "netPerCall": 0.09836065573770492
+        },
+        "two": {
+          "correct": 1583,
+          "wrong": 1641,
+          "bothTied": 157,
+          "referenceTied": 653,
+          "signTied": 707,
+          "noRule": 7439,
+          "cases": 12180,
+          "calls": 3877,
+          "netPerCase": -0.004761904761904762,
+          "netPerCall": -0.01496002063451122
+        },
+        "lessFirst": {
+          "correct": 3625,
+          "wrong": 4585,
+          "bothTied": 370,
+          "referenceTied": 1730,
+          "signTied": 1870,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 9940,
+          "netPerCase": -0.07881773399014778,
+          "netPerCall": -0.096579476861167
+        },
+        "sameSign": {
+          "correct": 4900,
+          "wrong": 3460,
+          "bothTied": 380,
+          "referenceTied": 1720,
+          "signTied": 1720,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10080,
+          "netPerCase": 0.11822660098522167,
+          "netPerCall": 0.14285714285714285
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 30,
+          "wrong": 24,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 61,
+          "calls": 61,
+          "netPerCase": 0.09836065573770492,
+          "netPerCall": 0.09836065573770492
+        },
+        "two": {
+          "correct": 26,
+          "wrong": 24,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 0,
+          "noRule": 4,
+          "cases": 61,
+          "calls": 57,
+          "netPerCase": 0.03278688524590164,
+          "netPerCall": 0.03508771929824561
+        },
+        "lessFirst": {
+          "correct": 27,
+          "wrong": 27,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 61,
+          "calls": 61,
+          "netPerCase": 0,
+          "netPerCall": 0
+        },
+        "sameSign": {
+          "correct": 24,
+          "wrong": 21,
+          "bothTied": 1,
+          "referenceTied": 6,
+          "signTied": 9,
+          "noRule": 0,
+          "cases": 61,
+          "calls": 51,
+          "netPerCase": 0.04918032786885246,
+          "netPerCall": 0.058823529411764705
+        }
+      }
+    },
+    {
+      "target": "Sticky",
+      "signs": [
+        "Crunchy",
+        "Melting"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11844,
+        "tiedReply": 174,
+        "conflict": 104,
+        "rule": 58
+      },
+      "rules": [
+        {
+          "higher": 10,
+          "lower": 23
+        },
+        {
+          "higher": 15,
+          "lower": 10
+        }
+      ],
+      "repeat": {
+        "fourAgain": 0,
+        "correct": 81,
+        "wrong": 89,
+        "tie": 62
+      },
+      "all": {
+        "four": {
+          "correct": 25,
+          "wrong": 19,
+          "bothTied": 1,
+          "referenceTied": 8,
+          "signTied": 5,
+          "noRule": 12122,
+          "cases": 12180,
+          "calls": 52,
+          "netPerCase": 0.0004926108374384236,
+          "netPerCall": 0.11538461538461539
+        },
+        "two": {
+          "correct": 1773,
+          "wrong": 1806,
+          "bothTied": 188,
+          "referenceTied": 781,
+          "signTied": 829,
+          "noRule": 6803,
+          "cases": 12180,
+          "calls": 4360,
+          "netPerCase": -0.00270935960591133,
+          "netPerCall": -0.007568807339449542
+        },
+        "lessFirst": {
+          "correct": 4674,
+          "wrong": 3592,
+          "bothTied": 370,
+          "referenceTied": 1870,
+          "signTied": 1674,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10136,
+          "netPerCase": 0.08883415435139573,
+          "netPerCall": 0.10674822415153906
+        },
+        "sameSign": {
+          "correct": 4396,
+          "wrong": 3698,
+          "bothTied": 394,
+          "referenceTied": 1846,
+          "signTied": 1846,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 9940,
+          "netPerCase": 0.05730706075533662,
+          "netPerCall": 0.07022132796780683
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 25,
+          "wrong": 19,
+          "bothTied": 0,
+          "referenceTied": 8,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 52,
+          "calls": 52,
+          "netPerCase": 0.11538461538461539,
+          "netPerCall": 0.11538461538461539
+        },
+        "two": {
+          "correct": 23,
+          "wrong": 19,
+          "bothTied": 0,
+          "referenceTied": 8,
+          "signTied": 0,
+          "noRule": 2,
+          "cases": 52,
+          "calls": 50,
+          "netPerCase": 0.07692307692307693,
+          "netPerCall": 0.08
+        },
+        "lessFirst": {
+          "correct": 20,
+          "wrong": 24,
+          "bothTied": 0,
+          "referenceTied": 8,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 52,
+          "calls": 52,
+          "netPerCase": -0.07692307692307693,
+          "netPerCall": -0.07692307692307693
+        },
+        "sameSign": {
+          "correct": 16,
+          "wrong": 28,
+          "bothTied": 0,
+          "referenceTied": 8,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 52,
+          "calls": 52,
+          "netPerCase": -0.23076923076923078,
+          "netPerCall": -0.23076923076923078
+        }
+      }
+    },
+    {
+      "target": "Sticky",
+      "signs": [
+        "Crunchy",
+        "Granular"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11844,
+        "tiedReply": 160,
+        "conflict": 117,
+        "rule": 59
+      },
+      "rules": [
+        {
+          "higher": 7,
+          "lower": 20
+        },
+        {
+          "higher": 13,
+          "lower": 19
+        }
+      ],
+      "repeat": {
+        "fourAgain": 4,
+        "correct": 83,
+        "wrong": 92,
+        "tie": 61
+      },
+      "all": {
+        "four": {
+          "correct": 23,
+          "wrong": 18,
+          "bothTied": 0,
+          "referenceTied": 12,
+          "signTied": 6,
+          "noRule": 12121,
+          "cases": 12180,
+          "calls": 53,
+          "netPerCase": 0.00041050903119868636,
+          "netPerCall": 0.09433962264150944
+        },
+        "two": {
+          "correct": 1630,
+          "wrong": 1536,
+          "bothTied": 207,
+          "referenceTied": 701,
+          "signTied": 935,
+          "noRule": 7171,
+          "cases": 12180,
+          "calls": 3867,
+          "netPerCase": 0.0077175697865353035,
+          "netPerCall": 0.02430824928885441
+        },
+        "lessFirst": {
+          "correct": 4674,
+          "wrong": 3592,
+          "bothTied": 370,
+          "referenceTied": 1870,
+          "signTied": 1674,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10136,
+          "netPerCase": 0.08883415435139573,
+          "netPerCall": 0.10674822415153906
+        },
+        "sameSign": {
+          "correct": 4396,
+          "wrong": 3698,
+          "bothTied": 394,
+          "referenceTied": 1846,
+          "signTied": 1846,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 9940,
+          "netPerCase": 0.05730706075533662,
+          "netPerCall": 0.07022132796780683
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 23,
+          "wrong": 18,
+          "bothTied": 0,
+          "referenceTied": 12,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 53,
+          "calls": 53,
+          "netPerCase": 0.09433962264150944,
+          "netPerCall": 0.09433962264150944
+        },
+        "two": {
+          "correct": 23,
+          "wrong": 17,
+          "bothTied": 0,
+          "referenceTied": 12,
+          "signTied": 0,
+          "noRule": 1,
+          "cases": 53,
+          "calls": 52,
+          "netPerCase": 0.11320754716981132,
+          "netPerCall": 0.11538461538461539
+        },
+        "lessFirst": {
+          "correct": 23,
+          "wrong": 16,
+          "bothTied": 1,
+          "referenceTied": 11,
+          "signTied": 2,
+          "noRule": 0,
+          "cases": 53,
+          "calls": 50,
+          "netPerCase": 0.1320754716981132,
+          "netPerCall": 0.14
+        },
+        "sameSign": {
+          "correct": 15,
+          "wrong": 23,
+          "bothTied": 0,
+          "referenceTied": 12,
+          "signTied": 3,
+          "noRule": 0,
+          "cases": 53,
+          "calls": 50,
+          "netPerCase": -0.1509433962264151,
+          "netPerCall": -0.16
+        }
+      }
+    },
+    {
+      "target": "Sticky",
+      "signs": [
+        "Melting",
+        "Granular"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11956,
+        "tiedReply": 101,
+        "conflict": 72,
+        "rule": 51
+      },
+      "rules": [
+        {
+          "higher": 13,
+          "lower": 16
+        },
+        {
+          "higher": 12,
+          "lower": 10
+        }
+      ],
+      "repeat": {
+        "fourAgain": 2,
+        "correct": 68,
+        "wrong": 64,
+        "tie": 72
+      },
+      "all": {
+        "four": {
+          "correct": 16,
+          "wrong": 28,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 0,
+          "noRule": 12129,
+          "cases": 12180,
+          "calls": 51,
+          "netPerCase": -0.0009852216748768472,
+          "netPerCall": -0.23529411764705882
+        },
+        "two": {
+          "correct": 1724,
+          "wrong": 1659,
+          "bothTied": 160,
+          "referenceTied": 710,
+          "signTied": 654,
+          "noRule": 7273,
+          "cases": 12180,
+          "calls": 4093,
+          "netPerCase": 0.005336617405582923,
+          "netPerCall": 0.01588077204984119
+        },
+        "lessFirst": {
+          "correct": 3625,
+          "wrong": 4585,
+          "bothTied": 370,
+          "referenceTied": 1870,
+          "signTied": 1730,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10080,
+          "netPerCase": -0.07881773399014778,
+          "netPerCall": -0.09523809523809523
+        },
+        "sameSign": {
+          "correct": 4396,
+          "wrong": 3698,
+          "bothTied": 394,
+          "referenceTied": 1846,
+          "signTied": 1846,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 9940,
+          "netPerCase": 0.05730706075533662,
+          "netPerCall": 0.07022132796780683
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 16,
+          "wrong": 28,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 51,
+          "calls": 51,
+          "netPerCase": -0.23529411764705882,
+          "netPerCall": -0.23529411764705882
+        },
+        "two": {
+          "correct": 16,
+          "wrong": 27,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 0,
+          "noRule": 1,
+          "cases": 51,
+          "calls": 50,
+          "netPerCase": -0.21568627450980393,
+          "netPerCall": -0.22
+        },
+        "lessFirst": {
+          "correct": 17,
+          "wrong": 26,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 1,
+          "noRule": 0,
+          "cases": 51,
+          "calls": 50,
+          "netPerCase": -0.17647058823529413,
+          "netPerCall": -0.18
+        },
+        "sameSign": {
+          "correct": 21,
+          "wrong": 17,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 6,
+          "noRule": 0,
+          "cases": 51,
+          "calls": 45,
+          "netPerCase": 0.0784313725490196,
+          "netPerCall": 0.08888888888888889
+        }
+      }
+    },
+    {
+      "target": "Granular",
+      "signs": [
+        "Crunchy",
+        "Melting"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11844,
+        "tiedReply": 177,
+        "conflict": 114,
+        "rule": 45
+      },
+      "rules": [
+        {
+          "higher": 8,
+          "lower": 7
+        },
+        {
+          "higher": 13,
+          "lower": 17
+        }
+      ],
+      "repeat": {
+        "fourAgain": 4,
+        "correct": 69,
+        "wrong": 65,
+        "tie": 46
+      },
+      "all": {
+        "four": {
+          "correct": 19,
+          "wrong": 10,
+          "bothTied": 1,
+          "referenceTied": 7,
+          "signTied": 8,
+          "noRule": 12135,
+          "cases": 12180,
+          "calls": 36,
+          "netPerCase": 0.0007389162561576355,
+          "netPerCall": 0.25
+        },
+        "two": {
+          "correct": 1612,
+          "wrong": 1597,
+          "bothTied": 184,
+          "referenceTied": 766,
+          "signTied": 820,
+          "noRule": 7201,
+          "cases": 12180,
+          "calls": 3975,
+          "netPerCase": 0.0012315270935960591,
+          "netPerCall": 0.0037735849056603774
+        },
+        "lessFirst": {
+          "correct": 3235,
+          "wrong": 4606,
+          "bothTied": 449,
+          "referenceTied": 2295,
+          "signTied": 1595,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10136,
+          "netPerCase": -0.11256157635467981,
+          "netPerCall": -0.13526045777426993
+        },
+        "sameSign": {
+          "correct": 3952,
+          "wrong": 3360,
+          "bothTied": 620,
+          "referenceTied": 2124,
+          "signTied": 2124,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 9436,
+          "netPerCase": 0.04860426929392447,
+          "netPerCall": 0.06273844849512505
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 19,
+          "wrong": 10,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 36,
+          "calls": 36,
+          "netPerCase": 0.25,
+          "netPerCall": 0.25
+        },
+        "two": {
+          "correct": 19,
+          "wrong": 9,
+          "bothTied": 0,
+          "referenceTied": 6,
+          "signTied": 1,
+          "noRule": 1,
+          "cases": 36,
+          "calls": 34,
+          "netPerCase": 0.2777777777777778,
+          "netPerCall": 0.29411764705882354
+        },
+        "lessFirst": {
+          "correct": 10,
+          "wrong": 17,
+          "bothTied": 0,
+          "referenceTied": 7,
+          "signTied": 2,
+          "noRule": 0,
+          "cases": 36,
+          "calls": 34,
+          "netPerCase": -0.19444444444444445,
+          "netPerCall": -0.20588235294117646
+        },
+        "sameSign": {
+          "correct": 10,
+          "wrong": 14,
+          "bothTied": 1,
+          "referenceTied": 6,
+          "signTied": 5,
+          "noRule": 0,
+          "cases": 36,
+          "calls": 30,
+          "netPerCase": -0.1111111111111111,
+          "netPerCall": -0.13333333333333333
+        }
+      }
+    },
+    {
+      "target": "Granular",
+      "signs": [
+        "Crunchy",
+        "Sticky"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11648,
+        "tiedReply": 288,
+        "conflict": 176,
+        "rule": 68
+      },
+      "rules": [
+        {
+          "higher": 33,
+          "lower": 11
+        },
+        {
+          "higher": 10,
+          "lower": 14
+        }
+      ],
+      "repeat": {
+        "fourAgain": 3,
+        "correct": 109,
+        "wrong": 67,
+        "tie": 96
+      },
+      "all": {
+        "four": {
+          "correct": 16,
+          "wrong": 26,
+          "bothTied": 4,
+          "referenceTied": 11,
+          "signTied": 11,
+          "noRule": 12112,
+          "cases": 12180,
+          "calls": 53,
+          "netPerCase": -0.0008210180623973727,
+          "netPerCall": -0.18867924528301888
+        },
+        "two": {
+          "correct": 1881,
+          "wrong": 1839,
+          "bothTied": 204,
+          "referenceTied": 875,
+          "signTied": 797,
+          "noRule": 6584,
+          "cases": 12180,
+          "calls": 4595,
+          "netPerCase": 0.0034482758620689655,
+          "netPerCall": 0.009140369967355821
+        },
+        "lessFirst": {
+          "correct": 3235,
+          "wrong": 4606,
+          "bothTied": 449,
+          "referenceTied": 2295,
+          "signTied": 1595,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10136,
+          "netPerCase": -0.11256157635467981,
+          "netPerCall": -0.13526045777426993
+        },
+        "sameSign": {
+          "correct": 3952,
+          "wrong": 3360,
+          "bothTied": 620,
+          "referenceTied": 2124,
+          "signTied": 2124,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 9436,
+          "netPerCase": 0.04860426929392447,
+          "netPerCall": 0.06273844849512505
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 16,
+          "wrong": 26,
+          "bothTied": 0,
+          "referenceTied": 11,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 53,
+          "calls": 53,
+          "netPerCase": -0.18867924528301888,
+          "netPerCall": -0.18867924528301888
+        },
+        "two": {
+          "correct": 16,
+          "wrong": 26,
+          "bothTied": 0,
+          "referenceTied": 11,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 53,
+          "calls": 53,
+          "netPerCase": -0.18867924528301888,
+          "netPerCall": -0.18867924528301888
+        },
+        "lessFirst": {
+          "correct": 17,
+          "wrong": 24,
+          "bothTied": 0,
+          "referenceTied": 11,
+          "signTied": 1,
+          "noRule": 0,
+          "cases": 53,
+          "calls": 52,
+          "netPerCase": -0.1320754716981132,
+          "netPerCall": -0.1346153846153846
+        },
+        "sameSign": {
+          "correct": 11,
+          "wrong": 16,
+          "bothTied": 3,
+          "referenceTied": 8,
+          "signTied": 15,
+          "noRule": 0,
+          "cases": 53,
+          "calls": 35,
+          "netPerCase": -0.09433962264150944,
+          "netPerCall": -0.14285714285714285
+        }
+      }
+    },
+    {
+      "target": "Granular",
+      "signs": [
+        "Melting",
+        "Sticky"
+      ],
+      "counts": {
+        "cases": 12180,
+        "noDesign": 11620,
+        "tiedReply": 313,
+        "conflict": 179,
+        "rule": 68
+      },
+      "rules": [
+        {
+          "higher": 15,
+          "lower": 36
+        },
+        {
+          "higher": 11,
+          "lower": 6
+        }
+      ],
+      "repeat": {
+        "fourAgain": 3,
+        "correct": 115,
+        "wrong": 66,
+        "tie": 91
+      },
+      "all": {
+        "four": {
+          "correct": 35,
+          "wrong": 17,
+          "bothTied": 0,
+          "referenceTied": 13,
+          "signTied": 3,
+          "noRule": 12112,
+          "cases": 12180,
+          "calls": 65,
+          "netPerCase": 0.001477832512315271,
+          "netPerCall": 0.27692307692307694
+        },
+        "two": {
+          "correct": 1650,
+          "wrong": 1690,
+          "bothTied": 170,
+          "referenceTied": 817,
+          "signTied": 741,
+          "noRule": 7112,
+          "cases": 12180,
+          "calls": 4157,
+          "netPerCase": -0.003284072249589491,
+          "netPerCall": -0.009622323791195573
+        },
+        "lessFirst": {
+          "correct": 4399,
+          "wrong": 3401,
+          "bothTied": 464,
+          "referenceTied": 2280,
+          "signTied": 1636,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 10080,
+          "netPerCase": 0.0819376026272578,
+          "netPerCall": 0.0990079365079365
+        },
+        "sameSign": {
+          "correct": 3952,
+          "wrong": 3360,
+          "bothTied": 620,
+          "referenceTied": 2124,
+          "signTied": 2124,
+          "noRule": 0,
+          "cases": 12180,
+          "calls": 9436,
+          "netPerCase": 0.04860426929392447,
+          "netPerCall": 0.06273844849512505
+        }
+      },
+      "matched": {
+        "four": {
+          "correct": 35,
+          "wrong": 17,
+          "bothTied": 0,
+          "referenceTied": 13,
+          "signTied": 0,
+          "noRule": 0,
+          "cases": 65,
+          "calls": 65,
+          "netPerCase": 0.27692307692307694,
+          "netPerCall": 0.27692307692307694
+        },
+        "two": {
+          "correct": 31,
+          "wrong": 18,
+          "bothTied": 0,
+          "referenceTied": 13,
+          "signTied": 0,
+          "noRule": 3,
+          "cases": 65,
+          "calls": 62,
+          "netPerCase": 0.2,
+          "netPerCall": 0.20967741935483872
+        },
+        "lessFirst": {
+          "correct": 37,
+          "wrong": 13,
+          "bothTied": 2,
+          "referenceTied": 11,
+          "signTied": 2,
+          "noRule": 0,
+          "cases": 65,
+          "calls": 61,
+          "netPerCase": 0.36923076923076925,
+          "netPerCall": 0.39344262295081966
+        },
+        "sameSign": {
+          "correct": 30,
+          "wrong": 18,
+          "bothTied": 0,
+          "referenceTied": 13,
+          "signTied": 4,
+          "noRule": 0,
+          "cases": 65,
+          "calls": 61,
+          "netPerCase": 0.18461538461538463,
+          "netPerCall": 0.19672131147540983
+        }
+      }
+    }
+  ]
+}

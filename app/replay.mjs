@@ -6,10 +6,17 @@ import {seek} from './signals.mjs'
 export function replayWindow(end,at,span=2.2){
   if(!Number.isFinite(span)||span<.5||span>660)throw Error('Use a span between half a second and eleven minutes.')
   if(!Number.isFinite(end)||!Number.isFinite(at)||end<.5||at<0||at>end)throw Error('Use a recording of at least half a second.')
-  const duration=Math.min(end-.04,span)
-  const start=Math.max(0,Math.min(end-.04-duration,at-duration*.65))
-  const mark=Math.min(11,Math.max(0,Math.round(11*(at-start)/duration)))
-  return {times:Array.from({length:12},(_,i)=>start+duration*i/11),mark,interval:Math.round(1000*duration/11)}
+  // The nearest tick on an independent grid can show another frame. Build
+  // around the requested instant itself. Fit the widest regular spacing
+  // allowed on both sides. Prefer seven pictures of lead-in when possible.
+  const endTime=end-.025,anchor=Math.min(at,endTime)
+  let mark=0,step=-1
+  for(let k=0;k<12;k++){
+    const dt=Math.min(span/11,k?anchor/k:Infinity,k<11?(endTime-anchor)/(11-k):Infinity)
+    if(dt>step||(dt===step&&Math.abs(k-7)<Math.abs(mark-7))){mark=k;step=dt}
+  }
+  const times=Array.from({length:12},(_,i)=>Math.max(0,Math.min(endTime,anchor+(i-mark)*step)))
+  return {times,mark,interval:Math.round(1000*step)}
 }
 export function roi(width,height,zoom,x,y) {
   if(![width,height,zoom,x,y].every(Number.isFinite)||width<1||height<1||zoom<1||zoom>4||x<0||x>1||y<0||y>1)

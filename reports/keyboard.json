@@ -1,0 +1,30 @@
+{
+  "scope": "AppKit Option-Tab and Space events delivered to an offscreen WebKit document. No system keystrokes or screen reader.",
+  "sha256": "e27ea06047b171e578eae92bb006a3fe3b7718006e9f61ce94e3a117566b6fd2",
+  "runs": {
+    "320": {
+      "tab": 15,
+      "space": 12,
+      "clicks": 12,
+      "untrusted": 0,
+      "notes": true,
+      "order": true
+    },
+    "390": {
+      "tab": 15,
+      "space": 12,
+      "clicks": 12,
+      "untrusted": 0,
+      "notes": true,
+      "order": true
+    },
+    "1024": {
+      "tab": 16,
+      "space": 12,
+      "clicks": 12,
+      "untrusted": 0,
+      "notes": true,
+      "order": true
+    }
+  }
+}

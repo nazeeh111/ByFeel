@@ -1,0 +1,122 @@
+{
+  "scope": "Cross-display comparison replay. The same people, products and ratings recur. No transfer of skill measured.",
+  "hashes": {
+    "app/notice.mjs": "883441aba004ba86fd4b27600f37ecd1db89bf3def4635876a47737c27bbcfc4",
+    "app/notice-check.mjs": "abded621d6ca635a1432612bb57b70583b027084f3c1a17d4c913ceda977c1db",
+    "research/display-inputs.py": "ade3430d5e5c0815212423a781595afbf8ed09836caa100321e1222ee5ab1f93",
+    "research/display-score.mjs": "e6a57989ad7dcc3905219cc7aff55019bb7e7a9d1df4cfa7d2f6dc4c11d4efcc",
+    "research/repeat-inputs.py": "63c7c0ab0ce04f0ef8d1b9802d2614474da05a897753b73a0bacf5d3ce493c1c"
+  },
+  "labels": [
+    "Sharpness",
+    "Contrast"
+  ],
+  "comparisons": 1,
+  "opportunities": 1344,
+  "scores": {
+    "old": {
+      "again": 242,
+      "changed": 1068,
+      "tie": 34,
+      "noPair": 0,
+      "questions": 0,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "observer": {
+      "again": 265,
+      "changed": 617,
+      "tie": 34,
+      "noPair": 428,
+      "questions": 2003,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "confirm": {
+      "again": 124,
+      "changed": 159,
+      "tie": 13,
+      "noPair": 1048,
+      "questions": 2688,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "retry": {
+      "again": 214,
+      "changed": 290,
+      "tie": 20,
+      "noPair": 820,
+      "questions": 4784,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "randomRetry": {
+      "again": 221.5,
+      "changed": 276.833333,
+      "tie": 21.333333,
+      "noPair": 824.333333,
+      "questions": 4741,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "local": {
+      "again": 627,
+      "changed": 608,
+      "tie": 61,
+      "noPair": 48,
+      "questions": 2688,
+      "revised": 1000,
+      "revisedAgain": 503,
+      "revisedChange": 449,
+      "revisedTie": 48
+    },
+    "localNext": {
+      "again": 648,
+      "changed": 627,
+      "tie": 69,
+      "noPair": 0,
+      "questions": 2784,
+      "revised": 1040,
+      "revisedAgain": 518,
+      "revisedChange": 466,
+      "revisedTie": 56
+    },
+    "randomLocalNext": {
+      "again": 629.833333,
+      "changed": 644.166667,
+      "tie": 70,
+      "noPair": 0,
+      "questions": 2780,
+      "revised": 1017.666667,
+      "revisedAgain": 489.5,
+      "revisedChange": 472.166667,
+      "revisedTie": 56
+    }
+  },
+  "details": [
+    {
+      "one": "Sharpness",
+      "two": "Contrast",
+      "again": {
+        "old": 242,
+        "observer": 265,
+        "confirm": 124,
+        "retry": 214,
+        "randomRetry": 221.5,
+        "local": 627,
+        "localNext": 648,
+        "randomLocalNext": 629.833333
+      }
+    }
+  ]
+}

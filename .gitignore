@@ -26,6 +26,8 @@ __pycache__/
 *.byfeelclip
 !examples/mix.byfeelclip
 BY FEEL question*.json
+BY FEEL · Four moments*.json
+BY FEEL · My comparison*.txt
 *.csv
 *.rda
 *.mat

@@ -24,7 +24,7 @@ const plain=read('dist/BY FEEL.html')
 const compiled=html=>html.match(/<script>([\s\S]*?)<\/script>/)?.[1]
 const script=compiled(plain)
 const sourceHash=hash(script,'base64')
-const approvedFiles=['BY FEEL','Your moment','One spoon','Just right','Two passes','Folding the corn','Mira’s dip','Two rhythms','One pour','One fold','Two kitchens','Toast','Corn kitchen card']
+const approvedFiles=['BY FEEL','Your moment','Four moments','One spoon','Just right','Two passes','Folding the corn','Mira’s dip','Two rhythms','One pour','One fold','Two kitchens','Toast','Corn kitchen card']
 assert.deepEqual(sorted(readdirSync('dist').filter(s=>s.endsWith('.html'))),sorted(approvedFiles.map(x=>x+'.html')))
 const policy=html=>html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)">/)?.[1]?.replaceAll('&#39;',"'")
 const checkPolicy=(html,local=false)=>{
@@ -65,12 +65,13 @@ for(const name of approvedFiles){
   }
   checkPolicy(html)
   assert.ok(!html.includes('data:video/'))
-  const example=['BY FEEL','One pour','One fold','Two kitchens','Your moment'].includes(name)
+  const example=['BY FEEL','One pour','One fold','Four moments','Two kitchens','Your moment'].includes(name)
   assert.equal(!!inert(html,'kitchenExample'),example)
   const extra=inert(html,'laterScoop')
   if(name==='Two passes')assert.deepEqual(JSON.parse(extra),[35,36,25,26].map(i=>fixture.reel.images[i]))
   else assert.equal(extra,null)
   assert.equal(html.includes('<span hidden id="startFold"></span>'),name==='One fold')
+  assert.equal(html.includes('<span hidden id="startFour"></span>'),name==='Four moments')
   if(example)continue
   const l=lessonFromFile(html)
   assert.ok(l.example)
@@ -91,7 +92,7 @@ for(const name of approvedFiles){
   if(name==='Two rhythms')assert.ok(l.twoWays&&l.moments.every(m=>m.moves?.length===3))
   if(name==='Toast')assert.ok(l.moments[0].shade)
 }
-ok('Portable app, eleven interactive entry points or lessons, script-free card, embedded licenses and resource policy')
+ok('Portable app, twelve interactive entry points or lessons, script-free card, embedded licenses and resource policy')
 
 const digestGroup=(set,prefix=true)=>{
   for(const [k,h] of Object.entries(set)){
@@ -470,6 +471,7 @@ assert.ok(firstUse.pages.every(p=>p.steps.length>0))
 for(const [name,steps] of [
   ['BY FEEL.html',['replyboth','boardstart','boardview','boardside','foldreveal','foldspecial']],
   ['One fold.html',['guidefold','guidehands']],
+  ['Four moments.html',['fourcompare','fourdemo','fourfirst','fourquiz','fourtrap','foursolo']],
   ['Two passes.html',['backbeat','passanswer','mirrored','mirrortest','mirrorback']]
 ])assert.ok(steps.every(s=>firstUse.pages.find(p=>p.file===name).steps.includes(s)))
 for(const file of approvedFiles){
@@ -479,21 +481,63 @@ for(const file of approvedFiles){
 assert.equal(inventory.sha256['Start here.txt'],digest('docs/START.txt'))
 assert.equal(inventory.sha256['BY FEEL.html'],hash(plain))
 ok('First-use examples and approved standalone checksums')
-assert.equal(Object.keys(inventory.sha256).length,21)
+assert.equal(Object.keys(inventory.sha256).length,22)
 for(const name of ['A4','Letter'])assert.equal(inventory.sha256['Paper-folds-'+name+'.pdf'],forms.files[name].sha256)
+for(const name of ['other-sign','notice','display','display-other','recent']){
+  const data=report(name)
+  for(const [path,h] of Object.entries(data.hashes)){
+    assert.match(path,/^(app|research|reports)\/[a-zA-Z0-9-]+\.(mjs|py|md|json)$/)
+    assert.equal(digest(path),h,'Recheck '+name+' after changing '+path)
+  }
+}
+const perception=report('other-sign').primary
+assert.deepEqual(perception.counts,{cases:12180,noDesign:11648,tiedReply:242,conflict:175,rule:115})
+assert.equal(perception.repeat.fourAgain,3)
+assert.deepEqual([perception.all.four.correct,perception.all.four.wrong],[39,37])
+const observed=report('notice')
+for(const [key,n,kept,one] of [['chocolate',4872,2404,2185],['bottles',288,222,208],
+  ['pictures',672,580,529],['changed',1344,242,229]]){
+  const data=observed[key].each
+  assert.deepEqual([data.cases,data.shared.again,data.maker.again],[n,kept,one])
+  assert.equal(sum(Object.values(data.shared)),n)
+}
+assert.equal(report('display-other').opportunities,209664)
+assert.equal(report('display-other').scores.retry.again,64914)
+const indexCheck=report('recent')
+for(const [key,n,middle,moved] of [['original',896,467,489],['other',800,490,465],['grip',6207,4950,4758]]){
+  const {parts,total}=indexCheck[key]
+  assert.deepEqual([total.opportunities,total.middle.nine,total.recent.nine],[n,middle,moved])
+  for(const k of ['recent','middle','ends','largest','strict','visual']){
+    for(const m of ['six','nine','twelve','exact'])assert.equal(sum(Object.values(parts).map(p=>p[k][m])),total[k][m])
+    assert.ok(total[k].exact<=total[k].six&&total[k].six<=total[k].nine&&total[k].nine<=total[k].twelve&&total[k].twelve<=n)
+  }
+}
+assert.ok(!script.includes('function recentMinimax')&&!script.includes('function signRepair'))
+assert.ok(script.includes('function lastSections')&&script.includes('function fourPairs'))
+ok('Panel replays, reconsidered alternatives, time index and evidence digests')
+const keys=report('keyboard')
+assert.equal(keys.sha256,digest('dist/Four moments.html'))
+for(const w of [320,390,1024]){
+  const k=keys.runs[w]
+  assert.ok(k.space===12&&k.clicks===12&&k.tab>=12&&k.untrusted===0&&k.notes&&k.order)
+}
+ok('Scripted native keyboard path through Four moments')
 const dom=report('dom')
 assert.equal(dom.sha256,hash(plain),'Repeat tests/dom.mjs with the current build')
 assert.ok(dom.checks.length>=15)
 const engine=report('engine')
 assert.equal(engine.sha256,hash(plain),'Repeat tests/views.mjs with the current build')
 const names=read('tests/engine.m').match(/SCREENS"\] \?: @"([^"]+)"/)[1].split(',')
-for(const s of ['ownmark','pairproof','pairredact','freshblind','freshrevise','freshexception','boardview','edgecheck','edgedone','foldreveal','foldspecial','lineshare','linewithout','foldtest','foldfour','foldchange','foldcopy'])
+for(const s of ['ownmark','pairproof','pairredact','freshblind','freshrevise','freshexception','boardview','edgecheck','edgedone','foldreveal','foldspecial','lineshare','linewithout','foldtest','foldfour','foldchange','foldcopy',
+  'fourtrap','fourchanged','fourreader','cupshidden','cupsreveal','lastchoose','camerabuffer','cameraimage',
+  'cameradiscard','cupsguide','cupsaccept','cupsadapt','cupssecond','cupsmemory','cupsswitch','cupsclear'])
   assert.ok(names.includes(s))
 for(const w of [320,390,768,1024,1440]){
   const states=engine.runs[w]
   assert.deepEqual(states.map(v=>v.screen),names)
   assert.ok(states.every(x=>x.width===w&&x.heading))
   assert.ok(engine.covers[w].colored>.05*engine.covers[w].checked)
+  assert.ok(states.find(s=>s.screen==='cameraimage').sample.equalCrop)
 }
 assert.equal(engine.screenChecks,names.length*5)
 ok(engine.screenChecks+' WebKit screen records and '+dom.checks.length+' DOM journeys on this digest')
@@ -503,6 +547,13 @@ for(const c of media.cases){
   if(existsSync(c.source))assert.equal(digest(c.source),c.sourceSHA256)
   assert.ok(c.checks.every(t=>t.pass&&!t.errors.length))
   assert.ok(c.checks[1].result.picks&&c.checks[1].result.duration)
+}
+for(const c of media.cases.slice(0,2)){
+  const start=c.checks.find(s=>s.name==='fourallow').result
+  const choice=c.checks.find(s=>s.name==='fourfrommovie').result
+  assert.ok(start.equalCrop&&choice.selected.length===4&&new Set(choice.selected).size===4)
+  assert.equal(choice.selected[choice.mark],start.selected)
+  assert.ok(c.checks.find(s=>s.name==='fourresume').pass)
 }
 assert.equal(media.cases[1].checks.at(-1).name,'fastclean')
 for(const name of ['phonebegin','phonedots','phoneproof','trytiming','tryresume','tryinside','midpoint','quarter','tryback'])assert.ok(media.cases[1].checks.some(t=>t.name===name))

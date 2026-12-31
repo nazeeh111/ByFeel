@@ -4,7 +4,9 @@ import {labels,prompts,readTake,seek,still} from './signals.mjs'
 import {glassEditor} from './glass-teach.mjs'
 import {glassRecord} from './glass-view.mjs'
 import {readerInstalled,canReadMovie,readMovie} from './software.mjs'
-import {openReel} from './film.mjs'
+import {openReel,cameraPlayer} from './film.mjs'
+import {discardStills} from './last.mjs'
+import {catchMoment,lookBack} from './last-view.mjs'
 import {editColor,showPalette} from './color.mjs'
 import {audible,offerAudio} from './ear.mjs'
 import {decisionPage,callRecord,callCss} from './decision.mjs'
@@ -20,6 +22,7 @@ import {interview} from './contrast.mjs'
 import {showChange,visualCue} from './show.mjs'
 import {trackPour,atPour} from './pour.mjs'
 import {traceDisplay,waterInstruction,waterGuide} from './water.mjs'
+import {fourView} from './four-view.mjs'
 
 const sensePrompt={
   sight:['What did you see?','The line stays open for one breath.'],
@@ -116,15 +119,24 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
   const draft={title:'',by:'',kind:'open',instruction:'',moments:[],samples:[],example:false}
   let readerAbort=null,opening, file=null,mediaURL='',abort=null,alive=true,video=null,picks=[],readout='',blocked=false
   let retainedAudio=null,trace=null,marker=null,near=null,reason='manual'
+  let cancelCamera=null,livePassage=null,clearPick=null
   const dispose=()=>{
     alive=false
     release()
   }
   function release(){
     clearTimeout(opening)
+    cancelCamera?.();cancelCamera=null
     readerAbort?.abort();readerAbort=null
     abort?.abort()
-    if(video){video.onloadedmetadata=video.onerror=video.ontimeupdate=null;video.pause();video.removeAttribute('src');video.load();video=null}
+    if(video){
+      video.onloadedmetadata=video.onerror=video.ontimeupdate=null
+      video.pause()
+      if(video.tagName==='CANVAS'){video.width=0;video.height=0}
+      video.removeAttribute('src');video.load();video=null
+    }
+    if(livePassage)discardStills(livePassage.rows)
+    clearPick=null;livePassage=null
     if(mediaURL)URL.revokeObjectURL(mediaURL)
     mediaURL='';file=null;retainedAudio=null;trace=null
   }
@@ -141,6 +153,10 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
           <div class="row"><h2>Start with a video</h2><span class="kicker">${icon('lock')} On this device</span></div>
           <p class="small">With everyone’s permission, film hands and the work surface. Include a few seconds before and after the change. The original won’t be saved. Keep only the pictures or short sounds you choose.</p>
           <label>${checking?'Video of your attempt':'Video (optional)'}<input type="file" accept="video/*,.byfeelclip" id="clip" ${checking?'required':''}></label>
+          ${checking?'':`<div id="cameraOption" class="stack tight">
+            ${btn('Catch a moment','openCamera','secondary','film')}
+            <p class="small">Use your camera on this device. Tap just after it happens. Look back up to six seconds without sound.</p>
+          </div>`}
           <div id="clipInfo" hidden><label class="check"><input type="checkbox" id="consent">I have permission to use this recording.</label>
             ${readerInstalled()?`<div id="readerOptions" hidden class="stack tight">
               <label class="check"><input type="checkbox" id="forceReader">Focus on a short excerpt with the built-in reader</label>
@@ -161,6 +177,8 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     const photoOption=()=>{
       const b=$('[data-act=photoLine]',root)
       if(b)b.hidden=!!clip.files[0]||setup.elements.kind.value!=='open'
+      const camera=$('#cameraOption',root)
+      if(camera)camera.hidden=!!clip.files[0]||setup.elements.kind.value==='water'
     }
     function clipChanged(){
       photoOption()
@@ -180,7 +198,22 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       $('#startButton').innerHTML=(added||checking?'Find moments':'Describe a moment')+' '+icon('arrow')
     }
     clip.onchange=clipChanged
-    bind({unpick:()=>{clip.value='';clipChanged()},photoLine:()=>keepLine(null,m=>{
+    function openCamera(){
+      if(clip.files.length||checking||setup.elements.kind.value==='water')return
+      cancelCamera=catchMoment((rows,index)=>{
+        cancelCamera=null
+        if(!alive||!setup.isConnected){discardStills(rows);return}
+        const info=readFields(root)
+        if(!info.title)info.title='A kitchen moment'
+        if(!info.instruction)info.instruction='Watch for the change the maker points out.'
+        guard(true)
+        Object.assign(draft,info,{kind:setup.elements.kind.value})
+        livePassage={rows,index}
+        file={name:'',size:0}
+        stage()
+      })
+    }
+    bind({openCamera,unpick:()=>{clip.value='';clipChanged()},photoLine:()=>keepLine(null,m=>{
       if(!alive)return
       const info=readFields(root)
       if(!info.title)info.title='A kitchen moment'
@@ -251,11 +284,13 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     root.className=file?'page':'page narrow'
     root.innerHTML=`<div id="stageTitle"></div><div class="${file?'grid work':''}"><div class="six stack" id="footage" ${file?'':'hidden'}>
       <video id="take" controls playsinline muted preload="auto" aria-label="Your private recording"></video>
+      <div class="actions" id="momentTools" hidden></div>
       <div class="stack tight" id="controls" hidden>
         <div id="reelControls" class="row" hidden>${btn('Play','playReel','plain','play')}${btn('Pause','pauseReel','plain')}<span class="small">Silent · 8 frames per second</span></div>
         <div class="row">${btn('− 0.2 s','backFrame','secondary')}<output id="playTime">0:00.0</output>${btn('+ 0.2 s','forwardFrame','secondary')}</div>
         <label>Move through your clip<input type="range" id="scrub" aria-label="Video position" min="0" step=".02" value="0"></label>
         <div class="actions">${btn('Replay last 3 s','replay','plain','play')}${btn('Scan around here','zoom','plain')}</div>
+        ${btn('Look back 6 seconds','lookBack','secondary','film')}
       </div><div id="loading" class="stack tight"><p id="loadingLabel" role="status">Opening your recording…</p>
         <progress max="100" id="progress" aria-label="Scan progress"></progress>${btn('Choose by hand','stopScan','secondary')}</div>
       <p class="small" id="readout"></p><div id="pitchPanel" class="stack tight sheet" hidden></div>
@@ -266,7 +301,7 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     $('#stageTitle').innerHTML=subtitle('Find the change','Which moment deserves a closer look?')
     top()
     if(!file){if(readyLesson)review();else describe();return}
-    const fromReel=!!excerpt||!!training||file.name?.toLowerCase().endsWith('.byfeelclip')
+    const fromReel=!!livePassage||!!excerpt||!!training||file.name?.toLowerCase().endsWith('.byfeelclip')
     video=$('#take')
     const initial=video
     $('#loading [data-act=stopScan]').disabled=true
@@ -289,11 +324,12 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     if(fromReel){
       try{
         if(!excerpt&&!training&&file.size>10000000)throw Error('Frame file too large.')
-        const strip=await openReel(excerpt??(training?training.reel:JSON.parse(await file.text())))
+        const strip=livePassage?cameraPlayer(livePassage.rows):await openReel(excerpt??(training?training.reel:JSON.parse(await file.text())))
         if(!alive||video!==initial)return
         initial.replaceWith(strip)
         video=strip;video.id='take'
         $('#reelControls').hidden=false
+        if(livePassage)$('#reelControls .small').textContent='Camera off · Silent · Timing is approximate'
         if(strip.localSound)$('#reelControls .small').textContent='Muted · sound available at each moment'
         if(excerpt){
           $('#reelControls .small').textContent+=` · ${stamp(strip.duration)} excerpt from ${stamp(offset)}`
@@ -318,6 +354,17 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     bind({
       backFrame:()=>move(-.2),forwardFrame:()=>move(.2),
       playReel:()=>{replayEnd=null;video.play()},pauseReel:()=>video.pause(),
+      lookBack:()=>{
+        replayEnd=null
+        lookBack(video,t=>{
+          if(!alive||!video)return
+          video.currentTime=t;time()
+          if(!$('#describe',root)&&$('[data-act=mark]',root)){
+            clearPick?.()
+            focusPicture()
+          }else tell('At your picture.')
+        })
+      },
       replay:()=>{
         replayEnd=marker??video.currentTime
         if(replayEnd<.2)replayEnd=Math.min(video.duration,3)
@@ -333,7 +380,13 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       if(!video || !Number.isFinite(video.duration)||video.duration<=0||video.duration>=86400)return fail()
       slider.max=Math.max(0,video.duration-.02)
       $('#loading [data-act=stopScan]').disabled=false
-      scan(0,video.duration)
+      if(livePassage){
+        const {rows,index}=livePassage
+        video.currentTime=(rows[index].at-rows[0].at)/1000
+        picks=[];time()
+        ready('At your chosen picture. Only the last few seconds remain in memory.')
+        focusPicture()
+      }else scan(0,video.duration)
     }
     if(fromReel)video.onloadedmetadata()
     else{
@@ -348,6 +401,7 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     abort?.abort()
     const ctrl=abort=new AbortController()
     picks=[];video.pause()
+    releaseTools()
     $('#controls').hidden=true;$('#loading').hidden=false
     $('#progress').value=0;$('#questions').replaceChildren()
     $('#loadingLabel').textContent='Checking for changes on this device…'
@@ -382,7 +436,36 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       scanner.removeAttribute('src');scanner.load()
     }
   }
+  function releaseTools(){
+    const tools=$('#momentTools',root)
+    if(tools){tools.hidden=true;tools.replaceChildren()}
+    const look=$('[data-act=lookBack]',root)
+    if(look)look.hidden=true
+  }
+  function focusPicture(){
+    const tools=$('#momentTools',root)
+    if(!tools)return
+    $('#stageTitle').innerHTML=subtitle('Here’s your moment','Keep it now, or adjust the time below.')
+    if(!tools.hidden){top();return}
+    for(const key of ['mark',checking?'askClip':'fourClip']){
+      const b=$('[data-act="'+key+'"]',root)
+      if(!b)continue
+      if(b.nextElementSibling?.tagName==='P')b.nextElementSibling.hidden=true
+      tools.append(b)
+    }
+    tools.hidden=false
+    if(!picks.length){
+      $('#questions h2',root).textContent='More ways to look'
+      $('#questions h2',root).nextElementSibling.hidden=true
+      $('.picks',root).hidden=true
+      const rule=$('#questions hr',root)
+      if(rule)rule.hidden=true
+    }
+    top()
+  }
   function ready(msg){
+    releaseTools()
+    $('[data-act=lookBack]',root).hidden=false
     readout=msg
     $('#loading').hidden=true
     $('#controls').hidden=false
@@ -402,13 +485,19 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
       <p class="small">Show a difference or put it into words. You can keep up to eight decisions.</p>
       ${video.duration>=.5?`<hr>${btn(checking?'Check my timing':'Ask with pictures','askClip',checking?'primary':'secondary','film')}
       <p class="small">Choose one move and crop a short sequence. Preserve a maker’s judgment or let someone check your attempt without seeing your choice.</p>`:''}
-      ${!checking&&video.duration>=.5?`${btn('Find another pass','passes','secondary','film')}
+      ${!checking&&video.duration>=.5?`${btn('Compare four pictures','fourClip','secondary','film')}
+      <p class="small">Keep this moment and three others. Let someone find a difference in their own words.</p>
+      ${btn('Find another pass','passes','secondary','film')}
       <p class="small">Does a tool cross the same spot twice? Mark one pass and look for the other.</p>`:''}
       ${!checking&&draft.kind==='open'?`${btn('Mark a line','filmLine','secondary','edit')}
       <p class="small">Keep a crease or filling line. Show how it moves when the sheet changes size.</p>`:''}
       ${training?creditBlock():''}
     </div>`
     let selected=null
+    clearPick=()=>{
+      selected=null
+      $$('[data-pick]',q).forEach(k=>k.setAttribute('aria-pressed','false'))
+    }
     $$('[data-dismiss]',q).forEach(b=>b.onclick=()=>{picks.splice(+b.dataset.dismiss,1);ready(msg)})
     $$('[data-pick]',q).forEach(b=>b.onclick=()=>{
       selected=picks[+b.dataset.pick]
@@ -423,7 +512,7 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
         draft.moments.push(result.moments[0]);guard(true);review();top()
       })
     }
-    bind({passes:()=>addMark(teachPass),filmLine:()=>addMark(keepLine),askClip:()=>{
+    const chooseStrip=compareFour=>{
       video.pause()
       const at=video.currentTime
       chooseReplay(video,at,(replay,probe)=>{
@@ -435,6 +524,10 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
         const resume=()=>{
           root.replaceChildren(previous);root.className=layout
           video.currentTime=at;top()
+        }
+        if(compareFour){
+          fourView(root,{fromReplay:replay,credited:!!training,exit:resume,working:()=>guard(true)})
+          return
         }
         decisionPage(root,replay,{
           probe,checking,example:!!training,move:training?'Begin the next scoop.':'',
@@ -449,7 +542,9 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
           }
         })
       },true)
-    },mark:()=>{
+    }
+    bind({passes:()=>addMark(teachPass),filmLine:()=>addMark(keepLine),askClip:()=>chooseStrip(false),
+      fourClip:()=>chooseStrip(true),mark:()=>{
       video.pause()
       marker=video.currentTime
       reason=selected && Math.abs(marker-selected.time)<.12 ? selected.reason : 'manual'
@@ -459,6 +554,7 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     if(picks.length)$('[data-pick]',q).click()
   }
   function describe(pair=null){
+    releaseTools()
     const q=$('#questions')
     if(video){
       $('[data-act=zoom]').hidden=true
@@ -563,6 +659,7 @@ export function beginCapture(root,finish,guard,training=null,checking=false){
     top()
   }
   function review(){
+    releaseTools()
     const copy='The recording will be released when you finish. Only the material shown below goes into your lesson.'
     $('#stageTitle').innerHTML=subtitle('Review your lesson',file?copy:'You can revise the words before you save or share.')
     const q=$('#questions')

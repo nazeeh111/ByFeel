@@ -1,4 +1,4 @@
-"""Read only the pinned SensoMineR cream_id data frame, no R runtime or pickle."""
+"""A narrow reader for pinned SensoMineR data frames, no R runtime or pickle."""
 from hashlib import sha256
 from pathlib import Path
 import gzip, json, math, struct
@@ -8,7 +8,15 @@ def load(path):
     packed = Path(path).read_bytes()
     if sha256(packed).hexdigest() != DIGEST:
         raise ValueError('Use the pinned cream_id.rda')
-    data = gzip.decompress(packed)
+    df = first_frame(gzip.decompress(packed),'cream_id',sole=True)
+    assert len(df)==29 and all(len(v)==774 for v in df.values())
+    rows = [dict(zip(df, row)) for row in zip(*df.values())]
+    assert len({(r['juge'],r['produit']) for r in rows})==774
+    return rows
+
+def first_frame(data,name,sole=False):
+    # RDX2 named pairlist. Stop before any later objects, including the
+    # separate liking study in the chocolate archive.
     assert data[:7] == b'RDX2\nX\n'
     at, refs = 19, []
     def read(n):
@@ -49,11 +57,12 @@ def load(path):
             elif 'names' in attrs:
                 value = dict(zip(attrs['names'],value,strict=True))
         return value
-    df = item()['cream_id']
-    assert at == len(data) and len(df)==29 and all(len(v)==774 for v in df.values())
-    rows = [dict(zip(df, row)) for row in zip(*df.values())]
-    assert len({(r['juge'],r['produit']) for r in rows})==774
-    return rows
+    header = integer()
+    if header & 255 != 2 or not header & 1024 or item()!=name:
+        raise ValueError('Unexpected data frame')
+    df = item()
+    if sole:assert item() is None and at==len(data)
+    return df
 
 if __name__=='__main__':
     rows = load('work/cream_id.rda')

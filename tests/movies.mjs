@@ -54,9 +54,10 @@ function exercise(sample,path,force,journey){
   writeFileSync('work/accepted-'+sample+'.json',JSON.stringify(result,null,2)+'\n')
   console.log(sample,input.duration,'seconds,',input.picks,'suggestions,',input.scan)
 }
-exercise('mp4',sampleCorn,false,['decision','pictures','kept'])
+const fourCheck=['clipfour','faststrip','fourallow','fourfrommovie','fourresume']
+exercise('mp4',sampleCorn,false,[...fourCheck,'decision','pictures','kept'])
 exercise('phone',probe,true,[
-  'phonebegin','phonedots','phoneproof',
+  ...fourCheck,'phonebegin','phonedots','phoneproof',
   'fastcrop','faststrip','trytiming','tryresume',
   'fastcrop','faststrip','tryinside','midpoint','quarter','tryback',
   'fastcrop','faststrip','fastask','oneturn','fastkeep','fastlesson','fasttest','fastclean'])

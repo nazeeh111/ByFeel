@@ -62,7 +62,494 @@
       act('commitFold',root)
     }
   }
+  const compareCrop=()=>{
+    const canvas=$('#cropView')
+    const bytes=()=>canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data
+    const pixels=bytes(),draw=CanvasRenderingContext2D.prototype.drawImage
+    ok(pixels.some((v,i)=>i%4!==3&&v>20),'no decoded input in crop')
+    const hits=[]
+    CanvasRenderingContext2D.prototype.drawImage=function(...args){
+      const out=draw.apply(this,args)
+      if(this.canvas===canvas){
+        const now=bytes()
+        hits.push(pixels.length===now.length&&now.every((v,i)=>v===pixels[i]))
+      }
+      return out
+    }
+    window.confirmCrop=()=>{
+      CanvasRenderingContext2D.prototype.drawImage=draw
+      const pos=+$('#stripReview .filmScrub input').value
+      const key=$('#stripReview .keyframe')
+      const saved=all('.stripGrid img')[pos]
+      ok(hits.length===12&&hits[pos]&&saved.src===key.src,'the new grid lost the chosen image '+pos+' '+hits.join())
+      return pos
+    }
+  }
   window.cases={
+    cupsguide(){
+      window.guideStart=localStorage.getItem('byfeel.notebook.1')
+      window.makeCups=(order)=>{
+        nav('compare');act('fourStart');act('fourCups')
+        const water=all('tbody tr').map(tr=>Number.parseInt(all('td',tr).at(-1).textContent))
+        act('cupsHide')
+        btn('[name=fourPick][value="'+order[0]+'"]');btn('#fourOK');submit('#fourDetails')
+        order.forEach(i=>btn('[data-sort="'+i+'"]'));act('fourOrdered')
+        check('Use this in another kitchen')
+        return water[order[0]]
+      }
+      window.measureCup=(size,judgment)=>{
+        act('fourMeasure');ok(!$('#gauge [name=y]:checked'),'pre-accepted')
+        fill('#gauge [name=a]',size);fill('#gauge [name=b]',size)
+        btn('#gauge [name=y][value="'+judgment+'"]');submit('#gauge')
+      }
+      window.keepCup=(by,words)=>{
+        ok(!$('#cupApprove').checked,'permission primed')
+        ok(!$('#cupLesson [name=sense]').value,'pre-filled sense')
+        fill('#cupLesson [name=by]',by)
+        fill('#cupLesson [name=sense]','sight')
+        fill('#cupLesson [name=words]',words)
+        btn('#cupApprove');submit('#cupLesson')
+        check('until the sauce feels right');check(words)
+        ok($('[data-act=adapt]'),'adaptation unavailable')
+      }
+      window.doseOne=makeCups([1,2,3,0])
+      measureCup(34,-1)
+      check('No target was created.')
+      ok(!$('#cupLesson')&&localStorage.getItem('byfeel.notebook.1')===guideStart,'rejection saved')
+    },
+    cupsaccept(){
+      measureCup(34,0);check('Keep the maker’s texture');check('34 and 34 mm')
+    },
+    cupslesson(){
+      keepCup('Aster','The crease stays raised.')
+      check('accepted '+doseOne+' g')
+      ok(localStorage.getItem('byfeel.notebook.1')===guideStart,'lesson saved before review')
+      act('save');act('share')
+      const text=$('#jsonView').textContent
+      ok(text.includes('The crease stays raised.')&&!text.includes('Aster')&&!text.includes('ranks')&&!text.includes('four-1'),'personal data in lesson')
+      btn('#close')
+    },
+    cupsadapt(){
+      act('adapt');check('Try your yogurt')
+      for(const size of [25,34]){
+        act('measure')
+        fill('#gauge [name=a]',size);fill('#gauge [name=b]',size);submit('#gauge')
+      }
+      check('The sign to compare');check('The crease stays raised.')
+      check('2 g')
+    },
+    cupssecond(){
+      act('exit')
+      const dose=makeCups([2,1,3,0])
+      measureCup(56,0);keepCup('Birch','The crease vanishes.');check('accepted '+dose+' g')
+      act('save')
+      const [b,a]=JSON.parse(localStorage.getItem('byfeel.notebook.1')).lessons
+      ok(a.by==='Aster'&&b.by==='Birch'&&a.instruction===b.instruction&&a.samples[0].a===34&&b.samples[0].a===56,'same-text pairing')
+      nav('practice');act('round')
+      check('Same written instruction')
+      ok($('#cookA').selectedOptions[0].innerText.includes('Birch')&&$('#cookB').selectedOptions[0].innerText.includes('Aster'),'preferred examples to own lessons')
+      btn('#otherPlace');act('coldRound')
+    },
+    cupsmemory(){
+      for(let i=0;i<2;i++){
+        ok(!story().match(/34 mm|56 mm|raised|vanishes|just right|measurements you|until the sauce/i),'assistance during memory')
+        const size=story().includes('Aster')?34:56
+        check(size===34?'Make it for Aster':'Make it for Birch')
+        act('finishedWay');act('measureWay')
+        fill('#gauge [name=a]',size);fill('#gauge [name=b]',size);submit('#gauge')
+      }
+      check('Did you use an example')
+      ok(!story().includes('matched'),'showed early results')
+    },
+    cupsswitch(){
+      act('ownRound');check('Both spreads matched')
+      check('Changed setting reported')
+      check('Aster');check('Birch')
+    },
+    cupsclear(){
+      act('dropRound');nav('home')
+      for(const name of ['Birch','Aster']){
+        const entry=all('.entry').find(b=>b.innerText.includes(name))
+        ok(entry,'missing test lesson '+name)
+        entry.click();act('delete');act('ok',$('#dialog'))
+      }
+      check('Your notebook is empty')
+      const record=JSON.parse(localStorage.getItem('byfeel.notebook.1'))
+      ok(!record.lessons.length&&!(record.rounds?.length),'leftover practice records')
+    },
+    lastvideo(){
+      nav('home')
+      window.previousBook=localStorage.getItem('byfeel.notebook.1')
+      act('tryClip');check('Find the change')
+    },
+    lastshort(){
+      fill('#scrub',0.12);act('lookBack')
+      inDialog('Play a little farther')
+    },
+    lastcancel(){
+      act('lastCancel',$('#dialog'))
+      ok(!$('#dialog').open,'early close')
+    },
+    lastindex(){
+      fill('#scrub',4.5);act('lookBack')
+    },
+    lastchoose(){
+      inDialog('37 samples')
+      ok(all('dialog [data-last]').length===6,'need six choices')
+      ok(all('dialog canvas').every(c=>c.width>0&&c.width<=320),'missing thumbnails')
+      all('dialog [data-last]')[3].click()
+      inDialog('Pick the exact picture')
+    },
+    lastdetail(){
+      act('lastAll',$('#dialog'))
+      all('dialog [data-last]')[2].click()
+      const cards=all('dialog [data-last]')
+      ok(cards.length<=8&&cards.length>=5,'interval size')
+      const choice=cards.at(-2)
+      window.foundAt=+choice.dataset.last/8
+      choice.click()
+    },
+    lastat(){
+      ok(!$('#dialog').open&&Math.abs($('#take').currentTime-foundAt)<.001,'selected frame changed')
+      ok(!$('[data-pick][aria-pressed=true]'),'old suggestion selected')
+      act('mark');check('What tipped you off?')
+    },
+    cameraconsent(){
+      nav('home')
+      if($('#dialog').open)act('ok',$('#dialog'))
+      nav('capture')
+      window.cameraTest={requests:[],frames:[],stops:0,now:0,pics:[],realDraw:CanvasRenderingContext2D.prototype.drawImage,
+        realInterval:window.setInterval,realClear:window.clearInterval,
+        clock:Object.getOwnPropertyDescriptor(performance,'now'),hidden:Object.getOwnPropertyDescriptor(document,'hidden'),
+        devices:Object.getOwnPropertyDescriptor(navigator,'mediaDevices')}
+      const t=window.cameraTest
+      const inputs=JSON.parse($('#kitchenExample').textContent).reel.images
+      t.pics=inputs.map(src=>{const image=new Image();image.src=src;return image})
+      // Never use hardware. The browser receives only previously licensed
+      // public frames. An unavailable fixture fails closed before the click.
+      t.mock={getUserMedia:async options=>{
+        t.requests.push(options)
+        const v=t.preview=$('#lastPreview')
+        const img=t.pics[0]
+        for(const [k,value] of Object.entries({srcObject:null,play:async()=>{},pause:()=>{},readyState:4,videoWidth:img.naturalWidth,videoHeight:img.naturalHeight}))
+          Object.defineProperty(v,k,{value,writable:true,configurable:true})
+        const track=Object.assign(new EventTarget(),{stop(){t.stops++},kind:'video',readyState:'live'})
+        return {getTracks:()=>[track]}
+      }}
+      Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:t.mock})
+      Object.defineProperty(document,'hidden',{configurable:true,value:false})
+      ok(navigator.mediaDevices===t.mock,'no isolated media fixture')
+      act('openCamera');inDialog('Catch it after it happens')
+      ok($('[data-act=lastStart]').disabled&&!$('#cameraConsent').checked&&!t.requests.length,'request before consent')
+    },
+    camerarun(){
+      const t=cameraTest
+      ok(t.pics.every(i=>i.complete&&i.naturalWidth)&&navigator.mediaDevices===t.mock,'no isolated input')
+      Object.defineProperty(performance,'now',{configurable:true,value:()=>t.now})
+      window.setInterval=(f,n,...args)=>{
+        if(n===125&&$('#lastPreview')){t.run=f;return -171}
+        return t.realInterval.call(window,f,n,...args)
+      }
+      window.clearInterval=id=>{if(id===-171)t.run=null;else t.realClear.call(window,id)}
+      CanvasRenderingContext2D.prototype.drawImage=function(source,...args){
+        if(source===t.preview){
+          t.frames.push(this.canvas)
+          return t.realDraw.call(this,t.pics[(t.frames.length-1)%t.pics.length],...args)
+        }
+        return t.realDraw.call(this,source,...args)
+      }
+      btn('#cameraConsent')
+      ok(!t.requests.length,'checkbox alone requested camera')
+      ok(navigator.mediaDevices===t.mock,'camera fixture replaced')
+      act('lastStart',$('#dialog'))
+      ok(t.requests.length===1&&t.requests[0].audio===false,'unexpected media request')
+    },
+    camerabuffer(){
+      const t=cameraTest
+      ok(t.run&&$('[data-act=lastStop]').disabled,'missing camera tick or stopped too early')
+      for(let i=0;i<64;i++){t.now+=125;t.run()}
+      ok(t.frames.length===65&&t.frames.slice(0,-48).every(x=>!x.width&&!x.height),'failed to evict')
+      ok(t.frames.slice(-48).every(x=>x.width>0),'removed current frames')
+      act('lastStop',$('#dialog'))
+      ok(t.stops===1&&!t.run&&!t.preview.srcObject&&!$('#lastPreview'),'camera still active')
+      inDialog('48 samples')
+      ok(all('[data-last]').length===6,'camera index size')
+    },
+    camerapick(){
+      all('dialog [data-last]')[4].click()
+      ok(all('[data-last]').length===8,'eight available')
+      const t=cameraTest
+      t.restore=(obj,key,desc)=>{if(desc)Object.defineProperty(obj,key,desc);else delete obj[key]}
+      CanvasRenderingContext2D.prototype.drawImage=t.realDraw
+      window.setInterval=t.realInterval
+      window.clearInterval=t.realClear
+      t.restore(performance,'now',t.clock)
+      t.restore(document,'hidden',t.hidden)
+    },
+    camerause(){
+      btn('dialog [data-last="35"]')
+      check('At your chosen picture')
+      const v=$('#take')
+      ok(v.tagName==='CANVAS'&&Math.abs(v.currentTime-35/8)<.001&&v.localSound===null,'wrong silent moment')
+      ok(cameraTest.stops===1&&cameraTest.requests.length===1,'camera reactivated')
+    },
+    cameraopen(){
+      check('Here’s your moment')
+      ok($('#momentTools [data-act=fourClip]'),'primary action missing')
+      act('fourClip')
+    },
+    cameracrop(){
+      compareCrop()
+      act('make',$('#dialog'))
+    },
+    cameraimage(){
+      const pos=confirmCrop()
+      ok(!$('#permit').checked,'pictures authorized by default')
+      window.anchorPicture=all('.stripGrid img')[pos].src
+      btn('#permit');act('use',$('#dialog'))
+      check('Pick three to compare')
+      ok($('[data-frame][disabled] img').src===anchorPicture,'card forgot anchor')
+      return {equalCrop:true,selected:pos}
+    },
+    cameradiscard(){
+      act('leaveFour')
+      ok(Math.abs($('#take').currentTime-35/8)<.001,'return changed the chosen instant')
+      delete window.anchorPicture
+      const t=cameraTest
+      const view=$('#take')
+      act('setAside')
+      ok(t.frames.every(c=>!c.width&&!c.height)&&view.width===0,'pixels left after discarding')
+      ok(t.stops===1&&!t.run,'camera restarted or not disposed')
+      t.restore(navigator,'mediaDevices',t.devices)
+      delete window.cameraTest
+      nav('home')
+      if($('#dialog').open)act('ok',$('#dialog'))
+      ok(localStorage.getItem('byfeel.notebook.1')===previousBook,'saved without permission')
+    },
+    fourcompare(){
+      window.beforeFour=localStorage.getItem('byfeel.notebook.1')
+      if(!$('#startFour')){
+        nav('compare')
+        if($('#dialog')?.open&&$('[data-act=ok]'))act('ok',$('#dialog'))
+        act('fourStart')
+      }
+      check('What can you notice?')
+      window.pickFour=(...ids)=>ids.forEach(i=>btn('[data-sort="'+i+'"]'))
+      window.exitFour=()=>{act('leaveFour');if($('#dialog').open)act('ok',$('#dialog'))}
+      window.filterDownloads=()=>{
+        window.fourFiles=[]
+        window.savedCreator=URL.createObjectURL
+        window.savedClick=HTMLAnchorElement.prototype.click
+        URL.createObjectURL=function(blob){
+          blob.text().then(t=>fourFiles.push(t))
+          return savedCreator.call(URL,blob)
+        }
+        HTMLAnchorElement.prototype.click=function(){window.lastFour=this.download}
+      }
+      window.restoreDownloads=()=>{URL.createObjectURL=savedCreator;HTMLAnchorElement.prototype.click=savedClick}
+    },
+    fourdemo(){
+      act('fourDemo')
+      check('Where is the spoon showing?')
+      ok(all('[data-sort]').length===4&&!story().includes('Maker’s pick'),'foil or marked answer leaked')
+      ok($('[data-act=fourOrdered]').disabled,'incomplete answer')
+    },
+    fourorder(){
+      pickFour(3,2);act('fourTie');pickFour(1);check('D › C = B')
+      act('fourUndo');pickFour(1,0);check('D › C › B › A')
+      ok(!$('[data-act=fourOrdered]').disabled,'blocked')
+    },
+    fourfirst(){
+      act('fourOrdered');check('Look at these two');check('The maker picked C')
+      ok(all('.pairOnly img').length===2&&$('.pairOnly').innerText.includes('Kernels fill the view'),'shared contrast wrong')
+    },
+    fourquiz(){
+      act('fourQuiz');check('Which did the maker put higher?')
+      ok($('[data-side="1"]')&&$('[data-side="2"]')&&!story().includes('More in'),'second answer leaked')
+    },
+    fourtrap(){
+      btn('[data-side="2"]');check('Look at the other one');check('The maker ranked B higher')
+      check('Using your sign alone would fail')
+    },
+    fouragain(){
+      act('fourAgain');ok(!$('[data-act=fourBoth]')&&!$('[name=fourSetting][value=new]'),'fictional maker in a real check')
+      act('fourAlone');check('Which has more?')
+    },
+    foursolo(){
+      btn('[data-side="0"]');check('Your choice changed');check('Absent')
+      ok(!story().includes('Both choices repeated'),'absent maker confirmed')
+    },
+    fournotes(){
+      filterDownloads()
+      act('fourNote');check('More “Weight on the spoon” in C')
+      check('Maker absent')
+      act('fourSaveNote');check('Check permission before saving.')
+      ok(!fourFiles.length&&!$('#fourNoteOK').checked,'saved without permission')
+      btn('#fourNoteOK');act('fourSaveNote')
+    },
+    fourhands(){
+      ok(lastFour.endsWith('.txt')&&fourFiles.length===1&&fourFiles[0].includes('Learner · A')&&!fourFiles[0].includes('data:image'),'wrong note '+[lastFour,fourFiles.length,fourFiles[0]?.length,fourFiles[0]?.includes('Learner · A')])
+      restoreDownloads()
+      exitFour()
+      nav('compare');act('fourStart');act('fourHands')
+      check('What should they remember?')
+      fill('[name=fourTask]','Compare the fold <two> & lift.')
+      fill('[name=fourSign]','Drag on my spoon')
+      ok(!$('#fourOK').checked,'card permission primed')
+      btn('[name=fourPick][value="0"]');btn('#fourOK');submit('#fourDetails')
+      check('Order the four');ok(!$('.fourFace img'),'photo in hands mode')
+    },
+    fourmaker(){
+      pickFour(0,1,2,3);act('fourOrdered')
+      check('Ready for someone else');check('A › B › C › D')
+      ok(!$('#fourDownloadOK').checked,'card already approved')
+    },
+    fourhand(){
+      act('fourPass')
+      check('Your turn')
+      ok(!story().includes('Drag on my spoon')&&!story().includes('Your pick')&&!$('[data-sort]'),'maker information visible')
+      check('Compare the fold <two> & lift.')
+      fill('[name=mySign]','Higher ridge');act('fourObserver')
+      pickFour(3);act('fourTie');pickFour(2);act('fourTie');pickFour(1);act('fourTie');pickFour(0)
+    },
+    fourtied(){
+      act('fourOrdered');check('No clear pair yet');ok(!$('[data-act=fourQuiz]'),'tie led to a quiz')
+      act('fourNewSign');act('fourObserver')
+      pickFour(3,2,1,0);act('fourOrdered')
+      check('Your signs point to different examples')
+      ok($('.fourWords').innerText.includes('More in A')&&$('.fourWords').innerText.includes('More in D'),'opposite signs confused')
+    },
+    fourchoose(){
+      act('fourAgain');btn('[name=fourSetting][value=new]');act('fourBoth')
+      check('Recreate these two');check('Sample D');check('Sample A')
+      ok(!story().includes('More in'),'shown old result')
+    },
+    fourprivate(){
+      act('fourReady');check('Higher ridge')
+      btn('[data-side="3"]')
+      check('Pass to the maker')
+      ok(!story().includes('Sample')&&!story().includes('Higher ridge'),'handoff leaks first response')
+    },
+    fourdecision(){
+      act('fourIsMaker');check('Drag on my spoon')
+      ok(!story().includes('Your answer')&&!story().includes('More in'),'maker saw response')
+      btn('[data-side="3"]')
+      check('Pass back to compare')
+    },
+    fourchanged(){
+      act('fourReveal');check('Something changed')
+      ok(all('table tbody td').map(x=>x.innerText).join('|').endsWith('A|D|You · Higher ridge|D|D'),'previous answers overwritten')
+    },
+    fourbackup(){
+      act('fourAnother');check('Sample C')
+      act('fourReady');btn('[data-side="2"]')
+      act('fourIsMaker');btn('[data-side="0"]');act('fourReveal')
+      check('Both choices repeated')
+      ok(!$('[data-act=fourAnother]'),'too many contrasts')
+      act('fourNote');check('Pair A and D');check('Pair A and C')
+      check('Maker · D / Learner · D');check('Maker · A / Learner · C')
+    },
+    fourrecord(){
+      exitFour();nav('home');act('realLesson');act('fourFilm0')
+      check('Pick three to compare');ok(all('[data-frame]').length===12,'replay lost')
+    },
+    fourpictures(){
+      check('three suggested views')
+      ok(all('[data-frame][aria-pressed=true]').length===4&&$('[data-frame="9"]').disabled,'mark missing')
+      act('fourClear');ok($('[data-act=fourUse]').disabled,'incomplete set')
+      for(const k of [1,4,10])btn('[data-frame="'+k+'"]')
+      act('fourUse')
+      ok($('[name=fourPick][value="2"]').checked,'changed original pick')
+      ok(!$('#fourOK').checked,'photo permission primed')
+      fill('[name=fourTask]','Choose a scoop.');fill('[name=fourSign]','Spoon load')
+      btn('#fourOK');submit('#fourDetails')
+      pickFour(1,2,3,0);act('fourOrdered')
+    },
+    fourexport(){
+      filterDownloads()
+      $('#fourDownloadOK').closest('details').open=true
+      act('fourDownload');check('Check permission before saving')
+      ok(!fourFiles.length,'card downloaded early')
+      btn('#fourDownloadOK');act('fourDownload')
+    },
+    fourimport(){
+      restoreDownloads()
+      const c=JSON.parse(fourFiles[0])
+      ok(fourFiles.length===1&&lastFour.endsWith('.json')&&c.format==='by-feel/four-1','card file')
+      ok(c.target===2&&c.pictures.length===4&&c.ranks.join()==='0,3,2,1','card content')
+      ok(Object.keys(c).sort().join()==='credit,format,labels,pictures,ranks,sign,target,task','extra fields')
+      exitFour()
+      nav('open')
+      if($('#dialog').open)act('ok',$('#dialog'))
+      const picker=$('#import'),list=new DataTransfer()
+      list.items.add(new File([fourFiles[0]],'four.json',{type:'application/json'}))
+      picker.files=list.files;picker.dispatchEvent(new Event('change',{bubbles:true}))
+    },
+    fourreader(){
+      check('What can you compare?');check('Choose a scoop.')
+      ok(!story().includes('Spoon load')&&all('.fourGrid img').length===4,'answer leak or photo loss')
+      fill('[name=mySign]','Seeing metal');act('fourObserver');pickFour(3,2,1,0);act('fourOrdered')
+      check('Spoon load');check('Seeing metal')
+      ok(localStorage.getItem('byfeel.notebook.1')===beforeFour,'comparison wrote to notebook')
+    },
+    cupsstart(){
+      nav('compare')
+      act('fourStart');act('fourCups')
+      check('Set out four cups')
+      window.doses=()=>all('tbody tr').map(tr=>Number.parseInt(all('td',tr).at(-1).textContent))
+      window.oldCups=doses()
+      ok(oldCups.slice().sort().join()==='0,2,4,6','portions')
+      ok(all('tbody tr th').map(x=>x.textContent).join()==='A,B,C,D','labels')
+    },
+    cupsmaker(){
+      act('cupsHide')
+      ok(!story().includes('25 g')&&!$('[name=fourPick]:checked'),'amounts or target visible')
+      btn('[name=fourPick][value="0"]');fill('[name=fourSign]','');btn('#fourOK')
+      submit('#fourDetails')
+      check('Closeness to my usual result')
+      pickFour(1,0,2,3);act('fourOrdered');check('Put the example you picked first')
+      for(let i=0;i<4;i++)act('fourUndo')
+      pickFour(0,1,2,3);act('fourOrdered')
+      check('Ready for someone else')
+    },
+    cupsorder(){
+      act('fourPass')
+      ok(!story().includes('25 g')&&!story().includes('Closeness to my usual result'),'maker exposed')
+      act('fourObserver');check('Closeness to what I’d try')
+      pickFour(0,1,2,3);act('fourOrdered');check('The maker picked A')
+      check('What went into cup A?')
+      act('fourAgain');btn('[name=fourSetting][value=new]');act('fourBoth')
+    },
+    cupspair(){
+      check('Make just two cups')
+      window.newCups=doses()
+      ok(newCups.length===2&&newCups.slice().sort().join()===[oldCups[0],oldCups[3]].sort().join(),'wrong pair')
+      ok(all('tbody tr th').map(x=>x.textContent).join()==='1,2','old letters on test cups')
+      ok(!story().includes('Cup A')&&!story().includes('Cup D'),'labels exposed before reveal')
+    },
+    cupshidden(){
+      act('fourReady');check('Cup 1');check('Cup 2')
+      ok(!story().includes('25 g')&&!story().includes('Cup A')&&!$('[data-side]'),'answers in first choice')
+      window.correctNumber=newCups.indexOf(oldCups[0])+1
+      btn('[data-cup="'+correctNumber+'"]')
+      act('fourIsMaker');check('Closeness to my usual result')
+      ok(!story().includes('25 g')&&!story().includes('Cup D')&&!story().includes('chosen'),'answers in second choice')
+    },
+    cupsreveal(){
+      btn('[data-cup="'+correctNumber+'"]');act('fourReveal')
+      check('Both choices repeated')
+      check('Cup '+correctNumber+' matched A')
+      ok(all('table')[0].innerText.includes('A'),'mapping missed')
+      ok(localStorage.getItem('byfeel.notebook.1')===beforeFour,'copied cups to notebook')
+      act('fourNote');check('New cups 1 and 2 correspond to '+newCups.map(x=>'ABCD'[oldCups.indexOf(x)]).join(' and '))
+    },
+    fourend(){
+      exitFour();nav('home');ok(localStorage.getItem('byfeel.notebook.1')===beforeFour,'saved a comparison')
+    },
+    fourdone(){
+      exitFour();nav('home')
+      ok(localStorage.getItem('byfeel.notebook.1')===beforeFour,'leftover answers')
+    },
     foldtest(){
       nav('practice');act('foldTest')
       inDialog('Can you keep both ways distinct?')
@@ -1010,6 +1497,49 @@
       btn('.entry');ok(all('.frames img').length===4&&!$('[data-act=save]'),'reopen recorded lesson')
       act('share');ok(!$('#withImages').checked&&!$('#withReplay').checked,'consent must remain separate')
     },
+    clipfour(){
+      window.fourBeforeMovie=localStorage.getItem('byfeel.notebook.1')
+      window.matchThisCrop=true
+      fill('#scrub',2.55);act('fourClip')
+      check('Find the change')
+    },
+    fourallow(){
+      const at=confirmCrop()
+      ok(!$('#permit').checked,'preauthorized frames')
+      act('use',$('dialog'));inDialog('Confirm permission')
+      window.fourBeforeStrip=all('.stripGrid img').map(x=>x.src)
+      ok(fourBeforeStrip.length===12,'missing original pictures')
+      btn('#permit');act('use',$('dialog'))
+      check('Pick three to compare')
+      ok(!$('#take')&&!$('#stageTitle'),'original film remained visible')
+      return {equalCrop:true,selected:at}
+    },
+    fourfrommovie(){
+      check('three suggested views')
+      const selected=all('[data-frame][aria-pressed=true]')
+      const original=all('[data-frame]').find(b=>b.disabled)
+      ok(selected.length===4&&selected.includes(original),'missing marker')
+      const photos=selected.map(b=>$('img',b).src)
+      ok(photos.every(x=>fourBeforeStrip.includes(x))&&new Set(photos).size===4,'unexpected views')
+      act('fourUse')
+      const mark=Number($('[name=fourPick]:checked').value)
+      ok(photos[mark]===$('img',original).src,'mistaken marked picture')
+      ok(all('.fourEdit img').every((im,i)=>im.src===photos[i]),'extra frame on card')
+      fill('[name=fourTask]','Choose the scoop.');fill('[name=fourSign]','Motion')
+      btn('#fourOK');submit('#fourDetails')
+      for(const i of [2,3,1,0])btn('[data-sort="'+i+'"]')
+      act('fourOrdered');act('fourPass')
+      ok(!story().includes('Motion')&&!story().includes('More in'),'card answers leaked')
+      ok(all('.fourGrid img').length===4,'more than four frames')
+      return {selected:selected.map(b=>Number(b.dataset.frame)),mark}
+    },
+    fourresume(){
+      act('leaveFour');act('ok',$('#dialog'))
+      check('Find the change')
+      ok($('#take')&&Math.abs($('#take').currentTime-2.55)<.2,'comparison lost film position')
+      ok(localStorage.getItem('byfeel.notebook.1')===fourBeforeMovie,'card wrote the notebook')
+      delete window.fourBeforeStrip
+    },
     fastcrop(){
       fill('#scrub',2.55);act('askClip')
       check('Find the change')
@@ -1017,6 +1547,7 @@
     faststrip(){
       fill('#span','5.5',$('#dialog'))
       ok($('#windowLabel').textContent.includes('0:00.0'),'wider interval')
+      if(window.matchThisCrop){compareCrop();delete window.matchThisCrop}
       act('make',$('#dialog'))
     },
     trytiming(){

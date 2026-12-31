@@ -36,6 +36,17 @@ The browser notebook uses `byfeel.notebook.1` in local storage. Private practice
 
 [Web Crypto key derivation](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/deriveKey), [GCM parameters](https://developer.mozilla.org/en-US/docs/Web/API/AesGcmParams) and [OWASP’s PBKDF2 guidance](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#pbkdf2) informed this implementation. [Round-trip tests](../tests/private.test.mjs) check functionality. This implementation has not undergone an independent security audit. It does not protect the device, browser profile, unlocked screen or other copies.
 
+## Four moments
+
+A [maker’s card](../app/four.mjs) has format `by-feel/four-1`. It is readable JSON. The receiver uses **Open a lesson**. The answer stays hidden on the ordering screen. The file itself contains the answer. The app verifies structure, without authenticating the source.
+
+* `task` and `sign` are single lines up to 128 and 64 characters. `labels` contains four distinct nonempty descriptions of up to 60 characters each. `target` is the original example index, zero through three.
+* `ranks` is an array of four integers. The least group is zero. Groups increase in steps of one, with no gaps. Equal values are ties. The maker needs at least two groups.
+* A film card may contain `pictures`, exactly four different reviewed JPEG data URLs of at most 72,000 characters each. An optional `credit` preserves the sample license. The illustrated card can carry `example: true`.
+* A yogurt card has four labeled cups and a permutation of 0, 2, 4 and 6 under `water`. These are grams of cool water per separate 25 g portion. It has no pictures or sample credit.
+
+No name field, neighboring film, timing, sound, learner ranking or subsequent check travels in the card. A separate opt-in plain text note can include the two signs and later choices. A separately approved yogurt lesson uses the normal lesson format and retains the comparison the maker made, accepted measurement, and any chosen words. Review text fields for identifying details. No notebook migration is required.
+
 ## Picture checks
 
 The [question reader](../app/return.mjs) accepts `by-feel/question-1`, the move, four to twelve distinct JPEG pictures and an optional sample notice. The private choice never enters the object. A screen handoff hides it visually. The action in the pictures, crop and phrasing can still reveal it. A person with access to the device can also see other information on it.

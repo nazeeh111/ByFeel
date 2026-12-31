@@ -4,6 +4,14 @@
 
 There are three kinds of evidence here. Published human data let us test particular measurements and predictions. Synthetic cases test behavior under known assumptions. The local browser checks test whether the product works. **No observation here measures a novice learning a real expert's technique with BY FEEL.** No participants were contacted or enrolled.
 
+## Can a cook’s sign become someone else’s?
+
+We first tried to infer an alternative sensory sign from four comparisons. On the primary replay of repeated chocolate ratings, 115 cases fit the model. On unseen pairs it was right 39 times, wrong 37 times and unresolved 39 times. BY FEEL now [selects a concrete contrast](PERCEPTION.md) that stood out for both people. For two bottles made under the same conditions, both directions repeated in 222 of 288 comparisons, compared with 208 using one person’s order. On changed displays, the original contrast fared worse than random. A fresh local observation stays separate from the original.
+
+## Can the camera catch something you notice late?
+
+The [look-back test](LOOK-BACK.md) compares six ways to index the preceding few seconds. On the second set of objects moved by people, evenly spaced section centers offered a marked position within nine pixels and half a second in 490 of 800 overlapping queries. An optimization that allowed 250 milliseconds more in exchange for lower visual error reached 465. The notebook uses the simple index. Every sample is available behind its section cover.
+
 ## Can a fold travel to a different sheet?
 
 The [line experiment](PLACE.md) separates three questions. **Where was the mark?** From five additional camera views and known grid points, the mean error in recovered position was 0.431 percentage points of the sheet’s depth. **What stays the same?** A second drawing chosen for that particular first mark separated all three size rules on 2,041 of 3,059 usable grid measurements. Always doubling the depth did so on 1,549. Those are computed answer sets. A maker can find all three explanations wrong. **Where should it go now?** Holding proportion fixed, the guide landed within three analysis pixels in all 7,840 transfers between those five views. The mean error was 0.505 pixels on a 288-pixel long side. The new photos share a single physical pattern. None of these comparisons involved a human learner.

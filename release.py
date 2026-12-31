@@ -1,4 +1,4 @@
-"""Make the portable application and the example collection in work/release-v0.4.0.
+"""Make the portable application and the example collection in work/release-v0.5.0.
 
 Run node build.mjs first. Only named, checked, reproducible outputs are eligible.
 An existing release with different bytes is left intact.
@@ -11,7 +11,7 @@ import json
 import subprocess
 
 PAGES = (
-    'BY FEEL', 'Your moment', 'One pour', 'One fold', 'Two kitchens', 'Folding the corn',
+    'BY FEEL', 'Your moment', 'One pour', 'One fold', 'Four moments', 'Two kitchens', 'Folding the corn',
     'Just right', 'One spoon', 'Two passes', 'Two rhythms', 'Mira’s dip', 'Toast', 'Corn kitchen card'
 )
 HANDOUTS = ('Paper-folds-A4.pdf', 'Paper-folds-Letter.pdf')
@@ -20,7 +20,7 @@ NOTICES = (
     'app/assets/instrumentsans-OFL.txt', 'app/assets/instrumentserif-OFL.txt',
     'app/vendor/jpeg-js-LICENSE.txt',
 )
-OUT = Path('work/release-v0.4.0')
+OUT = Path('work/release-v0.5.0')
 
 
 def digest(data):
@@ -79,7 +79,7 @@ def pack(content):
 
 
 def main():
-    if json.loads(read('package.json'))['version'] != '0.4.0':
+    if json.loads(read('package.json'))['version'] != '0.5.0':
         raise ValueError('Review release version first')
     subprocess.run(['node', 'tests/verify-release.mjs'], check=True)
     content = inventory()

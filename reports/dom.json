@@ -1,5 +1,5 @@
 {
-  "sha256": "5ea36d1d7e73be5320d8e4e349698913a1d94be818038c61b7643b634e3faba1",
+  "sha256": "f38d2de6c5c22ab5a03389972220e7c1f4a1ce38b13a0e5975d851cdd120427e",
   "environment": "Node + LinkeDOM. Emulated host controls and media elements. No layout engine.",
   "checks": [
     "bundle script digest and local resource policy",

@@ -11,7 +11,7 @@ import stat
 from zipfile import BadZipFile, ZipFile
 
 MANIFEST = Path(__file__).resolve().parents[1] / 'reports/release.json'
-ROOTS = ('BY FEEL', 'ByFeel-portable-v0.4.0')
+ROOTS = ('BY FEEL', 'ByFeel-portable-v0.5.0')
 
 
 def check(path):

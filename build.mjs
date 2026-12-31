@@ -13,16 +13,16 @@ import {toastExample} from './app/color.mjs'
 
 const read=path=>readFileSync(join('app',path),'utf8')
 const uri=(path,type)=>'data:'+type+';base64,'+readFileSync(join('app',path)).toString('base64')
-const list=['credit','model','glass','questions','surprise','encode','signals','measure','pour','rules','move','detail','follow','parallel','straight-edge','view-angle','approach','other-pass','reacquire','spot-color','pass-search','local-color','assist-pass','sheet','placement','shade','memory-audio','call-paths','window-table','window','closer','calls','switch','book','film','software','ui','ear','gauge','contrast','water','bracket','show','ellipse','line','line-fit','find-line','glass-view','glass-controls','glass-input','glass-teach','glass-adapt','glass-practice','trace','color','replay','example','edge-view','board-example','pass-view','pair-check','next-scoop','pass-focus','sheet-canvas','place-ruler','fold-test','fold-drill','place-view','keep-line','rewind','return','complete','return-view','rehearsal','capture','practice','window-view','decision','two-ways','kitchens','card','pass','private','main']
+const list=['credit','model','glass','questions','surprise','encode','signals','measure','pour','rules','move','detail','follow','parallel','straight-edge','view-angle','approach','other-pass','reacquire','spot-color','pass-search','local-color','assist-pass','sheet','placement','shade','memory-audio','call-paths','window-table','window','closer','calls','switch','book','film','last','last-view','software','ui','ear','gauge','contrast','water','bracket','show','ellipse','line','line-fit','find-line','glass-view','glass-controls','glass-input','glass-teach','glass-adapt','glass-practice','trace','color','replay','example','edge-view','board-example','pass-view','pair-check','next-scoop','pass-focus','sheet-canvas','place-ruler','fold-test','fold-drill','place-view','keep-line','rewind','return','complete','return-view','rehearsal','capture','practice','window-view','decision','two-ways','kitchens','notice','notice-check','four','four-view','card','pass','private','main']
 const encoder=read('vendor/jpeg-encoder.js')
 if(createHash('sha256').update(encoder).digest('hex')!=='00bde8df2517eca556669ab6fc27b414e9ba3fc52a0a71e1e37ec7c5f19c3d34')throw Error('Check JPEG dependency.')
 const js='const packagedJPEG=(function(window,module){\n'+encoder+'\nreturn encode\n})({},undefined);\n'+list.map(name=>read(name+'.mjs').replace(/^import [^\n]*$/gm,'').replace(/^export /gm,''))
   .join('\n').replaceAll('assets/spoon.jpg',uri('assets/spoon.jpg','image/jpeg'))
-const css=(read('style.css')+'\n'+read('motion.css')+'\n'+read('color.css')+'\n'+read('replay.css')+'\n'+read('glass.css')+'\n'+read('sheet.css')+'\n'+passStyle).replace(/assets\/([A-Za-z]+\.ttf)/g,m=>uri(m,'font/ttf'))
+const css=(read('style.css')+'\n'+read('motion.css')+'\n'+read('color.css')+'\n'+read('replay.css')+'\n'+read('glass.css')+'\n'+read('sheet.css')+'\n'+read('four.css')+'\n'+passStyle).replace(/assets\/([A-Za-z]+\.ttf)/g,m=>uri(m,'font/ttf'))
 const hash=text=>createHash('sha256').update(text).digest('base64')
 const licenses=read('assets/glass-photo-LICENSE.txt')+'\n'+read('vendor/jpeg-js-LICENSE.txt')+'\n'+['instrumentsans','instrumentserif'].map(name=>read('assets/'+name+'-OFL.txt')).join('\n').replaceAll('--','–')
 const shell=read('index.html').replace('assets/spoon.svg',uri('assets/spoon.svg','image/svg+xml'))
-  .replace('<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="color.css"><link rel="stylesheet" href="replay.css"><link rel="stylesheet" href="glass.css"><link rel="stylesheet" href="sheet.css">',()=>'<style>'+css+'</style>')
+  .replace('<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="color.css"><link rel="stylesheet" href="replay.css"><link rel="stylesheet" href="glass.css"><link rel="stylesheet" href="sheet.css"><link rel="stylesheet" href="four.css">',()=>'<style>'+css+'</style>')
   .replace('<script type="module" src="main.mjs"></script>','%%CONTENT%%')
   .replace('<meta charset="utf-8">','<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="%%POLICY%%">')
   .replace(/<noscript>.*<\/noscript>/,'<noscript>%%FALLBACK%%</noscript>')
@@ -43,6 +43,7 @@ writeFileSync('dist/BY FEEL.html',html)
 writeFileSync('dist/Two kitchens.html',html.replace('<body>','<body><span hidden id="startRound"></span>'))
 writeFileSync('dist/Your moment.html',html.replace('<body>','<body><span hidden id="startCheck"></span>'))
 writeFileSync('dist/One fold.html',html.replace('<body>','<body><span hidden id="startFold"></span>'))
+writeFileSync('dist/Four moments.html',html.replace('<body>','<body><span hidden id="startFour"></span>'))
 writeFileSync('dist/One pour.html',html.replace('<body>','<body><span hidden id="startPour"></span>'))
 const demo=structuredClone(examples[0])
 demo.moments.push({at:null,near:null,reason:'manual',sense:'sight',

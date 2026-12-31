@@ -52,6 +52,19 @@
       ]
     },
     {
+      "file": "Four moments.html",
+      "steps": [
+        "fourcompare",
+        "fourdemo",
+        "fourorder",
+        "fourfirst",
+        "fourquiz",
+        "fourtrap",
+        "fouragain",
+        "foursolo"
+      ]
+    },
+    {
       "file": "Two kitchens.html",
       "steps": [
         "guideswitch"
@@ -112,5 +125,5 @@
       ]
     }
   ],
-  "manifest": "997076061e082bff8e48a4d5bd55e3115d5aaf406cd5ccb2fd32e090164918fd"
+  "manifest": "d556349e8d30964b11000f4c4581f1549ea7b66d04f0482872fcb053337f8d28"
 }

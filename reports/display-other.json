@@ -1,0 +1,2303 @@
+{
+  "scope": "Cross-display comparison replay. The same people, products and ratings recur. No transfer of skill measured.",
+  "hashes": {
+    "app/notice.mjs": "883441aba004ba86fd4b27600f37ecd1db89bf3def4635876a47737c27bbcfc4",
+    "app/notice-check.mjs": "abded621d6ca635a1432612bb57b70583b027084f3c1a17d4c913ceda977c1db",
+    "research/display-inputs.py": "ade3430d5e5c0815212423a781595afbf8ed09836caa100321e1222ee5ab1f93",
+    "research/display-score.mjs": "e6a57989ad7dcc3905219cc7aff55019bb7e7a9d1df4cfa7d2f6dc4c11d4efcc",
+    "research/repeat-inputs.py": "63c7c0ab0ce04f0ef8d1b9802d2614474da05a897753b73a0bacf5d3ce493c1c"
+  },
+  "labels": [
+    "Coloursaturation",
+    "Colourbalance",
+    "Noise",
+    "Depth",
+    "Lightlevel",
+    "Sharpnessofmovement",
+    "Flickeringstationary",
+    "Flickeringmovement",
+    "Distortion",
+    "Dimglasseffect",
+    "Cutting",
+    "Flossyedges",
+    "Elasticeffect"
+  ],
+  "comparisons": 156,
+  "opportunities": 209664,
+  "scores": {
+    "old": {
+      "again": 76270,
+      "changed": 120044,
+      "tie": 11386,
+      "noPair": 1964,
+      "questions": 0,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "observer": {
+      "again": 72372,
+      "changed": 91476,
+      "tie": 10075,
+      "noPair": 35741,
+      "questions": 265398,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "confirm": {
+      "again": 51502,
+      "changed": 46024,
+      "tie": 5774,
+      "noPair": 106364,
+      "questions": 415400,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "retry": {
+      "again": 64914,
+      "changed": 63138,
+      "tie": 8054,
+      "noPair": 73558,
+      "questions": 611880,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "randomRetry": {
+      "again": 62243,
+      "changed": 65728.333333,
+      "tie": 8820,
+      "noPair": 72872.666667,
+      "questions": 623431.333333,
+      "revised": 0,
+      "revisedAgain": 0,
+      "revisedChange": 0,
+      "revisedTie": 0
+    },
+    "local": {
+      "again": 88394,
+      "changed": 92468,
+      "tie": 10778,
+      "noPair": 18024,
+      "questions": 415400,
+      "revised": 88340,
+      "revisedAgain": 36892,
+      "revisedChange": 46444,
+      "revisedTie": 5004
+    },
+    "localNext": {
+      "again": 93052,
+      "changed": 98658,
+      "tie": 11908,
+      "noPair": 6046,
+      "questions": 445452,
+      "revised": 94662,
+      "revisedAgain": 39120,
+      "revisedChange": 49886,
+      "revisedTie": 5656
+    },
+    "randomLocalNext": {
+      "again": 87678,
+      "changed": 102245,
+      "tie": 13479,
+      "noPair": 6262,
+      "questions": 450620,
+      "revised": 97996,
+      "revisedAgain": 38617.333333,
+      "revisedChange": 52909.333333,
+      "revisedTie": 6469.333333
+    }
+  },
+  "details": [
+    {
+      "one": "Coloursaturation",
+      "two": "Colourbalance",
+      "again": {
+        "old": 257,
+        "observer": 212,
+        "confirm": 93,
+        "retry": 159,
+        "randomRetry": 158.166667,
+        "local": 429,
+        "localNext": 472,
+        "randomLocalNext": 466.666667
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Noise",
+      "again": {
+        "old": 522,
+        "observer": 522,
+        "confirm": 327,
+        "retry": 436,
+        "randomRetry": 412.833333,
+        "local": 548,
+        "localNext": 601,
+        "randomLocalNext": 563.5
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Depth",
+      "again": {
+        "old": 315,
+        "observer": 319,
+        "confirm": 161,
+        "retry": 255,
+        "randomRetry": 260.5,
+        "local": 534,
+        "localNext": 581,
+        "randomLocalNext": 563
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Lightlevel",
+      "again": {
+        "old": 396,
+        "observer": 367,
+        "confirm": 236,
+        "retry": 319,
+        "randomRetry": 289.166667,
+        "local": 497,
+        "localNext": 545,
+        "randomLocalNext": 504.666667
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 392,
+        "observer": 383,
+        "confirm": 250,
+        "retry": 336,
+        "randomRetry": 332.333333,
+        "local": 548,
+        "localNext": 581,
+        "randomLocalNext": 562.5
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 314,
+        "observer": 322,
+        "confirm": 239,
+        "retry": 311,
+        "randomRetry": 321.666667,
+        "local": 384,
+        "localNext": 417,
+        "randomLocalNext": 446.5
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 440,
+        "observer": 422,
+        "confirm": 257,
+        "retry": 345,
+        "randomRetry": 318,
+        "local": 496,
+        "localNext": 539,
+        "randomLocalNext": 492
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Distortion",
+      "again": {
+        "old": 347,
+        "observer": 345,
+        "confirm": 216,
+        "retry": 299,
+        "randomRetry": 291.833333,
+        "local": 466,
+        "localNext": 524,
+        "randomLocalNext": 479.5
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 349,
+        "observer": 349,
+        "confirm": 236,
+        "retry": 301,
+        "randomRetry": 292.333333,
+        "local": 460,
+        "localNext": 502,
+        "randomLocalNext": 470.5
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Cutting",
+      "again": {
+        "old": 326,
+        "observer": 274,
+        "confirm": 148,
+        "retry": 230,
+        "randomRetry": 231,
+        "local": 435,
+        "localNext": 471,
+        "randomLocalNext": 447.166667
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Flossyedges",
+      "again": {
+        "old": 397,
+        "observer": 385,
+        "confirm": 242,
+        "retry": 303,
+        "randomRetry": 291.833333,
+        "local": 525,
+        "localNext": 559,
+        "randomLocalNext": 531
+      }
+    },
+    {
+      "one": "Coloursaturation",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 462,
+        "observer": 485,
+        "confirm": 329,
+        "retry": 440,
+        "randomRetry": 421.166667,
+        "local": 601,
+        "localNext": 664,
+        "randomLocalNext": 595.333333
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 257,
+        "observer": 231,
+        "confirm": 93,
+        "retry": 159,
+        "randomRetry": 158.166667,
+        "local": 429,
+        "localNext": 472,
+        "randomLocalNext": 466.666667
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Noise",
+      "again": {
+        "old": 438,
+        "observer": 450,
+        "confirm": 227,
+        "retry": 317,
+        "randomRetry": 304,
+        "local": 609,
+        "localNext": 627,
+        "randomLocalNext": 572.833333
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Depth",
+      "again": {
+        "old": 303,
+        "observer": 295,
+        "confirm": 118,
+        "retry": 196,
+        "randomRetry": 196.5,
+        "local": 591,
+        "localNext": 618,
+        "randomLocalNext": 570.333333
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Lightlevel",
+      "again": {
+        "old": 349,
+        "observer": 338,
+        "confirm": 159,
+        "retry": 249,
+        "randomRetry": 249.5,
+        "local": 543,
+        "localNext": 566,
+        "randomLocalNext": 544.666667
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 339,
+        "observer": 347,
+        "confirm": 156,
+        "retry": 246,
+        "randomRetry": 272.5,
+        "local": 602,
+        "localNext": 621,
+        "randomLocalNext": 583.5
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 259,
+        "observer": 279,
+        "confirm": 144,
+        "retry": 209,
+        "randomRetry": 237,
+        "local": 392,
+        "localNext": 417,
+        "randomLocalNext": 442.333333
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 393,
+        "observer": 380,
+        "confirm": 189,
+        "retry": 258,
+        "randomRetry": 254.166667,
+        "local": 536,
+        "localNext": 560,
+        "randomLocalNext": 498
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Distortion",
+      "again": {
+        "old": 313,
+        "observer": 289,
+        "confirm": 124,
+        "retry": 182,
+        "randomRetry": 192,
+        "local": 430,
+        "localNext": 455,
+        "randomLocalNext": 441.5
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 280,
+        "observer": 288,
+        "confirm": 147,
+        "retry": 207,
+        "randomRetry": 220.833333,
+        "local": 447,
+        "localNext": 465,
+        "randomLocalNext": 470
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Cutting",
+      "again": {
+        "old": 317,
+        "observer": 267,
+        "confirm": 101,
+        "retry": 171,
+        "randomRetry": 182.166667,
+        "local": 443,
+        "localNext": 467,
+        "randomLocalNext": 452
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Flossyedges",
+      "again": {
+        "old": 404,
+        "observer": 400,
+        "confirm": 214,
+        "retry": 294,
+        "randomRetry": 271.333333,
+        "local": 590,
+        "localNext": 621,
+        "randomLocalNext": 574.333333
+      }
+    },
+    {
+      "one": "Colourbalance",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 375,
+        "observer": 402,
+        "confirm": 189,
+        "retry": 276,
+        "randomRetry": 278,
+        "local": 499,
+        "localNext": 536,
+        "randomLocalNext": 536.666667
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 522,
+        "observer": 453,
+        "confirm": 327,
+        "retry": 436,
+        "randomRetry": 412.833333,
+        "local": 548,
+        "localNext": 601,
+        "randomLocalNext": 563.5
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Colourbalance",
+      "again": {
+        "old": 438,
+        "observer": 348,
+        "confirm": 227,
+        "retry": 317,
+        "randomRetry": 304,
+        "local": 609,
+        "localNext": 627,
+        "randomLocalNext": 572.833333
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Depth",
+      "again": {
+        "old": 535,
+        "observer": 503,
+        "confirm": 335,
+        "retry": 448,
+        "randomRetry": 422,
+        "local": 680,
+        "localNext": 703,
+        "randomLocalNext": 653
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Lightlevel",
+      "again": {
+        "old": 604,
+        "observer": 534,
+        "confirm": 362,
+        "retry": 475,
+        "randomRetry": 460.333333,
+        "local": 583,
+        "localNext": 617,
+        "randomLocalNext": 590.5
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 667,
+        "observer": 653,
+        "confirm": 527,
+        "retry": 646,
+        "randomRetry": 618,
+        "local": 762,
+        "localNext": 775,
+        "randomLocalNext": 705.833333
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 593,
+        "observer": 613,
+        "confirm": 547,
+        "retry": 626,
+        "randomRetry": 580.166667,
+        "local": 599,
+        "localNext": 620,
+        "randomLocalNext": 562.333333
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 772,
+        "observer": 707,
+        "confirm": 565,
+        "retry": 663,
+        "randomRetry": 603.833333,
+        "local": 750,
+        "localNext": 775,
+        "randomLocalNext": 657.166667
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Distortion",
+      "again": {
+        "old": 692,
+        "observer": 631,
+        "confirm": 529,
+        "retry": 616,
+        "randomRetry": 573.666667,
+        "local": 695,
+        "localNext": 725,
+        "randomLocalNext": 661.333333
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 668,
+        "observer": 664,
+        "confirm": 568,
+        "retry": 642,
+        "randomRetry": 612.666667,
+        "local": 656,
+        "localNext": 678,
+        "randomLocalNext": 632.666667
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Cutting",
+      "again": {
+        "old": 548,
+        "observer": 421,
+        "confirm": 263,
+        "retry": 389,
+        "randomRetry": 394.5,
+        "local": 487,
+        "localNext": 506,
+        "randomLocalNext": 502
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Flossyedges",
+      "again": {
+        "old": 736,
+        "observer": 727,
+        "confirm": 554,
+        "retry": 652,
+        "randomRetry": 614.666667,
+        "local": 654,
+        "localNext": 690,
+        "randomLocalNext": 639.666667
+      }
+    },
+    {
+      "one": "Noise",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 882,
+        "observer": 901,
+        "confirm": 738,
+        "retry": 851,
+        "randomRetry": 779,
+        "local": 845,
+        "localNext": 898,
+        "randomLocalNext": 791.333333
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 315,
+        "observer": 304,
+        "confirm": 161,
+        "retry": 255,
+        "randomRetry": 260.5,
+        "local": 534,
+        "localNext": 581,
+        "randomLocalNext": 563
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Colourbalance",
+      "again": {
+        "old": 303,
+        "observer": 250,
+        "confirm": 118,
+        "retry": 196,
+        "randomRetry": 196.5,
+        "local": 591,
+        "localNext": 618,
+        "randomLocalNext": 570.333333
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Noise",
+      "again": {
+        "old": 535,
+        "observer": 541,
+        "confirm": 335,
+        "retry": 448,
+        "randomRetry": 422,
+        "local": 680,
+        "localNext": 703,
+        "randomLocalNext": 653
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Lightlevel",
+      "again": {
+        "old": 420,
+        "observer": 390,
+        "confirm": 226,
+        "retry": 356,
+        "randomRetry": 350.833333,
+        "local": 636,
+        "localNext": 662,
+        "randomLocalNext": 633.833333
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 406,
+        "observer": 416,
+        "confirm": 261,
+        "retry": 398,
+        "randomRetry": 393.833333,
+        "local": 708,
+        "localNext": 718,
+        "randomLocalNext": 679.666667
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 342,
+        "observer": 358,
+        "confirm": 229,
+        "retry": 327,
+        "randomRetry": 328,
+        "local": 458,
+        "localNext": 473,
+        "randomLocalNext": 513.833333
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 463,
+        "observer": 447,
+        "confirm": 251,
+        "retry": 372,
+        "randomRetry": 349.833333,
+        "local": 630,
+        "localNext": 664,
+        "randomLocalNext": 598.5
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Distortion",
+      "again": {
+        "old": 402,
+        "observer": 372,
+        "confirm": 224,
+        "retry": 320,
+        "randomRetry": 310.5,
+        "local": 559,
+        "localNext": 608,
+        "randomLocalNext": 566.5
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 364,
+        "observer": 366,
+        "confirm": 230,
+        "retry": 337,
+        "randomRetry": 323.333333,
+        "local": 544,
+        "localNext": 571,
+        "randomLocalNext": 567.833333
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Cutting",
+      "again": {
+        "old": 369,
+        "observer": 294,
+        "confirm": 146,
+        "retry": 243,
+        "randomRetry": 253.833333,
+        "local": 515,
+        "localNext": 535,
+        "randomLocalNext": 528.833333
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Flossyedges",
+      "again": {
+        "old": 452,
+        "observer": 445,
+        "confirm": 305,
+        "retry": 433,
+        "randomRetry": 423.666667,
+        "local": 727,
+        "localNext": 763,
+        "randomLocalNext": 718.833333
+      }
+    },
+    {
+      "one": "Depth",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 508,
+        "observer": 529,
+        "confirm": 306,
+        "retry": 426,
+        "randomRetry": 386.5,
+        "local": 674,
+        "localNext": 736,
+        "randomLocalNext": 664.833333
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 396,
+        "observer": 383,
+        "confirm": 236,
+        "retry": 319,
+        "randomRetry": 289.166667,
+        "local": 497,
+        "localNext": 545,
+        "randomLocalNext": 504.666667
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Colourbalance",
+      "again": {
+        "old": 349,
+        "observer": 278,
+        "confirm": 159,
+        "retry": 249,
+        "randomRetry": 249.5,
+        "local": 543,
+        "localNext": 566,
+        "randomLocalNext": 544.666667
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Noise",
+      "again": {
+        "old": 604,
+        "observer": 594,
+        "confirm": 362,
+        "retry": 475,
+        "randomRetry": 460.333333,
+        "local": 583,
+        "localNext": 617,
+        "randomLocalNext": 590.5
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Depth",
+      "again": {
+        "old": 420,
+        "observer": 426,
+        "confirm": 226,
+        "retry": 356,
+        "randomRetry": 350.833333,
+        "local": 636,
+        "localNext": 662,
+        "randomLocalNext": 633.833333
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 512,
+        "observer": 528,
+        "confirm": 354,
+        "retry": 480,
+        "randomRetry": 454.666667,
+        "local": 623,
+        "localNext": 641,
+        "randomLocalNext": 628.666667
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 388,
+        "observer": 394,
+        "confirm": 270,
+        "retry": 324,
+        "randomRetry": 353,
+        "local": 407,
+        "localNext": 426,
+        "randomLocalNext": 460.666667
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 567,
+        "observer": 530,
+        "confirm": 349,
+        "retry": 431,
+        "randomRetry": 395.166667,
+        "local": 587,
+        "localNext": 610,
+        "randomLocalNext": 525.666667
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Distortion",
+      "again": {
+        "old": 405,
+        "observer": 389,
+        "confirm": 233,
+        "retry": 306,
+        "randomRetry": 300.166667,
+        "local": 443,
+        "localNext": 479,
+        "randomLocalNext": 451
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 420,
+        "observer": 423,
+        "confirm": 277,
+        "retry": 346,
+        "randomRetry": 351.5,
+        "local": 446,
+        "localNext": 475,
+        "randomLocalNext": 490.333333
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Cutting",
+      "again": {
+        "old": 472,
+        "observer": 363,
+        "confirm": 192,
+        "retry": 304,
+        "randomRetry": 315.5,
+        "local": 458,
+        "localNext": 481,
+        "randomLocalNext": 475
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Flossyedges",
+      "again": {
+        "old": 565,
+        "observer": 555,
+        "confirm": 401,
+        "retry": 487,
+        "randomRetry": 463,
+        "local": 586,
+        "localNext": 621,
+        "randomLocalNext": 591.833333
+      }
+    },
+    {
+      "one": "Lightlevel",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 540,
+        "observer": 553,
+        "confirm": 340,
+        "retry": 435,
+        "randomRetry": 408.666667,
+        "local": 565,
+        "localNext": 613,
+        "randomLocalNext": 562.166667
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 392,
+        "observer": 372,
+        "confirm": 250,
+        "retry": 336,
+        "randomRetry": 332.333333,
+        "local": 548,
+        "localNext": 581,
+        "randomLocalNext": 562.5
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Colourbalance",
+      "again": {
+        "old": 339,
+        "observer": 270,
+        "confirm": 156,
+        "retry": 246,
+        "randomRetry": 272.5,
+        "local": 602,
+        "localNext": 621,
+        "randomLocalNext": 583.5
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Noise",
+      "again": {
+        "old": 667,
+        "observer": 694,
+        "confirm": 527,
+        "retry": 646,
+        "randomRetry": 618,
+        "local": 762,
+        "localNext": 775,
+        "randomLocalNext": 705.833333
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Depth",
+      "again": {
+        "old": 406,
+        "observer": 441,
+        "confirm": 261,
+        "retry": 398,
+        "randomRetry": 393.833333,
+        "local": 708,
+        "localNext": 718,
+        "randomLocalNext": 679.666667
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Lightlevel",
+      "again": {
+        "old": 512,
+        "observer": 494,
+        "confirm": 354,
+        "retry": 480,
+        "randomRetry": 454.666667,
+        "local": 623,
+        "localNext": 641,
+        "randomLocalNext": 628.666667
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 424,
+        "observer": 446,
+        "confirm": 359,
+        "retry": 413,
+        "randomRetry": 423.666667,
+        "local": 510,
+        "localNext": 519,
+        "randomLocalNext": 538.5
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 604,
+        "observer": 564,
+        "confirm": 431,
+        "retry": 507,
+        "randomRetry": 475.166667,
+        "local": 675,
+        "localNext": 685,
+        "randomLocalNext": 624
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Distortion",
+      "again": {
+        "old": 521,
+        "observer": 495,
+        "confirm": 376,
+        "retry": 455,
+        "randomRetry": 422.333333,
+        "local": 631,
+        "localNext": 670,
+        "randomLocalNext": 615.166667
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 515,
+        "observer": 518,
+        "confirm": 429,
+        "retry": 494,
+        "randomRetry": 466,
+        "local": 622,
+        "localNext": 644,
+        "randomLocalNext": 615
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Cutting",
+      "again": {
+        "old": 483,
+        "observer": 388,
+        "confirm": 244,
+        "retry": 348,
+        "randomRetry": 352.666667,
+        "local": 516,
+        "localNext": 529,
+        "randomLocalNext": 527.5
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Flossyedges",
+      "again": {
+        "old": 652,
+        "observer": 631,
+        "confirm": 499,
+        "retry": 578,
+        "randomRetry": 531,
+        "local": 710,
+        "localNext": 730,
+        "randomLocalNext": 687.333333
+      }
+    },
+    {
+      "one": "Sharpnessofmovement",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 649,
+        "observer": 663,
+        "confirm": 499,
+        "retry": 605,
+        "randomRetry": 560.5,
+        "local": 758,
+        "localNext": 805,
+        "randomLocalNext": 740.5
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 314,
+        "observer": 311,
+        "confirm": 239,
+        "retry": 311,
+        "randomRetry": 321.666667,
+        "local": 384,
+        "localNext": 417,
+        "randomLocalNext": 446.5
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Colourbalance",
+      "again": {
+        "old": 259,
+        "observer": 214,
+        "confirm": 144,
+        "retry": 209,
+        "randomRetry": 237,
+        "local": 392,
+        "localNext": 417,
+        "randomLocalNext": 442.333333
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Noise",
+      "again": {
+        "old": 593,
+        "observer": 615,
+        "confirm": 547,
+        "retry": 626,
+        "randomRetry": 580.166667,
+        "local": 599,
+        "localNext": 620,
+        "randomLocalNext": 562.333333
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Depth",
+      "again": {
+        "old": 342,
+        "observer": 328,
+        "confirm": 229,
+        "retry": 327,
+        "randomRetry": 328,
+        "local": 458,
+        "localNext": 473,
+        "randomLocalNext": 513.833333
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Lightlevel",
+      "again": {
+        "old": 388,
+        "observer": 333,
+        "confirm": 270,
+        "retry": 324,
+        "randomRetry": 353,
+        "local": 407,
+        "localNext": 426,
+        "randomLocalNext": 460.666667
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 424,
+        "observer": 398,
+        "confirm": 359,
+        "retry": 413,
+        "randomRetry": 423.666667,
+        "local": 510,
+        "localNext": 519,
+        "randomLocalNext": 538.5
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 500,
+        "observer": 484,
+        "confirm": 403,
+        "retry": 488,
+        "randomRetry": 460.833333,
+        "local": 511,
+        "localNext": 523,
+        "randomLocalNext": 504.333333
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Distortion",
+      "again": {
+        "old": 477,
+        "observer": 469,
+        "confirm": 402,
+        "retry": 469,
+        "randomRetry": 425.666667,
+        "local": 491,
+        "localNext": 525,
+        "randomLocalNext": 487.5
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 462,
+        "observer": 457,
+        "confirm": 428,
+        "retry": 460,
+        "randomRetry": 462.166667,
+        "local": 467,
+        "localNext": 491,
+        "randomLocalNext": 495.5
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Cutting",
+      "again": {
+        "old": 335,
+        "observer": 289,
+        "confirm": 197,
+        "retry": 288,
+        "randomRetry": 314.833333,
+        "local": 356,
+        "localNext": 365,
+        "randomLocalNext": 411
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Flossyedges",
+      "again": {
+        "old": 452,
+        "observer": 435,
+        "confirm": 390,
+        "retry": 429,
+        "randomRetry": 447.5,
+        "local": 446,
+        "localNext": 470,
+        "randomLocalNext": 502
+      }
+    },
+    {
+      "one": "Flickeringstationary",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 629,
+        "observer": 652,
+        "confirm": 600,
+        "retry": 655,
+        "randomRetry": 603,
+        "local": 658,
+        "localNext": 678,
+        "randomLocalNext": 608
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 440,
+        "observer": 394,
+        "confirm": 257,
+        "retry": 345,
+        "randomRetry": 318,
+        "local": 496,
+        "localNext": 539,
+        "randomLocalNext": 492
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Colourbalance",
+      "again": {
+        "old": 393,
+        "observer": 280,
+        "confirm": 189,
+        "retry": 258,
+        "randomRetry": 254.166667,
+        "local": 536,
+        "localNext": 560,
+        "randomLocalNext": 498
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Noise",
+      "again": {
+        "old": 772,
+        "observer": 756,
+        "confirm": 565,
+        "retry": 663,
+        "randomRetry": 603.833333,
+        "local": 750,
+        "localNext": 775,
+        "randomLocalNext": 657.166667
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Depth",
+      "again": {
+        "old": 463,
+        "observer": 423,
+        "confirm": 251,
+        "retry": 372,
+        "randomRetry": 349.833333,
+        "local": 630,
+        "localNext": 664,
+        "randomLocalNext": 598.5
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Lightlevel",
+      "again": {
+        "old": 567,
+        "observer": 472,
+        "confirm": 349,
+        "retry": 431,
+        "randomRetry": 395.166667,
+        "local": 587,
+        "localNext": 610,
+        "randomLocalNext": 525.666667
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 604,
+        "observer": 566,
+        "confirm": 431,
+        "retry": 507,
+        "randomRetry": 475.166667,
+        "local": 675,
+        "localNext": 685,
+        "randomLocalNext": 624
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 500,
+        "observer": 512,
+        "confirm": 403,
+        "retry": 488,
+        "randomRetry": 460.833333,
+        "local": 511,
+        "localNext": 523,
+        "randomLocalNext": 504.333333
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Distortion",
+      "again": {
+        "old": 592,
+        "observer": 556,
+        "confirm": 425,
+        "retry": 499,
+        "randomRetry": 458.5,
+        "local": 631,
+        "localNext": 673,
+        "randomLocalNext": 594.666667
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 623,
+        "observer": 610,
+        "confirm": 503,
+        "retry": 557,
+        "randomRetry": 514.833333,
+        "local": 632,
+        "localNext": 648,
+        "randomLocalNext": 589.833333
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Cutting",
+      "again": {
+        "old": 492,
+        "observer": 376,
+        "confirm": 229,
+        "retry": 338,
+        "randomRetry": 345.833333,
+        "local": 473,
+        "localNext": 493,
+        "randomLocalNext": 445.166667
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Flossyedges",
+      "again": {
+        "old": 664,
+        "observer": 636,
+        "confirm": 530,
+        "retry": 609,
+        "randomRetry": 550.666667,
+        "local": 647,
+        "localNext": 671,
+        "randomLocalNext": 604.833333
+      }
+    },
+    {
+      "one": "Flickeringmovement",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 773,
+        "observer": 770,
+        "confirm": 605,
+        "retry": 684,
+        "randomRetry": 629.666667,
+        "local": 783,
+        "localNext": 826,
+        "randomLocalNext": 735.833333
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 347,
+        "observer": 317,
+        "confirm": 216,
+        "retry": 299,
+        "randomRetry": 291.833333,
+        "local": 466,
+        "localNext": 524,
+        "randomLocalNext": 479.5
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Colourbalance",
+      "again": {
+        "old": 313,
+        "observer": 223,
+        "confirm": 124,
+        "retry": 182,
+        "randomRetry": 192,
+        "local": 430,
+        "localNext": 455,
+        "randomLocalNext": 441.5
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Noise",
+      "again": {
+        "old": 692,
+        "observer": 688,
+        "confirm": 529,
+        "retry": 616,
+        "randomRetry": 573.666667,
+        "local": 695,
+        "localNext": 725,
+        "randomLocalNext": 661.333333
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Depth",
+      "again": {
+        "old": 402,
+        "observer": 364,
+        "confirm": 224,
+        "retry": 320,
+        "randomRetry": 310.5,
+        "local": 559,
+        "localNext": 608,
+        "randomLocalNext": 566.5
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Lightlevel",
+      "again": {
+        "old": 405,
+        "observer": 342,
+        "confirm": 233,
+        "retry": 306,
+        "randomRetry": 300.166667,
+        "local": 443,
+        "localNext": 479,
+        "randomLocalNext": 451
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 521,
+        "observer": 488,
+        "confirm": 376,
+        "retry": 455,
+        "randomRetry": 422.333333,
+        "local": 631,
+        "localNext": 670,
+        "randomLocalNext": 615.166667
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 477,
+        "observer": 485,
+        "confirm": 402,
+        "retry": 469,
+        "randomRetry": 425.666667,
+        "local": 491,
+        "localNext": 525,
+        "randomLocalNext": 487.5
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 592,
+        "observer": 542,
+        "confirm": 425,
+        "retry": 499,
+        "randomRetry": 458.5,
+        "local": 631,
+        "localNext": 673,
+        "randomLocalNext": 594.666667
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 562,
+        "observer": 559,
+        "confirm": 469,
+        "retry": 523,
+        "randomRetry": 465.5,
+        "local": 597,
+        "localNext": 625,
+        "randomLocalNext": 565.5
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Cutting",
+      "again": {
+        "old": 383,
+        "observer": 308,
+        "confirm": 175,
+        "retry": 265,
+        "randomRetry": 276.5,
+        "local": 416,
+        "localNext": 440,
+        "randomLocalNext": 412.166667
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Flossyedges",
+      "again": {
+        "old": 575,
+        "observer": 552,
+        "confirm": 452,
+        "retry": 506,
+        "randomRetry": 461,
+        "local": 585,
+        "localNext": 616,
+        "randomLocalNext": 563.166667
+      }
+    },
+    {
+      "one": "Distortion",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 699,
+        "observer": 710,
+        "confirm": 586,
+        "retry": 676,
+        "randomRetry": 617.666667,
+        "local": 778,
+        "localNext": 835,
+        "randomLocalNext": 756.166667
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 349,
+        "observer": 319,
+        "confirm": 236,
+        "retry": 301,
+        "randomRetry": 292.333333,
+        "local": 460,
+        "localNext": 502,
+        "randomLocalNext": 470.5
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Colourbalance",
+      "again": {
+        "old": 280,
+        "observer": 208,
+        "confirm": 147,
+        "retry": 207,
+        "randomRetry": 220.833333,
+        "local": 447,
+        "localNext": 465,
+        "randomLocalNext": 470
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Noise",
+      "again": {
+        "old": 668,
+        "observer": 664,
+        "confirm": 568,
+        "retry": 642,
+        "randomRetry": 612.666667,
+        "local": 656,
+        "localNext": 678,
+        "randomLocalNext": 632.666667
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Depth",
+      "again": {
+        "old": 364,
+        "observer": 352,
+        "confirm": 230,
+        "retry": 337,
+        "randomRetry": 323.333333,
+        "local": 544,
+        "localNext": 571,
+        "randomLocalNext": 567.833333
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Lightlevel",
+      "again": {
+        "old": 420,
+        "observer": 355,
+        "confirm": 277,
+        "retry": 346,
+        "randomRetry": 351.5,
+        "local": 446,
+        "localNext": 475,
+        "randomLocalNext": 490.333333
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 515,
+        "observer": 500,
+        "confirm": 429,
+        "retry": 494,
+        "randomRetry": 466,
+        "local": 622,
+        "localNext": 644,
+        "randomLocalNext": 615
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 462,
+        "observer": 467,
+        "confirm": 428,
+        "retry": 460,
+        "randomRetry": 462.166667,
+        "local": 467,
+        "localNext": 491,
+        "randomLocalNext": 495.5
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 623,
+        "observer": 576,
+        "confirm": 503,
+        "retry": 557,
+        "randomRetry": 514.833333,
+        "local": 632,
+        "localNext": 648,
+        "randomLocalNext": 589.833333
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Distortion",
+      "again": {
+        "old": 562,
+        "observer": 532,
+        "confirm": 469,
+        "retry": 523,
+        "randomRetry": 465.5,
+        "local": 597,
+        "localNext": 625,
+        "randomLocalNext": 565.5
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Cutting",
+      "again": {
+        "old": 451,
+        "observer": 344,
+        "confirm": 242,
+        "retry": 323,
+        "randomRetry": 317.5,
+        "local": 425,
+        "localNext": 437,
+        "randomLocalNext": 423
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Flossyedges",
+      "again": {
+        "old": 604,
+        "observer": 581,
+        "confirm": 523,
+        "retry": 567,
+        "randomRetry": 526.833333,
+        "local": 587,
+        "localNext": 611,
+        "randomLocalNext": 569.5
+      }
+    },
+    {
+      "one": "Dimglasseffect",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 692,
+        "observer": 712,
+        "confirm": 620,
+        "retry": 682,
+        "randomRetry": 624.833333,
+        "local": 741,
+        "localNext": 767,
+        "randomLocalNext": 708.666667
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 326,
+        "observer": 309,
+        "confirm": 148,
+        "retry": 230,
+        "randomRetry": 231,
+        "local": 435,
+        "localNext": 471,
+        "randomLocalNext": 447.166667
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Colourbalance",
+      "again": {
+        "old": 317,
+        "observer": 264,
+        "confirm": 101,
+        "retry": 171,
+        "randomRetry": 182.166667,
+        "local": 443,
+        "localNext": 467,
+        "randomLocalNext": 452
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Noise",
+      "again": {
+        "old": 548,
+        "observer": 526,
+        "confirm": 263,
+        "retry": 389,
+        "randomRetry": 394.5,
+        "local": 487,
+        "localNext": 506,
+        "randomLocalNext": 502
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Depth",
+      "again": {
+        "old": 369,
+        "observer": 384,
+        "confirm": 146,
+        "retry": 243,
+        "randomRetry": 253.833333,
+        "local": 515,
+        "localNext": 535,
+        "randomLocalNext": 528.833333
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Lightlevel",
+      "again": {
+        "old": 472,
+        "observer": 447,
+        "confirm": 192,
+        "retry": 304,
+        "randomRetry": 315.5,
+        "local": 458,
+        "localNext": 481,
+        "randomLocalNext": 475
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 483,
+        "observer": 478,
+        "confirm": 244,
+        "retry": 348,
+        "randomRetry": 352.666667,
+        "local": 516,
+        "localNext": 529,
+        "randomLocalNext": 527.5
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 335,
+        "observer": 348,
+        "confirm": 197,
+        "retry": 288,
+        "randomRetry": 314.833333,
+        "local": 356,
+        "localNext": 365,
+        "randomLocalNext": 411
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 492,
+        "observer": 487,
+        "confirm": 229,
+        "retry": 338,
+        "randomRetry": 345.833333,
+        "local": 473,
+        "localNext": 493,
+        "randomLocalNext": 445.166667
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Distortion",
+      "again": {
+        "old": 383,
+        "observer": 356,
+        "confirm": 175,
+        "retry": 265,
+        "randomRetry": 276.5,
+        "local": 416,
+        "localNext": 440,
+        "randomLocalNext": 412.166667
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 451,
+        "observer": 454,
+        "confirm": 242,
+        "retry": 323,
+        "randomRetry": 317.5,
+        "local": 425,
+        "localNext": 437,
+        "randomLocalNext": 423
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Flossyedges",
+      "again": {
+        "old": 564,
+        "observer": 551,
+        "confirm": 270,
+        "retry": 382,
+        "randomRetry": 381.166667,
+        "local": 523,
+        "localNext": 556,
+        "randomLocalNext": 542.5
+      }
+    },
+    {
+      "one": "Cutting",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 515,
+        "observer": 533,
+        "confirm": 262,
+        "retry": 394,
+        "randomRetry": 374.833333,
+        "local": 499,
+        "localNext": 529,
+        "randomLocalNext": 496
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 397,
+        "observer": 339,
+        "confirm": 242,
+        "retry": 303,
+        "randomRetry": 291.833333,
+        "local": 525,
+        "localNext": 559,
+        "randomLocalNext": 531
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Colourbalance",
+      "again": {
+        "old": 404,
+        "observer": 315,
+        "confirm": 214,
+        "retry": 294,
+        "randomRetry": 271.333333,
+        "local": 590,
+        "localNext": 621,
+        "randomLocalNext": 574.333333
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Noise",
+      "again": {
+        "old": 736,
+        "observer": 678,
+        "confirm": 554,
+        "retry": 652,
+        "randomRetry": 614.666667,
+        "local": 654,
+        "localNext": 690,
+        "randomLocalNext": 639.666667
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Depth",
+      "again": {
+        "old": 452,
+        "observer": 462,
+        "confirm": 305,
+        "retry": 433,
+        "randomRetry": 423.666667,
+        "local": 727,
+        "localNext": 763,
+        "randomLocalNext": 718.833333
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Lightlevel",
+      "again": {
+        "old": 565,
+        "observer": 525,
+        "confirm": 401,
+        "retry": 487,
+        "randomRetry": 463,
+        "local": 586,
+        "localNext": 621,
+        "randomLocalNext": 591.833333
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 652,
+        "observer": 608,
+        "confirm": 499,
+        "retry": 578,
+        "randomRetry": 531,
+        "local": 710,
+        "localNext": 730,
+        "randomLocalNext": 687.333333
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 452,
+        "observer": 453,
+        "confirm": 390,
+        "retry": 429,
+        "randomRetry": 447.5,
+        "local": 446,
+        "localNext": 470,
+        "randomLocalNext": 502
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 664,
+        "observer": 649,
+        "confirm": 530,
+        "retry": 609,
+        "randomRetry": 550.666667,
+        "local": 647,
+        "localNext": 671,
+        "randomLocalNext": 604.833333
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Distortion",
+      "again": {
+        "old": 575,
+        "observer": 534,
+        "confirm": 452,
+        "retry": 506,
+        "randomRetry": 461,
+        "local": 585,
+        "localNext": 616,
+        "randomLocalNext": 563.166667
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 604,
+        "observer": 598,
+        "confirm": 523,
+        "retry": 567,
+        "randomRetry": 526.833333,
+        "local": 587,
+        "localNext": 611,
+        "randomLocalNext": 569.5
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Cutting",
+      "again": {
+        "old": 564,
+        "observer": 420,
+        "confirm": 270,
+        "retry": 382,
+        "randomRetry": 381.166667,
+        "local": 523,
+        "localNext": 556,
+        "randomLocalNext": 542.5
+      }
+    },
+    {
+      "one": "Flossyedges",
+      "two": "Elasticeffect",
+      "again": {
+        "old": 664,
+        "observer": 643,
+        "confirm": 519,
+        "retry": 591,
+        "randomRetry": 531.166667,
+        "local": 647,
+        "localNext": 693,
+        "randomLocalNext": 613.333333
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Coloursaturation",
+      "again": {
+        "old": 462,
+        "observer": 448,
+        "confirm": 329,
+        "retry": 440,
+        "randomRetry": 421.166667,
+        "local": 601,
+        "localNext": 664,
+        "randomLocalNext": 595.333333
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Colourbalance",
+      "again": {
+        "old": 375,
+        "observer": 294,
+        "confirm": 189,
+        "retry": 276,
+        "randomRetry": 278,
+        "local": 499,
+        "localNext": 536,
+        "randomLocalNext": 536.666667
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Noise",
+      "again": {
+        "old": 882,
+        "observer": 862,
+        "confirm": 738,
+        "retry": 851,
+        "randomRetry": 779,
+        "local": 845,
+        "localNext": 898,
+        "randomLocalNext": 791.333333
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Depth",
+      "again": {
+        "old": 508,
+        "observer": 462,
+        "confirm": 306,
+        "retry": 426,
+        "randomRetry": 386.5,
+        "local": 674,
+        "localNext": 736,
+        "randomLocalNext": 664.833333
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Lightlevel",
+      "again": {
+        "old": 540,
+        "observer": 454,
+        "confirm": 340,
+        "retry": 435,
+        "randomRetry": 408.666667,
+        "local": 565,
+        "localNext": 613,
+        "randomLocalNext": 562.166667
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Sharpnessofmovement",
+      "again": {
+        "old": 649,
+        "observer": 610,
+        "confirm": 499,
+        "retry": 605,
+        "randomRetry": 560.5,
+        "local": 758,
+        "localNext": 805,
+        "randomLocalNext": 740.5
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Flickeringstationary",
+      "again": {
+        "old": 629,
+        "observer": 643,
+        "confirm": 600,
+        "retry": 655,
+        "randomRetry": 603,
+        "local": 658,
+        "localNext": 678,
+        "randomLocalNext": 608
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Flickeringmovement",
+      "again": {
+        "old": 773,
+        "observer": 703,
+        "confirm": 605,
+        "retry": 684,
+        "randomRetry": 629.666667,
+        "local": 783,
+        "localNext": 826,
+        "randomLocalNext": 735.833333
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Distortion",
+      "again": {
+        "old": 699,
+        "observer": 675,
+        "confirm": 586,
+        "retry": 676,
+        "randomRetry": 617.666667,
+        "local": 778,
+        "localNext": 835,
+        "randomLocalNext": 756.166667
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Dimglasseffect",
+      "again": {
+        "old": 692,
+        "observer": 677,
+        "confirm": 620,
+        "retry": 682,
+        "randomRetry": 624.833333,
+        "local": 741,
+        "localNext": 767,
+        "randomLocalNext": 708.666667
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Cutting",
+      "again": {
+        "old": 515,
+        "observer": 422,
+        "confirm": 262,
+        "retry": 394,
+        "randomRetry": 374.833333,
+        "local": 499,
+        "localNext": 529,
+        "randomLocalNext": 496
+      }
+    },
+    {
+      "one": "Elasticeffect",
+      "two": "Flossyedges",
+      "again": {
+        "old": 664,
+        "observer": 627,
+        "confirm": 519,
+        "retry": 591,
+        "randomRetry": 531.166667,
+        "local": 647,
+        "localNext": 693,
+        "randomLocalNext": 613.333333
+      }
+    }
+  ]
+}

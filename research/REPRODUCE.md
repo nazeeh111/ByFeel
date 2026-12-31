@@ -13,6 +13,7 @@ python3 -B policy/audit.py
 python3 -B study/test_trial.py
 python3 -B study/check_disk.py
 python3 -B study/check_switch.py
+python3 -B research/check-perception.py
 python3 -B tests/crossover_checks.py
 python3 -B research/check-boards.py
 python3 -B research/check-placement.py
@@ -21,6 +22,21 @@ node tests/verify-release.mjs
 ```
 
 The last command checks saved evidence, generated script digests, the absence of a packaged network path in the small app and the public example exports. It is a consistency check. To redo the actual native rendering and analysis, use the commands below.
+
+## Repeat the sensory comparisons
+
+The quick checks use only the reviewed summaries. For a complete local replay, the first command obtains three public data tables from pinned versions of SensoMineR, ordinal and lmerTest. The [readers](repeat-inputs.py) check the bytes before decoding. Keep the data under the ignored work directory. Only aggregates are published. Python and Node need no additional packages.
+
+```sh
+python3 -B research/repeat-inputs.py --fetch
+node research/other-sign.mjs --check
+node research/notice-score.mjs --check
+node research/display-score.mjs --check
+node research/display-score.mjs --remaining --check
+python3 -B research/check-perception.py --audit
+```
+
+The [second calculation](check-perception.py) uses the same input parser, enumerates comparisons independently and checks the first model’s four-question counts, the main fixed-target policies and all cross-display strategies. It does not retest the source studies or every secondary comparison. The [interpretation](PERCEPTION.md) explains the dependence across cases.
 
 ## Check a line in another view
 
@@ -86,7 +102,10 @@ node research/grip-score.mjs --color --check
 python3 -B research/objects-inputs.py
 node research/objects.mjs --check
 node research/next-objects.mjs --check
+node research/recent-score.mjs --check
 ```
+
+The [look-back replay](LOOK-BACK.md) uses the same nine crops as the two object tests. The interval solver stays in research. The time-based section picker is the function used in the app.
 
 The first motion check uses recorded coordinates and synthetic camera projections. The second compares a grayscale search and a later color-assisted variant with a color-derived reference on robot video. The third compares earlier positions to hand-marked object centers in recordings of people. Labels were set by the project assistant. The scripts never execute code from the data collections. Decoder variations can alter hashes. [Results and limitations](RESULTS.md#when-a-tool-passes-twice)
 
@@ -166,6 +185,7 @@ The inputs include real kitchen footage, 77 public motion text tables, two publi
 From the project directory with Python 3.11+, Node 22+ and curl, run the following. This comparison needs only four public annotation files. The scripts read existing copies or fetch the pinned inputs and verify their hashes. They never request video or execute downloaded code.
 
 ```sh
+python3 -B research/check-perception.py
 python3 -B tests/crossover_checks.py
 python3 -B research/crossover.py
 node research/check-crossover.mjs
@@ -237,26 +257,36 @@ Fitting needs NumPy. The program checks a preexisting weight file against the re
 node tests/dom.mjs
 CARD=1 sh tests/run-views.sh 390 1024
 node tests/views.mjs
+python3 -B tests/keyboard.py
 SCREENS=home COVER_ONLY=1 sh tests/run-views.sh 1280
 ```
 
-The DOM test uses the pinned LinkeDOM file from `research/get.py` and FFmpeg-decoded public pixels with emulated browser controls. It checks content, choices, export, reimport, re-sharing and erasure. It cannot measure rendering. The other commands require macOS, the native WebKit framework and Clang. The card test disables scripts. The layout test uses a temporary private offscreen view, operates the actual compact HTML file and measures 236 screen states at each of five widths. The final command records the notebook cover under `work/ui`. [Saved layout checks](../reports/engine.json) include the digest of the tested file. The tests inspect headings, decoded pictures, cover pixels, layout width, visible control labels and selected target sizes. These are partial accessibility checks. They do not emulate an entire mobile operating system or assistive technology.
+The DOM test uses the pinned LinkeDOM file from `research/get.py` and FFmpeg-decoded public pixels with emulated browser controls. It checks content, choices, export, reimport, re-sharing and erasure. It cannot measure rendering. The other commands require macOS, the native WebKit framework and Clang. The card test disables scripts. The layout test uses a temporary private offscreen view, operates the actual compact HTML file and measures 291 screen states at each of five widths. The final command records the notebook cover under `work/ui`. [Saved layout checks](../reports/engine.json) include the digest of the tested file. The tests inspect headings, decoded pictures, cover pixels, layout width, visible control labels and selected target sizes. These are partial accessibility checks. They do not emulate an entire mobile operating system or assistive technology.
+
+The [keyboard check](../tests/keyboard.m) delivers Option-Tab and Space inside a private offscreen macOS WebKit view. It does not generate global input or open a personal browser. The larger view suite uses a prerecorded test source in place of the camera and exercises a separate look-back on a frame file. No hardware permission is needed.
+
+To capture the two comparison previews under `work/ui` on macOS, use these short runs. The first uses prerecorded corn pictures in place of a camera. Open dialogs are captured within the visible browser area.
+
+```sh
+SCREENS=cameraconsent,camerarun,camerabuffer SHOTS=camerabuffer sh tests/run-views.sh 390
+STARTER="Four moments" SCREENS=fourcompare,fourdemo SHOTS=fourdemo sh tests/run-views.sh 390
+```
 
 ## Check the portable download
 
-The [public ZIP](https://github.com/nazeeh111/ByFeel/archive/refs/tags/portable-v0.4.0.zip) uses the [portable tag](https://github.com/nazeeh111/ByFeel/tree/portable-v0.4.0). The source tag `v0.4.0` contains the code and evidence. GitHub supplies the ZIP wrapper, so compare each file’s bytes against a trusted copy of [the release list](../reports/release.json). For a download in `work/download.zip`, run
+The [public ZIP](https://github.com/nazeeh111/ByFeel/archive/refs/tags/portable-v0.5.0.zip) uses the [portable tag](https://github.com/nazeeh111/ByFeel/tree/portable-v0.5.0). The source tag `v0.5.0` contains the code and evidence. GitHub supplies the ZIP wrapper, so compare each file’s bytes against a trusted copy of [the release list](../reports/release.json). For a download in `work/download.zip`, run
 
 ```sh
 python3 -B tests/check_download.py work/download.zip
 ```
 
-Expect 21 files. The same check accepts the standalone HTML notebook and either PDF under its original filename, reporting one file. It does not execute or extract anything. Matching hashes check contents against a reference. They cannot authenticate that reference.
+Expect 22 files. The same check accepts the standalone HTML notebook and either PDF under its original filename, reporting one file. It does not execute or extract anything. Matching hashes check contents against a reference. They cannot authenticate that reference.
 
-After the small offline checks, run `python3 -B release.py`. The packager accepts exactly the pages and notices recorded in [the reviewed file list](../reports/release.json). It checks the contents after compression. Under `work/release-v0.4.0`, `BY-FEEL.html` and the archive's `BY FEEL.html` are identical to `dist/BY FEEL.html`. Compare the checksums of the uncompressed contents when using different ZIP implementations. The local decoder, work files and original recordings are excluded.
+After the small offline checks, run `python3 -B release.py`. The packager accepts exactly the pages and notices recorded in [the reviewed file list](../reports/release.json). It checks the contents after compression. Under `work/release-v0.5.0`, `BY-FEEL.html` and the archive's `BY FEEL.html` are identical to `dist/BY FEEL.html`. Compare the checksums of the uncompressed contents when using different ZIP implementations. The local decoder, work files and original recordings are excluded.
 
-On macOS, run `python3 -B tests/guide.py` after packaging. It compares the actual packaged bytes to the tested pages, exercises both sample numbers from the README, tests all three paths through the glass example and opens all thirteen pages. The card is loaded with scripting off. [Recorded first-use checks](../reports/first-use.json)
+On macOS, run `python3 -B tests/guide.py` after packaging. It compares the actual packaged bytes to the tested pages, exercises both sample numbers from the README, tests all three paths through the glass example and opens all fourteen pages. The card is loaded with scripting off. [Recorded first-use checks](../reports/first-use.json)
 
-The optional `node serve.mjs` command serves only the main notebook at [127.0.0.1:4177](http://127.0.0.1:4177/) for local testing. There is no upload route. Browser storage on that address can differ from that of a local file. Stop the process after testing.
+The optional `node serve.mjs` command serves only the main notebook at [127.0.0.1:4177](http://127.0.0.1:4177/) for local testing. It disables camera access by default. Use `node serve.mjs --camera` only for a local test where you want to allow a camera request from this same origin. Microphone access remains disabled. There is no upload route. Browser storage on that address can differ from that of a local file. Stop the process after testing.
 
 ## Local movie reader
 

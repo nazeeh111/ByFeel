@@ -40,7 +40,11 @@
     core.FS.writeFile('/source.mov',bytes,{canOwn:true})
     const input=['-hide_banner','-loglevel','error','-protocol_whitelist','file,pipe','-threads','1',
       '-ss',String(start),'-f','mov','-max_pixels','11000000','-i','/source.mov']
-    core.setTimeout(1200000)
+    // On a slow host even a progressing decode can reach the old 20 minute
+    // ceiling near the final frame. Keep a hard cap on each pass as well
+    // as the independent stall timer and explicit cancel in software.mjs.
+    const decodeLimit=40*60*1000
+    core.setTimeout(decodeLimit)
     stageReader('decoding')
     const result=await core.exec(...input,'-map','0:v:0','-t','20','-an','-sn','-dn','-vf',
       'fps=8,scale=320:320:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=fast_bilinear,setsar=1',
@@ -68,7 +72,7 @@
         const now=Math.min(20,Math.floor(time/1e6))
         if(now>second){second=now;stageReader('frames')}
       })
-      core.setTimeout(1200000)
+      core.setTimeout(decodeLimit)
       const code=await core.exec(...input,'-map','0:a:0','-t',String(files.length/8),
         '-vn','-sn','-dn','-ac','1','-ar','16000','-f','s16le','/cue.pcm')
       if(code===0){

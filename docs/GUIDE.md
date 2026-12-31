@@ -2,6 +2,42 @@
 
 Let someone make the dish the way they always do. When they slow down, look closely or decide to stop, keep the few seconds around that decision.
 
+## Catch the last few seconds
+
+With a recording, pause just after you see the change and choose **Look back 6 seconds**. Choose the stretch you remember, then the exact picture. The playhead moves there. You can still adjust the time.
+
+If your browser allows camera access, choose **Capture → Catch a moment**. Get everyone’s agreement, confirm, then press **Start camera**. Point it at the work. Tap **That was it** just after the action. The camera stops before you see the pictures. Choose a stretch and a picture, or discard the whole attempt.
+
+This mode keeps up to 48 small silent pictures from the most recent six seconds in memory. No microphone is requested. It stops after two minutes or if you leave the page while the camera is running. A pause or change of orientation can clear earlier pictures. The chosen passage stays in the editor until you finish or set it aside. For sounds and voices, use a saved recording. [Timing and privacy checks](../research/LOOK-BACK.md)
+
+## Four moments
+
+**Try it in under a minute.** Open **Four moments.html → Try four pictures**. Tap the four views by how much bare spoon you can see, most first. For a worked example choose **D, C, B, A**. Choose **See the difference**, then **Try another pair**. More visible metal goes with more weight in the first pair and less weight in the second. The pictures are real. The cook’s judgments in this example are scripted.
+
+### Make your own card
+
+1. Pause a recording on the moment to copy and choose **Compare four pictures**. Crop the view, preview the strip and confirm permission. You can also start from a lesson that already contains a silent replay.
+2. Review the marked picture and three suggestions. To replace one suggestion, tap it and pick another. For a comparison without pictures, choose **Compare → Four moments → Use four examples** and set out A, B, C and D at the counter.
+3. Give the examples short labels. Add descriptions for someone who may have difficulty seeing the pictures. Avoid names and hints about the answer. Choose the example to copy. It can be in the middle of the change.
+4. Order the four by something you can compare, most first. Leaving the sign blank lets you go by closeness to your usual result. For a tie, tap **Tie next** before tapping the next example. Use **Undo** to change the order.
+5. Review your card. Pass the device with answers hidden, or save a readable maker’s card after checking the words and pictures. Someone else can use **Open a lesson** to open the JSON in their own trusted copy of BY FEEL. Keep that file private. Anyone with the file can read the answer.
+
+### Find a difference you can both notice
+
+The next person names a sign they can judge, or leaves it blank and goes by feel. They order the same four without seeing the maker’s order. The app keeps the original pick and looks for one comparison that stands out for both people. When the orderings disagree across pairs, **Try another pair** can show exactly where a shortcut breaks.
+
+Choose **Check again** to try in another setting. Recreate the steps under the same labels. If they cannot be matched, leave the comparison open. Answer privately before looking back. With the maker there, pass over the device so they can answer too. Otherwise, only your observation can be checked. A change can bring up a second pair. Neither answer changes the old card. **Keep a note** lets you review and save just the text after both people agree. Cards and notes are separate from the notebook.
+
+### From a four-cup test to a lesson
+
+Choose **Try four cups of yogurt**. This is optional. Keep dairy cold and avoid it if allergic. No tasting is needed. Use a separate 25 g portion of cold plain pasteurized yogurt in each cup. The app assigns the amounts of cool water to letters in shuffled order. A helper can prepare the cups out of sight. Stir each gently ten times. If you prepared them yourself you may remember the amounts.
+
+After ordering, choose **Measure my pick** if the maker would actually serve that version. Use the spoon test below. A **Just right** judgment and two valid widths let you review a normal yogurt lesson. It keeps the actual instruction, one comparison the maker made, and the accepted measurement. You can add the maker’s words and a nickname. Choose the sense they used. Review before saving. A different judgment gives no target. Save the separate maker’s card first if you want both.
+
+With the lesson open, choose **Adapt to my yogurt**. With two different saved lessons from the same instruction and clearly distinguishable measurements, choose **Practice → Try both ways**. Make both versions before looking back. Try on another day with the screen put away.
+
+If you are using **Check again** on the original card, you can instead make just the two proposed cups with a different yogurt. Follow the fresh numbers on screen. The letters are hidden until the answers are in. This checks the specific contrast. It cannot tell you whether the new sauce tastes right or whether anyone has learned the technique. [What held up across real ratings](../research/PERCEPTION.md)
+
 ## Record once
 
 Ask first, including anyone whose face or voice might be recorded. Rest the phone on something steady with hands, tool and food in view. Keep labels and faces outside the frame. Avoid moving the camera. Keep enough time on either side of the change to see what came before. Keep a phone away from liquids, heat and sharp tools. For any lesson involving risk, use appropriate instructions from a qualified source. The app cannot judge food safety.

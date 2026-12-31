@@ -27,6 +27,8 @@ import {teachPour} from './glass-teach.mjs'
 import {adaptPour} from './glass-adapt.mjs'
 import {waterPractice} from './water.mjs'
 import {kitchenRound} from './kitchens.mjs'
+import {fourView} from './four-view.mjs'
+import {fourFromText,sampleFour} from './four.mjs'
 import {keepWithout} from './switch.mjs'
 import {kitchenCard} from './card.mjs'
 import {canLock,privateText,lockForm,unlockForm} from './private.mjs'
@@ -201,6 +203,16 @@ function swirlPage(){
   const root=page('practice','Swirl the sauce')
   disposeView=rehearse(root,[spiral()],home,{demo:true,title:'Swirl the sauce',save:movePage})
 }
+function compareFour({source=null,index=0,received=null,back=compare}={}){
+  const wasDirty=unsaved
+  const root=page(received?'open':'compare','Four moments',true)
+  fourView(root,{
+    example:training?sampleFour(training.lesson.moments[0].replay):null,
+    received,fromReplay:source?.moments[index].replay,credited:!!source?.credit,
+    exit:()=>{dirty(wasDirty);back()},working:()=>dirty(true),onCapture:()=>navigate('capture'),
+    onLesson:received||source?null:lesson=>{dirty(true);lessonPage({id:uid(),...lesson})}
+  })
+}
 function compare(){
   const root=page('compare','Compare finishes')
   differenceLab(root,l=>lessonPage(l))
@@ -221,6 +233,12 @@ function compare(){
   if(firstTool)root.insertBefore(board,firstTool)
   else root.append(board)
   bind({pastry:pastryPractice,board:()=>boardPractice(page('compare','A tilted board',true),compare,()=>capture())},board)
+  const four=document.createElement('section')
+  four.className='looks'
+  four.innerHTML=`<div><h2>Can you see what they feel?</h2><p class="small">Compare four examples. Find one difference you can each notice in your own way.</p></div>
+    ${btn('Four moments','fourStart','secondary','practice')}`
+  root.insertBefore(four,board)
+  bind({fourStart:()=>compareFour()},four)
   const test=document.createElement('section')
   test.className='looks'
   test.innerHTML=`<div><h2>Can you switch cooks?</h2><p class="small">Make both sauces before seeing how your two spoonfuls compare.</p></div>
@@ -328,7 +346,7 @@ function openFile(){
   const root=page('open','Open a lesson',true)
   root.innerHTML=heading('Open a lesson','Choose a BY FEEL file someone shared with you.')+`<div class="sheet stack">
     <label>Lesson file<input type="file" id="import" accept=".byfeel,.json,.html,application/json,text/html,application/octet-stream"></label>
-    <p class="small">Choose a locked .byfeel file, a JSON question, a JSON lesson or a playable BY FEEL copy. The notebook reads only the lesson data from an HTML file. It won’t run that file’s code.</p>
+    <p class="small">Choose a locked .byfeel file, a Four moments card, a JSON question, a JSON lesson or a playable BY FEEL copy. The notebook reads only the lesson data from an HTML file. It won’t run that file’s code.</p>
     <p class="small">You can review every moment before saving a copy. Imported instructions and identities are unverified. Only try familiar, low-risk tasks.</p>
     ${panelError}<div id="unlockPanel"></div></div>`
   $('#import').onchange=async e=>{
@@ -347,6 +365,8 @@ function openFile(){
         dirty(true)
         lessonPage({id,...l},true)
       }
+      const four=fourFromText(text)
+      if(four)return compareFour({received:four,back:openFile})
       const question=questionFromText(text)
       if(question){
         const view=page('open','Picture check',true)
@@ -386,6 +406,7 @@ function lessonPage(l,imported=false,previous=null){
       ${l.moments.every(m=>m.moves)?btn('Compare and practice','tryWays','primary','practice'):'This copy is missing movement paths. Ask for a demonstration to compare.'}</section>`:''}
     ${l.moments.map((m,i)=>momentView(m,i,!!l.credit)+`<div class="actions noPrint">
       ${m.replay?btn(m.replay.calls?'Make my call':'Teach this decision','pictureCall'+i,m.replay.calls?'primary':'secondary','film'):''}
+      ${m.replay?btn('Compare four pictures','fourFilm'+i,'secondary'):''}
       ${m.shade?btn('Compare a photo','shade'+i,'secondary'):''}
       ${m.moves?.length?btn('Practice this move','move'+i,'primary','practice'):''}
       ${!example?btn('Ask the maker','interview'+i,'plain','help'):''}
@@ -412,6 +433,7 @@ function lessonPage(l,imported=false,previous=null){
       ['tryLine'+i,()=>tryLine(m)],
       ['testPass'+i,()=>testPass(m,words=>reviseDirection(l,i,words))],
       ['pictureCall'+i,()=>callPage(l,i)],
+      ['fourFilm'+i,()=>compareFour({source:l,index:i,back:()=>lessonPage(l,imported,previous)})],
       ['signs'+i,()=>compareSigns(m)],
       ['adaptGlass'+i,()=>adaptPour(m.glass)],
       ['shade'+i,()=>tryColor(m)],
@@ -513,7 +535,7 @@ function privacy(){
     <section class="sheet stack"><h2>What this browser keeps</h2>
       ${problem?`<p class="error">${esc(problem)}</p>`:`<p>${book.lessons.length} saved lessons · ${count} selected pictures · ${sounds} selected sounds · ${book.history.length} practice notes · ${book.rounds.length} two-cook rounds</p>`}
       ${readerInstalled()?'<p>The local edition includes an offline video reader for short MP4 and MOV clips. It runs in a temporary worker and stops after reading the excerpt. The reader is left out of shared lessons.</p>':''}
-      <p>Only saving a lesson, a practice round or a practice note writes to the notebook. The app reads selected clips and photos in memory. With permission, it can keep selected stills, four pictures of paired passes, a silent replay of twelve cropped pictures and up to eight seconds of sound per moment.</p>
+      <p>With “Catch a moment”, the camera starts only after a separate permission step. Silent pictures roll out of memory after six seconds. Tapping stops the camera and keeps just the recent passage for review. No microphone is requested.</p><p>Only saving a lesson, a practice round or a practice note writes to the notebook. The app reads selected clips and photos in memory. With permission, it can keep selected stills, four pictures of paired passes, a silent replay of twelve cropped pictures and up to eight seconds of sound per moment.</p>
       <p>Text, widths, movement paths, timing, private rounds and any saved pictures are readable by others with access to this browser profile. The notebook is not encrypted. Avoid shared devices for private lessons.</p>
       ${panelError}
       ${!problem&&book.snapshot!==null?btn('Erase this notebook','erase','danger','trash'):''}
@@ -542,6 +564,7 @@ function help(){
     <section class="stack tight"><h2>When a tool passes twice</h2><p>Film from a steady position. Choose a moment in Capture, then “Find another pass.” Mark the moving part and a fixed point. For a straight edge, mark two points on it. In an angled view, mark both opposite edges of a flat board. They must be parallel in real life. Check each proposed mark. If the direction matters, a learner can test it on their own recording. Keep the action in one plane and use a similar view. Distance on screen can be misleading if the camera zooms or the tool moves toward the lens.</p></section>
     <section class="stack tight"><h2>Find the moment you see differently</h2><p>Keep a short, silent replay around one change. Open the lesson and choose “Teach this decision.” Choose “When it’s just right” for a brief opportunity. For a starting point, each cook makes up to five private choices, then can mark the detail that matters. Keep one person’s choices for later, or pass the phone before you compare. A learner can try a saved decision without seeing the answers first.</p></section>
     <section class="stack tight"><h2>Check a new attempt</h2><p>In Practice, choose “Check my timing.” Make your own recording. Pick a passage, crop the pictures, then mark the moment you chose. Pass the screen or save a question file. The maker judges the pictures independently. Compare actual answers first. A cue that comes and goes can fool a guess about an unasked picture.</p></section>
+    <section class="stack tight"><h2>Find a sign you can both notice</h2><p>Choose Compare → Four moments or open a lesson with a silent replay and choose “Compare four pictures.” Order the examples by one sign. Pass the device or save a card. The next person can choose their own sign before seeing your answers. Look for a pair where the signs split.</p></section>
     <section class="stack tight"><h2>Change one thing</h2><p>For plain yogurt, the app can choose a new spoon test and adapt to a different yogurt with small trial portions. Compare the sign as well as the measurement. This experiment does not establish flavor, safety or a correct recipe.</p></section>
     <section class="stack tight"><h2>Hear the maker</h2><p>On supported recordings, keep a sound you want to recognize, or a few words in the maker’s own voice. Preview the selection, add a caption and check permission. Sharing is a separate choice.</p></section>
     <section class="stack tight"><h2>Keep a shade</h2><p>Sample a color from the recording or a photo and mark something matte white next to it. In another kitchen, compare the same part of the food against a similar white surface. Tap a second area if the color is uneven. The app stores only a summary of the colors.</p></section>
@@ -570,6 +593,7 @@ try{
   }else if(document.getElementById('startRound'))twoKitchens()
   else if(document.getElementById('startCheck'))timingExample()
   else if(document.getElementById('startFold')){home();pastryPractice()}
+  else if(document.getElementById('startFour'))compareFour({back:home})
   else if(document.getElementById('startPour'))glassPage()
   else home()
 }catch(err){

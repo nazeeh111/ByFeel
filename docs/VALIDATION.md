@@ -1,11 +1,14 @@
 # What has been checked
 
-This page describes the portable 0.4.0 release. The [build and reproduction guide](../research/REPRODUCE.md) distinguishes replaying a check from validating a previously saved report.
+This page describes the portable 0.5.0 release. The [build and reproduction guide](../research/REPRODUCE.md) distinguishes replaying a check from validating a previously saved report.
 
 | Question | Evidence | Limit |
 | --- | --- | --- |
-| Does the notebook open, take input and keep the layout usable at phone widths? | [236 states at each of five widths](../reports/engine.json), 320 to 1440 CSS pixels. macOS WebKit checked width, headings, picture decoding, visible control labels, selected target heights and page errors. | A private offscreen browser. No physical phone or screen-reader usability study. |
-| Do the example paths lead where the guide says? | [All thirteen packaged pages](../reports/first-use.json). Both reply numbers, the mirrored scoop, a pastry fold, two camera views, three outcomes on the glass example, a shared lesson, a movement and a card with 14 images and zero scripts. | Scripted choices. The corn footage is real. The words and replies are illustrative. |
+| Does the notebook open, take input and keep the layout usable at phone widths? | [291 states at each of five widths](../reports/engine.json), 320 to 1440 CSS pixels. macOS WebKit checked width, headings, picture decoding, visible control labels, selected target heights and page errors. | A private offscreen browser. No physical phone or screen-reader usability study. |
+| Do the example paths lead where the guide says? | [All fourteen packaged pages](../reports/first-use.json). The four-picture comparison, both reply numbers, the mirrored scoop, a pastry fold, two camera views, three outcomes on the glass example, a shared lesson, a movement and a card with 14 images and zero scripts. | Scripted choices. The corn footage is real. The words and replies are illustrative. |
+| Can someone finish Four moments with a keyboard? | [Offscreen keyboard walkthrough](../reports/keyboard.json) at 320, 390 and 1024 px. Twelve Space activations in each session, using Option-Tab to move focus. | Native events delivered by a test. No screen-reader or human usability result. |
+| Can I mark something after it happened? | [All lengths up to 48 samples](../tests/last.test.mjs) have at most six sections and eight choices per section. The [browser script](../tests/screens.js) passes a selected image through the replay editor and compares pixel bytes. | A prerecorded source substitutes for the live camera. Browser permission behavior and physical camera performance remain untested. |
+| Will a second kitchen change the comparison? | A private walkthrough draws four water amounts, reassigns numbers to two selected cups, hides the original answers, tests an absent maker and preserves a disagreement. A separate route creates two yogurt lessons from matching instructions and tries both with the help hidden. | Synthetic widths, judgments and setting changes. No yogurt prepared. [Real assessment replays](../research/PERCEPTION.md) concern other products. |
 | Can it transfer a line between pictures? | The [file controls](../reports/line-camera.json) accepted two original grid photographs at 320, 390 and 1024 px. Checks included a new size, an impossible margin, different units and an overlapping comparison. An [integer calculation](../reports/placement-audit.json) checked 3,416 ranges across 31 views. | Scripted taps, two collections, no test with dough. The close-up controls used the cover illustration. |
 | Can the same mark count for two makers? | For a proposed [two-size exercise](../research/FOLD-TEST.md), the two ranges are disjoint. The [second implementation](../reports/fold-audit.json) checked 35,071,062 possible continuations for the 7,451 exercises. The browser also combined two separately saved lessons and tested copied and swapped answers. | Computed decisions on reused grid measurements and scripted choices. Human retention is untested. |
 | Can a paper key reproduce the rule? | The [PDF check](../reports/print.json) parsed both four-page files. It checked 704 tick positions and 56,502 possible pairs of readings per file. | Dimensions in digital files. A printer can still rescale them. |
@@ -15,6 +18,11 @@ This page describes the portable 0.4.0 release. The [build and reproduction guid
 | Is this a test of one person teaching another? | The [proposed protocol](../study/PROTOCOL.md) separates the ability to switch teachers, a change of kitchen, and a later attempt without help. A [disk rehearsal](../study/check_disk.py) uses synthetic judgments. | No human study of BY FEEL has been run. No participant data are included. |
 
 ## Failures that shaped this release
+
+* Four perfectly consistent comparisons did poorly on unseen chocolates. The app now shows a [specific contrast and an exception](../research/PERCEPTION.md). It does not automatically substitute one person’s sign for another’s.
+* An image-based index missed more marked positions in the second set of movements than even spacing. The simpler [time index](../research/LOOK-BACK.md) keeps every sampled picture reachable. An earlier boundary formula could point outside its own interval for short sequences.
+* The old replay grid could shift a chosen picture. We now sample around the selected time. The browser checks compare the actual crop before and after the scan.
+* A slow local movie test hit the decoder’s time limit just before the final second. The optional reader retains a stall timer and cancellation, and allows up to 40 minutes per advancing pass. It is excluded from the download.
 
 * The browser print preview enlarged the 50 mm reference square on one page size and inserted extra pages on the other. The download now includes fixed-size PDFs for both A4 and US Letter. Check the square on a printed copy.
 

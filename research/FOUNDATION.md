@@ -60,6 +60,12 @@ A different question is where to put a line when the material changes size. [One
 
 [Two passes](PASSES.md) looks for an alternative the maker might decline even though the tool appears to be in the same place. A revised lesson can stop endorsing a direction after one contradictory example. The original examples remain available. A learner can try a new pair from the same film before making a real attempt. None of this establishes that an observed sign caused the result. A persuasive test would change that sign while holding competing explanations as steady as possible and measure the outcome on fresh attempts.
 
+## Two people may need different evidence
+
+A relative watching a film cannot feel the resistance of a spoon. Start with four shared examples and let the two people order them independently on signs they can each use. The [first test of replacing a sign](PERCEPTION.md) failed on repeat assessments. The ordering can still locate an example where both people notice a difference, and possibly a second where one sign would be misleading. The lesson can preserve both facts without making a prediction about a new batch.
+
+Timing can also get in the way of recognition. If someone points out a decision just after it happened, [a short rolling history](LOOK-BACK.md) allows a second look. We chose the time-based index after an image-based objective overemphasized changes unrelated to the marked position in some recordings. Independent selection of a teachable comparison and its physical validity remain separate questions.
+
 ## What could disprove the approach?
 
 1. **The maker is inconsistent in the original setting.** Record a repeat before assuming a stable habit. If repeated choices differ, preserve examples and context. Do not average them into an invented gesture.

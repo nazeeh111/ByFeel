@@ -1,5 +1,5 @@
 {
-  "sha256": "cb124ebcd717d211e78213d20dd6cc5b9ceed4e9623f6969107bea32dd221237",
+  "sha256": "c01fbc7f1e07eb4ed07aca2ffd737a50e14b3df12cb44cbb11b0e95ddc3c4c77",
   "scope": "Private macOS WebKit view. Input via file control. Public recordings and a local transcode. Synthetic answers. No physical phone used.",
   "cases": [
     {
@@ -29,6 +29,44 @@
             "scan": "Picture only · about 0.1 s between frames. ",
             "message": ""
           },
+          "errors": []
+        },
+        {
+          "name": "clipfour",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "faststrip",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fourallow",
+          "pass": true,
+          "result": {
+            "equalCrop": true,
+            "selected": 6
+          },
+          "errors": []
+        },
+        {
+          "name": "fourfrommovie",
+          "pass": true,
+          "result": {
+            "selected": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "mark": 2
+          },
+          "errors": []
+        },
+        {
+          "name": "fourresume",
+          "pass": true,
           "errors": []
         },
         {
@@ -75,6 +113,44 @@
             "scan": "Picture only · about 0.1 s between frames. ",
             "message": ""
           },
+          "errors": []
+        },
+        {
+          "name": "clipfour",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "faststrip",
+          "pass": true,
+          "errors": []
+        },
+        {
+          "name": "fourallow",
+          "pass": true,
+          "result": {
+            "equalCrop": true,
+            "selected": 6
+          },
+          "errors": []
+        },
+        {
+          "name": "fourfrommovie",
+          "pass": true,
+          "result": {
+            "selected": [
+              3,
+              4,
+              6,
+              8
+            ],
+            "mark": 2
+          },
+          "errors": []
+        },
+        {
+          "name": "fourresume",
+          "pass": true,
           "errors": []
         },
         {
